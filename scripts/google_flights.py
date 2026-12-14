@@ -24,7 +24,7 @@ from fast_flights.session import ShoppingContext
 PARIS = os.environ.get("AEROPORT_PARIS", "CDG")
 NB_OFFRES = 5
 MAX_ESCALES = 1
-DETAILS_RETOUR = int(os.environ.get("GOOGLE_DETAILS_RETOUR", "1"))
+DETAILS_RETOUR = int(os.environ.get("GOOGLE_DETAILS_RETOUR", "3"))
 GROUPE = min(9, int(os.environ.get("GROUPE_RECHERCHE", "1")))  # 1 = désactivé (Google ignore souvent le nombre de passagers)  # Google : 9 passagers maximum
 appels = 0
 
@@ -146,6 +146,7 @@ def trajet(f):
             "depart": iso(s.departure),
             "arrivee": iso(s.arrival),
             "duree_min": s.duration,
+            "avion": s.plane_type or None,
         }
         for s in f.flights
     ]
@@ -164,6 +165,7 @@ def trajet(f):
         "arrivee": vols[-1]["arrivee"],
         "duree_min": duree,
         "vols": vols,
+        "co2_kg": round(f.carbon.emission / 1000) if getattr(f, "carbon", None) and f.carbon.emission else None,
         "escales": escales,
     }
 

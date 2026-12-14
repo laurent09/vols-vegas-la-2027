@@ -2,7 +2,7 @@
 
 export const DEPART = { codes: ['CDG', 'ORY'], ville: 'Paris', codeVille: 'PAR' };
 
-export const ALLERS = ['2027-10-23', '2027-10-24'];
+export const ALLERS = ['2027-10-22', '2027-10-23', '2027-10-24'];
 
 // type "vegas"  = aller-retour Paris ↔ Las Vegas
 // type "la"     = multi-destinations Paris → Las Vegas, puis Los Angeles → Paris

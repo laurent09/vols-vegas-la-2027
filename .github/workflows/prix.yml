@@ -69,7 +69,7 @@ jobs:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           DUFFEL_TOKEN: ${{ secrets.DUFFEL_TOKEN }}
           SERPAPI_DETAILS_RETOUR: ${{ vars.SERPAPI_DETAILS_RETOUR || '0' }}
-          GOOGLE_DETAILS_RETOUR: ${{ vars.GOOGLE_DETAILS_RETOUR || '1' }}
+          GOOGLE_DETAILS_RETOUR: ${{ vars.GOOGLE_DETAILS_RETOUR || '3' }}
           GROUPE_RECHERCHE: ${{ vars.GROUPE_RECHERCHE || '1' }}
           DESACTIVER_GOOGLE: ${{ vars.DESACTIVER_GOOGLE || '0' }}
           AEROPORT_PARIS: ${{ vars.AEROPORT_PARIS || 'CDG' }}
@@ -78,7 +78,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PAGE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: node scripts/maj-prix.mjs
-        timeout-minutes: 45
+        timeout-minutes: 75
 
       - name: Enregistrement des données
         if: steps.horaire.outputs.lancer == 'true'

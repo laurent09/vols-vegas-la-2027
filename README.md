@@ -1,6 +1,6 @@
 # ✈️ Vols Vegas / LA 2027 — comparateur de prix
 
-Page publique qui affiche les **vrais prix** des vols Paris → Las Vegas (23 ou 24 oct. 2027),
+Page publique qui affiche les **vrais prix** des vols Paris → Las Vegas (22, 23 ou 24 oct. 2027),
 retour depuis Las Vegas (25-26 oct.) ou depuis Los Angeles (2 au 6 nov.), mise à jour
 automatiquement à **8h30 et 19h30 (heure de Paris)**. Recherche de prix uniquement, aucune réservation.
 
@@ -81,7 +81,7 @@ Elle s'affiche aussi en bandeau en haut de la page.
 - **Horaires** : GitHub ne gère que l'heure UTC ; le workflow est planifié à 6h30, 7h30, 17h30 et 18h30 UTC
   et ne garde que les deux créneaux qui tombent à 8h30 et 19h30 à Paris (été comme hiver).
   GitHub peut retarder une exécution planifiée de quelques minutes à une demi-heure.
-- **Recherches** : 2 allers × 7 retours = 14. Retour Las Vegas = aller-retour ; retour Los Angeles =
+- **Recherches** : 3 allers (22, 23 ou 24 oct.) × 7 retours = 21. Retour Las Vegas = aller-retour ; retour Los Angeles =
   billet multi-destinations (Paris → LAS + LAX → Paris). Paris = CDG (source gratuite ; la variable
   `AEROPORT_PARIS` permet de choisir ORY) ou CDG + Orly (SerpApi). Classe éco, direct ou 1 escale. On garde les 5 offres les moins chères.
 - **Prix** = toujours celui d'un seul billet aller + retour, jamais deux allers simples additionnés.
