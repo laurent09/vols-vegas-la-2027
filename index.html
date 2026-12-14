@@ -173,7 +173,7 @@ const couleur = (d) => d === 'LAS' ? 'rouge' : 'vert';
 
 let DATA = { combinaisons: {}, alertes: [] }, HISTO = { combinaisons: {} };
 const etat = {
-  nb: Math.min(20, Math.max(1, +localStorage.getItem('nb') || 1)),
+  nb: Math.min(20, Math.max(1, +localStorage.getItem('nb') || 10)),
   aller: null, retour: null,
 };
 
@@ -203,7 +203,14 @@ function lienGoogleFlights(aller, retour, nb) {
 
 // ---- Calculs ----
 const combo = (a, r) => DATA.combinaisons[idCombo(a, r)];
-const minCombo = (a, r) => { const c = combo(a, r); return c && (c.statut === 'ok' || c.statut === 'ancien') ? c.min : null; };
+// Prix par personne à retenir : pour un groupe, celui vérifié pour 9 places si on l'a.
+const prixPour = (o) => (etat.nb >= 2 && o.prix_groupe ? o.prix_groupe : o.prix);
+const offresTriees = (c) => [...(c?.offres || [])].sort((x, y) => prixPour(x) - prixPour(y));
+const minCombo = (a, r) => {
+  const c = combo(a, r);
+  if (!c || !(c.statut === 'ok' || c.statut === 'ancien') || !c.offres?.length) return null;
+  return Math.min(...c.offres.map(prixPour));
+};
 const minDe = (vals) => { const v = vals.filter((x) => x != null); return v.length ? Math.min(...v) : null; };
 
 function choisirParDefaut() {
@@ -263,7 +270,7 @@ function rendreResultats() {
   const z = $('resultats');
   const c = combo(etat.aller, etat.retour);
   const r = etat.retour;
-  const gf = lienGoogleFlights(etat.aller, r, etat.nb);
+  const gf = lienGoogleFlights(etat.aller, r, Math.min(9, etat.nb)); // Google : 9 passagers max
   const type = r.depuis === 'LAS' ? 'aller-retour Paris ↔ Las Vegas' : 'multi-destinations Paris → Las Vegas, Los Angeles → Paris';
   let html = `<p class="resume">Aller ${jour(etat.aller)} · retour ${jour(r.date)} depuis ${ville(r.depuis)}</p>
     <p class="sous">Billet ${type}, du moins cher au plus cher.</p>`;
@@ -277,16 +284,29 @@ function rendreResultats() {
     if (c.statut === 'ancien') {
       html += `<div class="info">⚠️ La dernière recherche a échoué : prix trouvés le ${new Date(c.maj).toLocaleString('fr-FR', { dateStyle: 'long', timeStyle: 'short', timeZone: 'Europe/Paris' })}.</div>`;
     }
-    c.offres.forEach((o, i) => {
+    if (etat.nb > 9) {
+      html += `<div class="info">👥 À ${etat.nb}, il faut réserver en 2 fois (par exemple ${Math.ceil(etat.nb / 2)} + ${Math.floor(etat.nb / 2)}) : les sites limitent une réservation à 9 personnes. Réservez les deux le même jour, sur les mêmes vols.</div>`;
+    }
+    offresTriees(c).forEach((o, i) => {
+      const pp = prixPour(o);
+      let noteGroupe = '';
+      if (etat.nb >= 2) {
+        noteGroupe = o.prix_groupe
+          ? (o.prix_groupe > o.prix
+            ? `Prix vérifié pour 9 places sur ces vols (${euros(o.prix)} pour 1 seule personne : il reste peu de places à ce tarif).`
+            : 'Prix vérifié pour 9 places sur ces vols.')
+          : 'Prix vérifié pour 1 place seulement : il peut monter pour un groupe.';
+      }
       const comp = o.compagnies?.length ? o.compagnies.join(' + ') : 'Compagnie non précisée';
       html += `<article class="offre${i === 0 ? ' meilleure' : ''}">
         <div class="tete">
           <div>${i === 0 ? '<span class="badge">Le moins cher</span><br>' : ''}<span class="compagnie">${esc(comp)}</span></div>
-          <div class="prix"><div class="pp">${euros(o.prix)}<small> /pers.</small></div>
-            <div class="tot">Total ${etat.nb} pers. : <strong>${euros(o.prix * etat.nb)}</strong></div></div>
+          <div class="prix"><div class="pp">${euros(pp)}<small> /pers.</small></div>
+            <div class="tot">Total ${etat.nb} pers. : <strong>${euros(pp * etat.nb)}</strong></div></div>
         </div>
         ${blocTrajet(o.aller, 'bleu', 'Aller')}
         ${blocTrajet(o.retour, couleur(r.depuis), 'Retour')}
+        ${noteGroupe ? `<div class="detail">👥 ${noteGroupe}</div>` : ''}
         ${o.prix_origine ? `<div class="detail">Prix d'origine : ${esc(o.prix_origine)} (converti en euros)</div>` : ''}
         <div class="boutons">
           ${o.lien ? `<a class="btn" href="${esc(o.lien)}" target="_blank" rel="noopener">Voir l'offre</a>` : ''}
@@ -354,7 +374,7 @@ function rendreEntete() {
     ? `<div class="bandeau" role="alert"><strong>🔔 Alerte prix</strong><ul>${al.slice(0, 3).map((a) => `<li>${esc(a.texte)}</li>`).join('')}</ul>${
         al.length > 3 ? `<p style="margin:8px 0 0">… et ${al.length - 3} autre${al.length > 4 ? 's' : ''} combinaison${al.length > 4 ? 's' : ''} en baisse.</p>` : ''}</div>`
     : '';
-  $('source').textContent = DATA.source ? `Source des prix : ${DATA.source === 'serpapi' ? 'Google Flights via SerpApi' : 'Duffel (offres des compagnies)'}.` : '';
+  $('source').textContent = DATA.source ? `Source des prix : ${DATA.source === 'serpapi' ? 'Google Flights via SerpApi' : DATA.source.includes('google') ? 'Google Flights' : 'Duffel (offres des compagnies)'}.` : '';
 }
 
 $('moins').onclick = () => { etat.nb = Math.max(1, etat.nb - 1); localStorage.setItem('nb', etat.nb); rendre(); };

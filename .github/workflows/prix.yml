@@ -53,17 +53,31 @@ jobs:
         with:
           node-version: 22
 
+      - uses: actions/setup-python@v5
+        if: steps.horaire.outputs.lancer == 'true'
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Installation de la source gratuite (Google Flights)
+        if: steps.horaire.outputs.lancer == 'true'
+        run: pip install -r requirements.txt
+
       - name: Recherche des prix
         if: steps.horaire.outputs.lancer == 'true'
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           DUFFEL_TOKEN: ${{ secrets.DUFFEL_TOKEN }}
-          SERPAPI_DETAILS_RETOUR: ${{ vars.SERPAPI_DETAILS_RETOUR || '1' }}
+          SERPAPI_DETAILS_RETOUR: ${{ vars.SERPAPI_DETAILS_RETOUR || '0' }}
+          GOOGLE_DETAILS_RETOUR: ${{ vars.GOOGLE_DETAILS_RETOUR || '3' }}
+          GROUPE_RECHERCHE: ${{ vars.GROUPE_RECHERCHE || '9' }}
+          DESACTIVER_GOOGLE: ${{ vars.DESACTIVER_GOOGLE || '0' }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PAGE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: node scripts/maj-prix.mjs
+        timeout-minutes: 45
 
       - name: Enregistrement des données
         if: steps.horaire.outputs.lancer == 'true'

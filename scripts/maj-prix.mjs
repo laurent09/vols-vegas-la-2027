@@ -29,14 +29,43 @@ export function libelle(c) {
   return `Aller ${fmtDate(c.aller)} · retour ${fmtDate(c.retour_date)} depuis ${ville}`;
 }
 
-async function choisirSource() {
+// Ordre des sources : Google Flights direct (gratuit), puis les API en secours si une clé existe.
+async function choisirSources() {
+  const sources = [];
+  if (process.env.DESACTIVER_GOOGLE !== '1') {
+    sources.push({ nom: 'google', ...(await import('./google.mjs')) });
+  }
   if (process.env.SERPAPI_KEY) {
-    return { nom: 'serpapi', apiKey: process.env.SERPAPI_KEY, ...(await import('./serpapi.mjs')) };
+    sources.push({ nom: 'serpapi', apiKey: process.env.SERPAPI_KEY, ...(await import('./serpapi.mjs')) });
   }
   if (process.env.DUFFEL_TOKEN) {
-    return { nom: 'duffel', apiKey: process.env.DUFFEL_TOKEN, ...(await import('./duffel.mjs')) };
+    sources.push({ nom: 'duffel', apiKey: process.env.DUFFEL_TOKEN, ...(await import('./duffel.mjs')) });
   }
-  throw new Error('Aucune clé API : définir le secret SERPAPI_KEY (ou DUFFEL_TOKEN).');
+  if (!sources.length) throw new Error('Aucune source : réactiver Google ou définir SERPAPI_KEY / DUFFEL_TOKEN.');
+  return sources;
+}
+
+// Essaie chaque source jusqu'à obtenir des offres. Un résultat vide n'est retenu
+// que si aucune source de secours n'a trouvé mieux.
+async function rechercherAvecSecours(sources, combo) {
+  let vide = null;
+  let derniereErreur = null;
+  let appels = 0;
+  for (const src of sources) {
+    if (src.horsService) continue;
+    try {
+      const r = await src.rechercher(combo, { apiKey: src.apiKey });
+      appels += r.appels || 0;
+      if (r.offres.length) return { ...r, appels, source: src.nom };
+      vide ||= { ...r, source: src.nom };
+    } catch (e) {
+      console.log(`\n  ${src.nom} : ${e.message}`);
+      derniereErreur = e;
+      if (e.fatal) src.horsService = true; // clé invalide, quota épuisé… : on n'insiste pas
+    }
+  }
+  if (vide) return { ...vide, appels };
+  throw derniereErreur || new Error('aucune source disponible');
 }
 
 export function calculerAlertes(ancien, nouveau) {
@@ -84,10 +113,10 @@ async function notifier(alertes, pageUrl) {
 }
 
 export async function main() {
-  const source = await choisirSource();
+  const sources = await choisirSources();
   const maintenant = new Date();
   const ancien = await lireJSON(path.join(DATA, 'prix.json'), null);
-  const nouveau = { maj: maintenant.toISOString(), source: source.nom, devise: 'EUR', combinaisons: {}, alertes: [] };
+  const nouveau = { maj: maintenant.toISOString(), source: null, devise: 'EUR', combinaisons: {}, alertes: [] };
 
   let appels = 0;
   let reussites = 0;
@@ -95,7 +124,7 @@ export async function main() {
     process.stdout.write(`${c.id} … `);
     const base = { aller: c.aller, retour_depuis: c.retour_depuis, retour_date: c.retour_date, type: c.type };
     try {
-      const r = await source.rechercher(c, { apiKey: source.apiKey });
+      const r = await rechercherAvecSecours(sources, c);
       appels += r.appels;
       reussites++;
       nouveau.combinaisons[c.id] = {
@@ -103,12 +132,16 @@ export async function main() {
         statut: r.offres.length ? 'ok' : 'aucun',
         maj: nouveau.maj,
         min: r.offres[0]?.prix ?? null,
+        source: r.source,
+        groupe: r.groupe || null,
         lien_recherche: r.lienRecherche,
         offres: r.offres,
       };
-      console.log(r.offres.length ? `${r.offres.length} offres, dès ${r.offres[0].prix} €` : 'pas de vol trouvé');
+      console.log(
+        (r.offres.length ? `${r.offres.length} offres, dès ${r.offres[0].prix} €` : 'pas de vol trouvé') +
+          (r.groupe ? `, ${r.groupe.places} places dès ${r.groupe.min} €/pers.` : '') + ` [${r.source}]`
+      );
     } catch (e) {
-      if (e.fatal) throw e;
       console.log(`ERREUR : ${e.message}`);
       const prec = ancien?.combinaisons?.[c.id];
       // On garde les derniers vrais prix connus, clairement datés, plutôt que rien.
@@ -121,6 +154,8 @@ export async function main() {
 
   if (!reussites) throw new Error("Aucune recherche n'a abouti : fichiers non modifiés.");
 
+  const utilisees = [...new Set(Object.values(nouveau.combinaisons).map((c) => c.source).filter(Boolean))];
+  nouveau.source = utilisees.join('+') || null;
   nouveau.alertes = calculerAlertes(ancien, nouveau);
   nouveau.appels_api = appels;
 

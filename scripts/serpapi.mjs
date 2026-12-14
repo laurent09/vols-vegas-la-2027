@@ -95,7 +95,7 @@ export async function rechercher(combo, { apiKey }) {
     .sort((a, b) => a.price - b.price)
     .slice(0, NB_OFFRES);
 
-  const nbDetails = Number(process.env.SERPAPI_DETAILS_RETOUR ?? 1);
+  const nbDetails = Number(process.env.SERPAPI_DETAILS_RETOUR ?? 0);
   const offres = [];
   for (const [i, o] of top.entries()) {
     let prix = o.price;

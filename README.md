@@ -10,12 +10,13 @@ automatiquement à **8h30 et 19h30 (heure de Paris)**. Recherche de prix uniquem
 |---|---|
 | `index.html` | La page (une seule page, pensée pour le téléphone). Elle lit `data/prix.json`. |
 | `scripts/maj-prix.mjs` | Lance les 14 recherches, écrit `data/prix.json` et `data/historique.json`, envoie les alertes. |
-| `scripts/serpapi.mjs` | Source SerpApi (Google Flights). |
-| `scripts/duffel.mjs` | Source Duffel (offres des compagnies). |
+| `scripts/google_flights.py` + `scripts/google.mjs` | Source gratuite : Google Flights lu directement. |
+| `scripts/serpapi.mjs` | Source de secours SerpApi (Google Flights). |
+| `scripts/duffel.mjs` | Source de secours Duffel (offres des compagnies). |
 | `scripts/config.mjs` | Dates, seuils d'alerte (600 € / 650 €), nombre d'offres, escales max. |
 | `.github/workflows/prix.yml` | Tâche GitHub Actions : 2 fois par jour + lancement manuel, puis publication sur GitHub Pages. |
 
-Aucune dépendance à installer (Node 22, `fetch` intégré).
+Node 22 et Python 3.12 (installés automatiquement par le workflow).
 
 ## Mise en route
 
@@ -28,29 +29,28 @@ Aucune dépendance à installer (Node 22, `fetch` intégré).
    git push -u origin main
    ```
 
-### 2. Obtenir une clé API (une seule suffit)
+### 2. Source des prix : gratuite par défaut
+**Rien à configurer.** Le workflow lit Google Flights directement, avec la bibliothèque libre
+[faster-flights](https://pypi.org/project/faster-flights/) (version figée dans `requirements.txt`). C'est gratuit et sans limite.
 
-**SerpApi (recommandé, le plus simple)** — résultats Google Flights.
-1. Créez un compte sur serpapi.com, puis copiez votre clé dans *Dashboard → Your Private API Key*.
-2. Consommation : 14 recherches + 1 recherche « détail du retour » par combinaison = **28 par
-   mise à jour**, soit environ **1 700 par mois** à 2 mises à jour par jour. L'offre gratuite
-   (environ 250/mois) suffit pour tester quelques jours ; ensuite il faut une offre payante
-   (vérifiez les tarifs actuels sur serpapi.com/pricing).
-3. Réglage du quota : variable de dépôt `SERPAPI_DETAILS_RETOUR` (Settings → Secrets and variables →
-   Actions → onglet **Variables**). `0` = horaires du retour jamais récupérés (14 recherches par mise à jour,
-   ~870/mois) ; `1` (défaut) = horaires du retour pour l'offre la moins chère ; `5` = pour toutes les
-   offres (~84 par mise à jour). Le prix affiché inclut **toujours** le retour, quel que soit le réglage.
+Ce n'est pas une API officielle : si Google change son site ou bloque la recherche, ça peut tomber en panne.
+Dans ce cas la page garde les derniers vrais prix avec leur date, et le workflow le signale dans son journal.
 
-**Duffel (alternative)** — un seul appel par recherche donne tout (horaires aller et retour).
-Il faut un compte Duffel passé en mode **live** (jeton qui commence par `duffel_live_`) ;
-un jeton de test donne des offres fictives et est volontairement refusé par le script.
+Pour chaque combinaison de dates, le script fait :
+- une recherche pour **1 personne** (les 5 offres les moins chères) ;
+- les horaires du retour pour les 3 premières offres, gardés **seulement si Google redonne le même prix total** ;
+- une recherche pour **9 personnes** (le maximum de Google) : c'est le prix réel quand il faut 9 places
+  sur les mêmes vols. Avec 2 personnes ou plus, la page utilise ce prix pour le total.
 
-### 3. Ajouter la clé dans les secrets GitHub
-Dépôt → **Settings** → **Secrets and variables** → **Actions** → **New repository secret** :
-- Nom `SERPAPI_KEY`, valeur = votre clé SerpApi
-  (ou nom `DUFFEL_TOKEN`, valeur = votre jeton Duffel live).
+### 3. Secours facultatif : une clé API
+Si Google bloque, le script peut passer automatiquement par une API officielle. Il suffit d'ajouter **un**
+de ces secrets (Settings → Secrets and variables → Actions → New repository secret) :
+- `SERPAPI_KEY` : clé SerpApi (serpapi.com, environ 250 recherches gratuites par mois). En secours,
+  14 recherches par mise à jour : l'offre gratuite tient quelques jours de panne.
+- `DUFFEL_TOKEN` : jeton Duffel **live** (un jeton de test est refusé car ses offres sont fictives).
 
-La clé n'apparaît jamais dans le code ni dans la page.
+Réglages possibles (onglet **Variables**, même page) : `GOOGLE_DETAILS_RETOUR` (3), `GROUPE_RECHERCHE` (9),
+`SERPAPI_DETAILS_RETOUR` (0), `DESACTIVER_GOOGLE` (`1` pour n'utiliser que l'API).
 
 ### 4. Activer GitHub Pages
 Dépôt → **Settings** → **Pages** → *Build and deployment* → **Source : GitHub Actions**.
@@ -63,7 +63,7 @@ Au bout de 1 à 3 minutes :
 - la page est en ligne à `https://VOTRE-COMPTE.github.io/vols-vegas-la-2027/` (lien aussi visible
   dans l'étape « publier »). C'est ce lien que vous partagez.
 
-Si l'étape échoue avec une erreur de clé, vérifiez le nom exact du secret.
+Si toutes les recherches échouent, le journal de l'étape « Recherche des prix » indique pourquoi (Google bloqué, clé invalide…).
 
 ### 6. Alertes (facultatif)
 Une alerte part quand le prix le plus bas d'une combinaison **baisse** par rapport à la mise à jour
@@ -81,6 +81,8 @@ Elle s'affiche aussi en bandeau en haut de la page.
   billet multi-destinations (Paris → LAS + LAX → Paris). Paris = CDG et Orly. Classe éco, 1 adulte,
   direct ou 1 escale. On garde les 5 offres les moins chères.
 - **Prix** = toujours celui d'un seul billet aller + retour, jamais deux allers simples additionnés.
+- **Groupe de 10** : Google et les sites de réservation limitent à 9 passagers par réservation. La page
+  indique de réserver en 2 fois (par exemple 5 + 5), le même jour, sur les mêmes vols.
 - **Jamais de prix inventé** : sans résultat, la page affiche « pas de vol trouvé ». Si une recherche
   échoue, la page montre les derniers vrais prix connus avec leur date ; si toutes échouent, rien
   n'est modifié et le workflow est marqué en échec (GitHub vous envoie un e-mail).
@@ -92,6 +94,7 @@ Elle s'affiche aussi en bandeau en haut de la page.
 
 ## Lancer à la main sur un ordinateur
 ```bash
-SERPAPI_KEY=xxx node scripts/maj-prix.mjs
+pip install -r requirements.txt
+node scripts/maj-prix.mjs            # gratuit (Google Flights direct)
 python3 -m http.server   # puis ouvrir http://localhost:8000
 ```
