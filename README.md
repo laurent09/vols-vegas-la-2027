@@ -78,8 +78,8 @@ Elle s'affiche aussi en bandeau en haut de la page.
   et ne garde que les deux créneaux qui tombent à 8h30 et 19h30 à Paris (été comme hiver).
   GitHub peut retarder une exécution planifiée de quelques minutes à une demi-heure.
 - **Recherches** : 2 allers × 7 retours = 14. Retour Las Vegas = aller-retour ; retour Los Angeles =
-  billet multi-destinations (Paris → LAS + LAX → Paris). Paris = CDG et Orly. Classe éco, 1 adulte,
-  direct ou 1 escale. On garde les 5 offres les moins chères.
+  billet multi-destinations (Paris → LAS + LAX → Paris). Paris = CDG (source gratuite ; la variable
+  `AEROPORT_PARIS` permet de choisir ORY) ou CDG + Orly (SerpApi). Classe éco, direct ou 1 escale. On garde les 5 offres les moins chères.
 - **Prix** = toujours celui d'un seul billet aller + retour, jamais deux allers simples additionnés.
 - **Groupe de 10** : Google et les sites de réservation limitent à 9 passagers par réservation. La page
   indique de réserver en 2 fois (par exemple 5 + 5), le même jour, sur les mêmes vols.
@@ -89,7 +89,8 @@ Elle s'affiche aussi en bandeau en haut de la page.
 - **Historique** : `data/historique.json` garde le prix minimum par combinaison et par jour ;
   il alimente le graphique de la page.
 - **Bouton « Vérifier sur Google Flights »** : recherche préremplie (dates, aéroports, nombre de personnes).
-  Avec SerpApi, « Voir l'offre » ouvre la recherche Google Flights exacte qui a donné ces prix.
+  « Voir l'offre » ouvre la page Google Flights de ces vols précis (liste des sites où réserver)
+  quand Google l'a fournie, sinon la recherche qui a donné ces prix.
   Duffel ne fournit pas de page publique pour ses offres, ce bouton n'apparaît donc pas avec cette source.
 
 ## Lancer à la main sur un ordinateur
