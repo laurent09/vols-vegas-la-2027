@@ -22,8 +22,8 @@ from fast_flights.fetcher import _extract_wiz_global_value, fetch_flights_html
 from fast_flights.session import ShoppingContext
 
 PARIS = os.environ.get("AEROPORT_PARIS", "CDG")
-NB_OFFRES = 5
-MAX_ESCALES = 1
+NB_OFFRES = int(os.environ.get("NB_OFFRES", "12"))
+MAX_ESCALES = int(os.environ.get("MAX_ESCALES", "2"))  # 0 direct, 1 ou 2 escales
 DETAILS_RETOUR = int(os.environ.get("GOOGLE_DETAILS_RETOUR", "3"))
 GROUPE = min(9, int(os.environ.get("GROUPE_RECHERCHE", "1")))  # 1 = désactivé (Google ignore souvent le nombre de passagers)  # Google : 9 passagers maximum
 appels = 0
@@ -188,20 +188,41 @@ def main():
     if not allers:
         raise RuntimeError("réponse vide de Google (aucun vol ou recherche échouée)")
 
-    # Dédoublonnage (même vols) puis top 5
-    vus, top = set(), []
+    # Dédoublonnage (mêmes vols), puis une sélection VARIÉE : les moins chers, mais aussi
+    # le meilleur direct, le plus rapide et le meilleur de chaque nombre d'escales.
+    vus, uniques = set(), []
     for f in allers:
-        if signature(f) in vus:
-            continue
-        vus.add(signature(f))
-        top.append(f)
-        if len(top) == NB_OFFRES:
-            break
+        if signature(f) not in vus:
+            vus.add(signature(f))
+            uniques.append(f)
+    def duree_tot(f):
+        t = trajet(f)
+        return t["duree_min"] or 10**6
+    choisis = []
+    for n in range(MAX_ESCALES + 1):  # meilleur prix par nombre d'escales
+        meilleur = next((f for f in uniques if len(f.flights) - 1 == n), None)
+        if meilleur:
+            choisis.append(meilleur)
+    choisis.append(min(uniques, key=duree_tot))  # le plus rapide
+    for f in uniques:  # puis compléter par prix croissant
+        choisis.append(f)
+    top, vus = [], set()
+    for f in choisis:
+        if signature(f) not in vus:
+            vus.add(signature(f))
+            top.append(f)
+    top = sorted(top[:NB_OFFRES], key=lambda f: f.price)
+    # Horaires du retour : les moins chers + le meilleur direct + le plus rapide
+    a_detailler = {signature(f) for f in top[:DETAILS_RETOUR]}
+    direct = next((f for f in top if len(f.flights) == 1), None)
+    if direct:
+        a_detailler.add(signature(direct))
+    a_detailler.add(signature(min(top, key=duree_tot)))
 
     offres = []
     for i, f in enumerate(top):
         retour, lien, cie_retour = None, None, []
-        if i < DETAILS_RETOUR and f.select_token:
+        if signature(f) in a_detailler and f.select_token:
             try:
                 s2 = s1.select(f)
                 retours = sorted(resultats(s2), key=lambda r: r.price)

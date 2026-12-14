@@ -20,10 +20,10 @@ export const RETOURS = [
 export const SEUILS = { la: 650, vegas: 600 };
 
 // Nombre d'offres conservées par recherche
-export const NB_OFFRES = 5;
+export const NB_OFFRES = 12;
 
-// Escales maximum par trajet (1 = direct ou 1 escale)
-export const MAX_ESCALES = 1;
+// Escales maximum par trajet (0 = direct seulement, 2 = jusqu à 2 escales)
+export const MAX_ESCALES = 2;
 
 export function combinaisons() {
   const out = [];

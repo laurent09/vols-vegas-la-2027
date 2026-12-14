@@ -83,7 +83,7 @@ Elle s'affiche aussi en bandeau en haut de la page.
   GitHub peut retarder une exécution planifiée de quelques minutes à une demi-heure.
 - **Recherches** : 3 allers (22, 23 ou 24 oct.) × 7 retours = 21. Retour Las Vegas = aller-retour ; retour Los Angeles =
   billet multi-destinations (Paris → LAS + LAX → Paris). Paris = CDG (source gratuite ; la variable
-  `AEROPORT_PARIS` permet de choisir ORY) ou CDG + Orly (SerpApi). Classe éco, direct ou 1 escale. On garde les 5 offres les moins chères.
+  `AEROPORT_PARIS` permet de choisir ORY) ou CDG + Orly (SerpApi). Classe éco, direct, 1 ou 2 escales (`MAX_ESCALES`). On garde jusqu'à 12 offres variées : les moins chères, le meilleur direct, le meilleur avec 1 et 2 escales, le plus rapide.
 - **Prix** = toujours celui d'un seul billet aller + retour, jamais deux allers simples additionnés.
 - **Groupe de 10** : Google et les sites de réservation limitent à 9 passagers par réservation. La page
   indique de réserver en 2 fois (par exemple 5 + 5), le même jour, sur les mêmes vols.

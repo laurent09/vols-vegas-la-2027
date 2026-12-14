@@ -2,187 +2,304 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vols Vegas / LA 2027</title>
-<meta name="description" content="Prix réels des vols Paris → Las Vegas, retour depuis Las Vegas ou Los Angeles, octobre-novembre 2027.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fdf2ec">
+<title>Vegas & Los Angeles · octobre 2027</title>
+<meta name="description" content="Les meilleurs prix pour partir ensemble : Paris → Las Vegas, retour depuis Las Vegas ou Los Angeles, octobre-novembre 2027.">
 <style>
   :root {
-    --bleu: #1a56db; --bleu-clair: #e8efff;
-    --rouge: #c81e1e; --rouge-clair: #fdecec;
-    --vert: #0e7c3a; --vert-clair: #e3f6ea;
-    --encre: #1f2328; --gris: #4b5563; --fond: #f3f4f6; --carte: #fff; --bord: #cfd4da;
-    --orange: #ff6600; --alerte: #fff4ce; --alerte-bord: #e3a008;
+    --fond: #f5f6fa; --carte: #ffffff; --ligne: #e4e7ee; --ligne-forte: #cfd5e1;
+    --texte: #1c2333; --doux: #586174; --tres-doux: #7a8396;
+    --bleu: #2d5be3; --bleu-pale: #edf2ff;
+    --rose: #c93a57; --rose-pale: #fdf0f3;
+    --vert: #1d7f55; --vert-pale: #eaf7f0;
+    --ambre: #8a5a00; --ambre-pale: #fff6e3;
+    --accent: var(--bleu);
+    --ombre: 0 1px 2px rgba(28, 35, 51, .05), 0 6px 20px rgba(28, 35, 51, .06);
+    --rayon: 20px;
   }
   * { box-sizing: border-box; }
-  html { font-size: 18px; }
+  html { font-size: 18px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
   body {
-    margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    color: var(--encre); background: var(--fond); line-height: 1.35;
-    padding-bottom: 120px;
+    margin: 0; background: var(--fond); color: var(--texte); line-height: 1.5;
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding-bottom: calc(108px + env(safe-area-inset-bottom));
   }
-  .haut { background: var(--encre); color: #fff; padding: 18px 16px 14px; }
-  .haut .in { max-width: 760px; margin: 0 auto; }
-  .haut h1 { font-size: 1.5rem; margin: 0 0 4px; }
-  .haut p { margin: 0; opacity: .85; }
-  main { max-width: 760px; margin: 0 auto; padding: 12px 12px; }
-  h2 { font-size: 1.25rem; margin: 0 0 10px; }
-  section.bloc { background: var(--carte); border-radius: 14px; padding: 16px; margin: 12px 0; border: 1px solid var(--bord); }
-  .sous { color: var(--gris); margin: 0 0 10px; }
-  .bandeau { background: var(--alerte); border: 2px solid var(--alerte-bord); border-radius: 14px; padding: 14px 16px; margin: 12px 0; }
-  .bandeau strong { font-size: 1.15rem; display: block; margin-bottom: 6px; }
-  .bandeau ul { margin: 0; padding-left: 20px; }
-  .info { background: var(--bleu-clair); border-radius: 12px; padding: 12px 14px; margin: 10px 0; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  button { font: inherit; color: inherit; }
+  :focus-visible { outline: 3px solid var(--bleu); outline-offset: 2px; }
+  .mur { max-width: 720px; margin: 0 auto; padding: 0 16px; }
 
-  /* Personnes */
-  .compteur { display: flex; align-items: center; gap: 14px; }
-  .compteur button {
-    width: 64px; height: 64px; font-size: 2rem; font-weight: 700; border-radius: 14px;
-    border: 2px solid var(--encre); background: #fff; color: var(--encre); cursor: pointer;
+  /* En-tête */
+  header {
+    background: linear-gradient(160deg, #fde9df 0%, #f3e8fb 55%, #e7eeff 100%);
+    padding: 28px 0 64px;
   }
-  .compteur button:disabled { opacity: .3; }
-  .compteur output { font-size: 2.2rem; font-weight: 800; min-width: 2ch; text-align: center; }
-  .compteur span { font-size: 1.1rem; color: var(--gris); }
+  .sur-titre { color: var(--doux); font-weight: 600; margin: 0; }
+  h1 { font-size: 1.9rem; line-height: 1.15; margin: 4px 0 10px; letter-spacing: -0.01em; }
+  .pastille {
+    display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,.75);
+    border-radius: 999px; padding: 6px 14px; color: var(--doux);
+  }
+  .pastille::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #2fb36b; }
+  .pastille.vieux::before { background: #e3a008; }
 
-  /* Grille de vols (une colonne par date) */
-  .titre-grille { color: #fff; padding: 14px 16px; border-radius: 4px; margin: 0 0 4px; }
-  .titre-grille b { display: block; font-size: 1.2rem; }
-  .titre-grille.bleu { background: var(--bleu); } .titre-grille.rouge { background: var(--rouge); } .titre-grille.vert { background: var(--vert); }
-  .nav { display: flex; align-items: stretch; gap: 2px; margin-top: 6px; }
-  .fleche {
-    flex: 0 0 34px; min-height: 64px; border: 0; background: none; cursor: pointer;
-    color: var(--orange); font-size: 2rem; font-weight: 900; padding: 0;
+  main { margin-top: -44px; }
+  .carte { background: var(--carte); border-radius: var(--rayon); box-shadow: var(--ombre); padding: 20px; margin-bottom: 16px; }
+  h2 { font-size: 1.2rem; margin: 0 0 4px; display: flex; align-items: center; gap: 10px; }
+  .num {
+    flex: 0 0 auto; width: 30px; height: 30px; border-radius: 50%; display: inline-grid; place-items: center;
+    background: var(--bleu-pale); color: var(--bleu); font-size: 1rem; font-weight: 800;
   }
-  .fleche:disabled { visibility: hidden; }
-  .cols { flex: 1; display: grid; gap: 8px; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); }
-  .jourcol {
-    min-height: 64px; border: 0; border-bottom: 4px solid transparent; background: none; cursor: pointer;
-    font: inherit; color: var(--encre); text-align: center; padding: 4px 2px; line-height: 1.2;
-  }
-  .jourcol b { display: block; }
-  .jourcol small { display: block; font-size: 1rem; color: var(--gris); font-weight: 600; white-space: nowrap; }
-  .jourcol.actif { border-bottom-color: currentColor; }
-  .bleu .jourcol.actif { color: var(--bleu); } .rouge .jourcol.actif { color: var(--rouge); } .vert .jourcol.actif { color: var(--vert); }
-  .cartes { display: grid; gap: 10px; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); margin: 6px 0 0; align-items: start; }
-  .colonne { display: flex; flex-direction: column; gap: 10px; }
-  .vol {
-    display: block; width: 100%; padding: 0; text-align: left; font: inherit; color: var(--encre); cursor: pointer;
-    background: #fff; border: 2px solid var(--bord); border-radius: 2px; overflow: hidden;
-  }
-  .vol .h { background: #2b2f33; color: #fff; padding: 6px 10px; white-space: nowrap; display: grid; grid-template-columns: auto 1fr; column-gap: 6px; }
-  .vol .h span:nth-child(even) { text-align: right; font-weight: 700; }
-  .vol .h sup { font-size: 1rem; color: #ffb27a; vertical-align: baseline; margin-left: 2px; }
-  .vol .bas { background: var(--orange); color: #fff; font-weight: 800; text-align: center; padding: 6px 4px; letter-spacing: .02em; }
-  .vol .b { padding: 10px 8px; }
-  .vol .prix { display: flex; justify-content: space-between; align-items: center; font-size: 1.4rem; font-weight: 800; white-space: nowrap; }
-  .vol .plus { color: var(--orange); font-size: 1.6rem; font-weight: 400; line-height: 1; }
-  .vol .det { color: var(--gris); margin-top: 6px; overflow-wrap: break-word; }
-  .vol.sel { border-color: var(--orange); box-shadow: 0 0 0 3px var(--orange); }
-  .vol.sel .plus::after { content: ""; }
-  .vide-col { color: var(--gris); text-align: center; padding: 14px 4px; border: 2px dashed var(--bord); }
+  .aide { color: var(--doux); margin: 0 0 14px; }
 
-  .choixretour { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
-  .choixretour button {
-    min-height: 64px; border-radius: 12px; border: 2px solid currentColor; background: #fff; cursor: pointer;
-    font: inherit; font-weight: 800; padding: 8px; line-height: 1.2;
-  }
-  .choixretour button small { display: block; font-weight: 600; font-size: 1rem; }
-  .choixretour .rouge { color: var(--rouge); } .choixretour .vert { color: var(--vert); }
-  .choixretour .rouge.actif { background: var(--rouge); color: #fff; } .choixretour .vert.actif { background: var(--vert); color: #fff; }
+  /* Meilleur plan */
+  .plan { border: 1px solid #f1dccf; }
+  .plan .etiquette { color: var(--doux); font-weight: 600; }
+  .plan .prix-gros { font-size: 2.6rem; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; }
+  .plan .prix-gros small { font-size: 1.05rem; font-weight: 600; color: var(--doux); letter-spacing: 0; }
+  .plan .total { font-weight: 700; margin: 2px 0 12px; }
+  .plan ul { list-style: none; padding: 0; margin: 0 0 16px; color: var(--doux); }
+  .plan li { padding: 2px 0; }
+  .plan li strong { color: var(--texte); font-weight: 600; }
 
-  /* Détail des offres */
-  .resume { font-size: 1.1rem; font-weight: 800; margin: 18px 4px 4px; }
-  .offre { background: var(--carte); border: 1px solid var(--bord); border-radius: 14px; padding: 16px; margin: 12px 0; scroll-margin-top: 12px; }
-  .offre.meilleure { border: 3px solid var(--encre); }
-  .offre.sel { border: 3px solid var(--orange); }
-  .tete { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; flex-wrap: wrap; }
-  .compagnie { font-weight: 800; font-size: 1.15rem; }
-  .badge { display: inline-block; background: var(--orange); color: #fff; border-radius: 6px; padding: 2px 10px; font-size: 1rem; font-weight: 800; margin-bottom: 6px; }
-  .offre .pp { font-size: 2.1rem; font-weight: 900; line-height: 1; text-align: right; }
-  .offre .pp small { font-size: 1rem; font-weight: 600; }
-  .offre .tot { font-size: 1.05rem; color: var(--gris); margin-top: 4px; text-align: right; }
-  .trajet { border-left: 6px solid; padding: 6px 0 6px 12px; margin: 14px 0; }
-  .trajet.bleu { border-color: var(--bleu); } .trajet.rouge { border-color: var(--rouge); } .trajet.vert { border-color: var(--vert); }
-  .trajet .t { font-weight: 800; }
-  .trajet.bleu .t { color: var(--bleu); } .trajet.rouge .t { color: var(--rouge); } .trajet.vert .t { color: var(--vert); }
-  .horaires { font-size: 1.2rem; font-weight: 800; }
-  .detail { color: var(--gris); }
-  .segments { list-style: none; margin: 8px 0 0; padding: 0; }
-  .segments li { padding: 6px 0; border-top: 1px dashed var(--bord); }
-  .segments li.escale { color: #8a5a00; font-weight: 600; }
-  .boutons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
-  .btn {
-    flex: 1 1 200px; min-height: 52px; display: flex; align-items: center; justify-content: center;
-    padding: 10px 14px; border-radius: 12px; font-weight: 800; text-decoration: none; text-align: center;
-    background: var(--orange); color: #fff; border: 2px solid var(--orange);
+  .bouton {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 12px 20px;
+    border-radius: 14px; border: 0; background: var(--texte); color: #fff; font-weight: 700; text-decoration: none; cursor: pointer;
   }
-  .btn.secondaire { background: #fff; color: var(--encre); border-color: var(--encre); }
-  .vide { background: var(--carte); border: 2px dashed var(--bord); border-radius: 14px; padding: 20px; text-align: center; font-weight: 700; }
+  .bouton.leger { background: var(--bleu-pale); color: var(--bleu); }
+  .bouton.contour { background: #fff; color: var(--texte); box-shadow: inset 0 0 0 1.5px var(--ligne-forte); }
+  .bouton.large { width: 100%; }
 
+  /* Bandeau d'info */
+  .note { border-radius: 16px; padding: 14px 16px; margin-bottom: 16px; }
+  .note.baisse { background: var(--vert-pale); color: #145c3d; }
+  .note.info { background: var(--bleu-pale); color: #24408f; }
+  .note.attention { background: var(--ambre-pale); color: var(--ambre); }
+  .note strong { display: block; }
+  .note ul { margin: 6px 0 0; padding-left: 20px; }
+
+  /* Voyageurs */
+  .compteur { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .compteur .val { font-size: 2rem; font-weight: 800; min-width: 3ch; text-align: center; }
+  .compteur .val small { display: block; font-size: 1rem; font-weight: 600; color: var(--doux); margin-top: -4px; }
+  .rond {
+    width: 56px; height: 56px; border-radius: 50%; border: 0; cursor: pointer; font-size: 1.8rem; line-height: 1;
+    background: var(--fond); color: var(--texte);
+  }
+  .rond:disabled { opacity: .35; cursor: default; }
+
+  /* Choix du voyage */
+  .voyages { display: grid; gap: 12px; }
+  @media (min-width: 560px) { .voyages { grid-template-columns: 1fr 1fr; } }
+  .voyage {
+    text-align: left; cursor: pointer; border-radius: 16px; padding: 16px 48px 16px 16px; background: #fff;
+    border: 2px solid var(--ligne); display: grid; gap: 2px; position: relative; transition: border-color .15s, background .15s;
+  }
+  .voyage .titre { font-weight: 800; font-size: 1.1rem; }
+  .voyage .desc { color: var(--doux); }
+  .voyage .des { margin-top: 6px; font-weight: 700; }
+  .voyage[aria-pressed="true"].las { border-color: var(--rose); background: var(--rose-pale); }
+  .voyage[aria-pressed="true"].lax { border-color: var(--vert); background: var(--vert-pale); }
+  .voyage .coche { position: absolute; top: 14px; right: 14px; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--ligne-forte); }
+  .voyage[aria-pressed="true"] .coche { border: 0; display: grid; place-items: center; color: #fff; font-size: 1rem; }
+  .voyage[aria-pressed="true"].las .coche { background: var(--rose); }
+  .voyage[aria-pressed="true"].lax .coche { background: var(--vert); }
+  .voyage[aria-pressed="true"] .coche::after { content: "✓"; }
+
+  /* Dates */
+  .sous-titre { font-weight: 700; margin: 18px 0 8px; display: flex; align-items: center; gap: 8px; }
+  .sous-titre:first-of-type { margin-top: 4px; }
+  .point { width: 12px; height: 12px; border-radius: 50%; flex: 0 0 auto; }
+  .dates { display: flex; gap: 10px; overflow-x: auto; padding: 4px 2px 8px; margin: 0 -2px; scrollbar-width: thin; scroll-snap-type: x proximity; }
+  .date {
+    flex: 0 0 auto; min-width: 104px; min-height: 76px; scroll-snap-align: start; cursor: pointer;
+    border-radius: 14px; border: 2px solid var(--ligne); background: #fff; padding: 8px 12px; text-align: center; line-height: 1.3;
+    transition: border-color .15s, background .15s;
+  }
+  .date .j { font-weight: 700; display: block; }
+  .date .p { display: block; color: var(--doux); }
+  .date .p.top { color: var(--vert); font-weight: 700; }
+  .date[aria-pressed="true"] { color: #fff; border-color: transparent; }
+  .date[aria-pressed="true"] .p { color: #fff; opacity: .92; }
+  .dates.aller .date[aria-pressed="true"] { background: var(--bleu); }
+  .dates.las .date[aria-pressed="true"] { background: var(--rose); }
+  .dates.lax .date[aria-pressed="true"] { background: var(--vert); }
+
+  /* Tableau des prix */
+  details.tableau { margin-top: 14px; border-top: 1px solid var(--ligne); padding-top: 12px; }
+  details.tableau summary { cursor: pointer; font-weight: 700; color: var(--bleu); min-height: 44px; display: flex; align-items: center; }
+  .grille-prix { width: 100%; border-collapse: separate; border-spacing: 6px; margin: 6px -6px 0; }
+  .grille-prix th { font-weight: 600; color: var(--doux); text-align: center; padding: 2px; white-space: nowrap; }
+  .grille-prix th[scope="row"] { text-align: left; white-space: nowrap; }
+  .grille-prix td { padding: 0; }
+  .case {
+    width: 100%; min-height: 48px; border-radius: 10px; border: 2px solid transparent; cursor: pointer; font-weight: 700; white-space: nowrap; padding: 4px 2px;
+    background: var(--fond);
+  }
+  .case.bon { background: var(--vert-pale); color: #145c3d; }
+  .case.meilleur { background: #cdeedc; color: #0f4a31; }
+  .case[aria-pressed="true"] { border-color: var(--texte); }
+  .case:disabled { color: var(--tres-doux); font-weight: 600; cursor: default; }
+  .legende-grille { color: var(--doux); margin: 6px 0 0; }
+
+  /* Filtres */
+  .filtres { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 10px; margin: 8px -2px 0; }
+  .filtre {
+    flex: 0 0 auto; min-height: 48px; padding: 8px 16px; border-radius: 999px; cursor: pointer;
+    border: 1.5px solid var(--ligne-forte); background: #fff; font-weight: 600; white-space: nowrap;
+  }
+  .filtre small { font-size: 1rem; color: var(--doux); font-weight: 500; margin-left: 4px; }
+  .filtre[aria-pressed="true"] { background: var(--texte); color: #fff; border-color: var(--texte); }
+  .filtre[aria-pressed="true"] small { color: #d7dbe5; }
+  .filtre:disabled { opacity: .45; cursor: default; }
+  .tri { display: flex; width: 100%; background: var(--fond); border-radius: 12px; padding: 4px; margin-top: 4px; }
+  .tri button { flex: 1; white-space: nowrap; border: 0; background: none; min-height: 44px; padding: 6px 14px; border-radius: 9px; cursor: pointer; font-weight: 600; color: var(--doux); }
+  .tri button[aria-pressed="true"] { background: #fff; color: var(--texte); box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+
+  /* Cartes de vol */
+  .vols { display: grid; gap: 14px; margin-top: 14px; }
+  .vol { border: 1.5px solid var(--ligne); border-radius: 18px; padding: 18px; background: #fff; scroll-margin-top: 16px; transition: border-color .15s, box-shadow .15s; }
+  .vol.choisi { border-color: var(--texte); box-shadow: 0 0 0 1px var(--texte); }
+  .vol .haut { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+  .vol .cie { font-weight: 700; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .badge { border-radius: 8px; padding: 1px 10px; font-weight: 600; }
+  .badge.moins-cher { background: var(--vert-pale); color: #145c3d; }
+  .badge.rapide { background: var(--bleu-pale); color: #24408f; }
+  .badge.direct { background: #f3ecff; color: #5b34b0; }
+  .vol .prix { text-align: right; white-space: nowrap; }
+  .vol .prix b { font-size: 1.7rem; font-weight: 800; letter-spacing: -0.01em; display: block; line-height: 1.15; }
+  .vol .prix span { color: var(--doux); }
+
+  .trajet { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--ligne); }
+  .trajet .qui { font-weight: 700; display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .ligne-temps { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; }
+  .ligne-temps .bout { line-height: 1.2; }
+  .ligne-temps .bout b { font-size: 1.3rem; display: block; }
+  .ligne-temps .bout span { color: var(--doux); }
+  .ligne-temps .bout.fin { text-align: right; }
+  .ligne-temps sup { font-size: 1rem; color: var(--rose); font-weight: 700; margin-left: 2px; vertical-align: baseline; }
+  .milieu { text-align: center; color: var(--doux); line-height: 1.25; min-width: 0; }
+  .milieu .barre-vol { position: relative; height: 2px; background: var(--ligne-forte); margin: 6px 0; }
+  .milieu .barre-vol i { position: absolute; top: -5px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2px solid var(--doux); transform: translateX(-50%); }
+  .milieu .escale-txt { color: var(--ambre); font-weight: 600; }
+  .milieu .direct-txt { color: #5b34b0; font-weight: 600; }
+  .segments { margin: 10px 0 0; padding: 2px 0 2px 12px; list-style: none; color: var(--doux); border-left: 2px solid var(--ligne); }
+  .segments li { padding: 3px 0; }
+  .segments li.attente { color: var(--ambre); }
+  .sans-detail { color: var(--doux); margin: 0; }
+
+  .actions { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 16px; }
+  @media (min-width: 480px) { .actions { grid-template-columns: 1fr 1fr; } }
+  .plus-options { margin-top: 14px; }
+  .vide { text-align: center; color: var(--doux); padding: 24px 8px; border: 2px dashed var(--ligne); border-radius: 16px; }
+
+  /* Graphique */
   .graph svg { width: 100%; height: auto; display: block; }
-  .graph .legende { color: var(--gris); margin-top: 6px; }
 
+  /* FAQ */
+  .faq h3 { font-size: 1.05rem; margin: 16px 0 2px; }
+  .faq p { margin: 0; color: var(--doux); }
+
+  /* Barre du bas */
   .barre {
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
-    background: var(--orange); color: #fff; padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
-    box-shadow: 0 -4px 16px #0004;
+    background: rgba(255, 255, 255, .92); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px);
+    border-top: 1px solid var(--ligne); padding: 10px 0 calc(10px + env(safe-area-inset-bottom));
   }
-  .barre .in { max-width: 760px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-  .barre .lab { font-size: 1rem; }
-  .barre .val { font-size: 1.6rem; font-weight: 900; line-height: 1.1; }
-  .barre .droite { text-align: right; }
-  footer { color: var(--gris); font-size: 1rem; margin: 24px 4px; }
-  footer p { margin: 6px 0; }
-
+  .barre .mur { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .barre .lab { color: var(--doux); line-height: 1.25; }
+  .barre .val { font-size: 1.3rem; font-weight: 800; line-height: 1.25; }
+  .barre .bouton { min-height: 48px; padding: 10px 16px; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  footer { color: var(--doux); text-align: center; padding: 8px 0 24px; }
 </style>
 </head>
 <body>
-<header class="haut"><div class="in">
-  <h1>✈️ Vegas / LA — oct. 2027</h1>
-  <p id="maj">Chargement des prix…</p>
-</div></header>
-<main>
+<header>
+  <div class="mur">
+    <p class="sur-titre">Voyage entre amis · octobre 2027</p>
+    <h1>Las Vegas & Los Angeles</h1>
+    <span class="pastille" id="maj">Chargement des prix…</span>
+  </div>
+</header>
+
+<main class="mur">
+  <section class="carte plan" id="plan" aria-labelledby="titrePlan" hidden></section>
   <div id="alertes"></div>
 
-  <section class="bloc">
-    <h2>Combien de personnes ?</h2>
+  <section class="carte" aria-labelledby="t1">
+    <h2 id="t1"><span class="num">1</span>Combien de voyageurs ?</h2>
+    <p class="aide">Pour calculer le total du groupe.</p>
     <div class="compteur">
-      <button type="button" id="moins" aria-label="Une personne de moins">−</button>
-      <output id="nb" aria-live="polite">1</output>
-      <span id="nbLabel">personne</span>
-      <button type="button" id="plus" aria-label="Une personne de plus">+</button>
+      <button type="button" class="rond" id="moins" aria-label="Un voyageur de moins">−</button>
+      <div class="val" aria-live="polite"><span id="nb">1</span><small id="nbLabel">voyageur</small></div>
+      <button type="button" class="rond" id="plus" aria-label="Un voyageur de plus">+</button>
     </div>
   </section>
 
-  <section class="bloc">
-    <div class="titre-grille bleu"><b>Aller · Paris → Las Vegas</b><span id="sousAller"></span></div>
-    <div id="grilleAller" class="bleu"></div>
+  <section class="carte" aria-labelledby="t2">
+    <h2 id="t2"><span class="num">2</span>Quel voyage ?</h2>
+    <p class="aide">Tout le monde part de Paris vers Las Vegas. La question, c'est d'où on rentre.</p>
+    <div class="voyages" id="voyages"></div>
   </section>
 
-  <section class="bloc">
-    <h2>Retour vers Paris</h2>
-    <div class="choixretour" id="choixRetour"></div>
-    <div class="titre-grille" id="titreRetour"></div>
-    <div id="grilleRetour"></div>
+  <section class="carte" aria-labelledby="t3">
+    <h2 id="t3"><span class="num">3</span>Quelles dates ?</h2>
+    <p class="aide">Sous chaque date : le prix le plus bas, aller et retour compris.</p>
+    <div class="sous-titre"><span class="point" style="background:var(--bleu)"></span>Départ de Paris</div>
+    <div class="dates aller" id="allers" role="group" aria-label="Date de départ"></div>
+    <div class="sous-titre" id="titreRetours"></div>
+    <div class="dates" id="retours" role="group" aria-label="Date de retour"></div>
+    <details class="tableau" id="tableau">
+      <summary>Voir tous les prix d'un coup d'œil</summary>
+      <div id="grillePrix"></div>
+    </details>
   </section>
 
-  <div id="resultats"></div>
+  <section class="carte" aria-labelledby="t4" id="sectionVols">
+    <h2 id="t4"><span class="num">4</span>Les vols</h2>
+    <p class="aide" id="resumeVols"></p>
+    <div class="filtres" id="filtres" role="group" aria-label="Nombre d'escales"></div>
+    <div class="tri" role="group" aria-label="Trier les vols">
+      <button type="button" data-tri="prix">Prix</button>
+      <button type="button" data-tri="duree">Durée</button>
+      <button type="button" data-tri="depart">Heure de départ</button>
+    </div>
+    <div id="infosGroupe"></div>
+    <div class="vols" id="vols"></div>
+    <div id="plusOptions"></div>
+  </section>
 
-  <section class="bloc graph" id="graph" hidden>
-    <h2>Évolution du prix le plus bas</h2>
+  <section class="carte graph" id="graph" aria-labelledby="t5" hidden>
+    <h2 id="t5">Comment le prix évolue</h2>
+    <p class="aide">Prix le plus bas par jour pour les dates choisies.</p>
     <div id="graphZone"></div>
   </section>
 
-  <footer>
-    <p>Prix réels récupérés automatiquement 2 fois par jour (8h30 et 19h30, heure de Paris). Aucune réservation sur ce site : les prix peuvent changer, vérifiez toujours avant d'acheter.</p>
-    <p>Prix = un seul billet aller + retour par adulte, taxes incluses, classe économique, direct ou 1 escale. Le nombre de places restantes n'est pas fourni par Google Flights.</p>
-    <p id="source"></p>
-  </footer>
+  <section class="carte faq" aria-labelledby="t6">
+    <h2 id="t6">Bon à savoir</h2>
+    <h3>D'où viennent les prix ?</h3>
+    <p>De Google Flights, relevés automatiquement chaque jour à 8h30 et 19h30. Ce sont de vrais prix, taxes comprises, en classe économique, pour un seul billet aller + retour.</p>
+    <h3>Peut-on réserver ici ?</h3>
+    <p>Non, cette page sert à comparer. Le bouton « Voir l'offre » ouvre Google Flights, qui liste les sites où acheter.</p>
+    <h3>Comment réserver à plus de 9 ?</h3>
+    <p>Les sites limitent une réservation à 9 personnes. À 10, faites deux réservations (par exemple 5 + 5), le même jour, sur exactement les mêmes vols.</p>
+    <h3>Le prix sera-t-il le même pour tout le groupe ?</h3>
+    <p>Le prix affiché est celui d'une place. S'il reste peu de places à ce tarif, il peut monter un peu pour un groupe : vérifiez avec « Vérifier sur Google Flights », prérempli pour votre nombre de voyageurs (9 au maximum).</p>
+    <p style="margin-top:12px" id="source"></p>
+  </section>
+  <footer>Comparateur de prix · aucune réservation sur ce site</footer>
 </main>
 
 <div class="barre" role="status" aria-live="polite">
-  <div class="in">
-    <div><div class="lab" id="barreLabPP">Meilleur prix / pers.</div><div class="val" id="barrePP">—</div></div>
-    <div class="droite"><div class="lab" id="barreLab">Total 1 pers.</div><div class="val" id="barreTot">—</div></div>
+  <div class="mur">
+    <div>
+      <div class="lab" id="barreLab">Votre sélection</div>
+      <div class="val" id="barreVal">—</div>
+    </div>
+    <button type="button" class="bouton" id="barreBtn">Voir</button>
   </div>
 </div>
 
@@ -194,322 +311,346 @@ const RETOURS = [
   { depuis: 'LAX', date: '2027-11-05' }, { depuis: 'LAX', date: '2027-11-06' },
 ];
 const SEUILS = { LAS: 600, LAX: 650 };
-const visibles = () => (innerWidth < 560 ? 2 : 3); // colonnes de dates affichées à la fois
+const VISIBLES_DEPART = 5;
 
 const $ = (id) => document.getElementById(id);
-const euros = (n) => n == null ? '—' : n.toLocaleString('fr-FR', { maximumFractionDigits: 0 }) + ' €';
-const jour = (iso) => new Date(iso.slice(0, 10) + 'T12:00:00Z').toLocaleDateString('fr-FR', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
-const jourSem = (iso) => new Date(iso.slice(0, 10) + 'T12:00:00Z').toLocaleDateString('fr-FR', { weekday: 'short', timeZone: 'UTC' });
-const jourNum = (iso) => new Date(iso.slice(0, 10) + 'T12:00:00Z').toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+const euros = (n) => n == null ? '—' : Math.round(n).toLocaleString('fr-FR') + ' €';
+const dt = (iso, o) => new Date(iso.slice(0, 10) + 'T12:00:00Z').toLocaleDateString('fr-FR', { timeZone: 'UTC', ...o });
+const jour = (iso) => dt(iso, { weekday: 'short', day: 'numeric', month: 'short' });
+const jourLong = (iso) => dt(iso, { weekday: 'long', day: 'numeric', month: 'long' });
 const hm = (iso) => iso ? iso.slice(11, 16) : '—';
-const heure = (iso) => iso ? iso.slice(11, 16).replace(':', 'h') : '?';
 const duree = (m) => m == null ? '' : `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')}`;
 const idCombo = (a, r) => `${a}_${r.depuis}_${r.date}`;
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const ville = (d) => d === 'LAS' ? 'Las Vegas' : 'Los Angeles';
-const couleur = (d) => d === 'LAS' ? 'rouge' : 'vert';
+const couleur = (d) => d === 'LAS' ? 'var(--rose)' : 'var(--vert)';
 const joursEcart = (a, b) => Math.round((new Date(b.slice(0, 10)) - new Date(a.slice(0, 10))) / 864e5);
+const nbEsc = (o) => o.aller?.escales?.length ?? 0;
+const escMax = (o) => Math.max(nbEsc(o), o.retour?.escales?.length ?? 0);
+const dureeTot = (o) => (o.aller?.duree_min ?? 9e9) + (o.retour?.duree_min ?? 0);
+const retoursDe = (dep) => RETOURS.filter((r) => r.depuis === dep);
+const nomCourt = (n) => String(n || '').replace(/^A[ée]roport (international )?(de |d'|du |des )?/i, '').replace(/ International Airport$/i, '');
 
 let DATA = { combinaisons: {}, alertes: [] }, HISTO = { combinaisons: {} };
 const etat = {
   nb: Math.min(20, Math.max(1, +localStorage.getItem('nb') || 10)),
-  aller: null, retour: null, choix: null, // choix = index de l'offre sélectionnée (dans la liste triée)
-  decalAller: 0, decalRetour: 0,
+  aller: null, retour: null, filtre: 'tous', tri: 'prix', tout: false, choix: null,
 };
 
-// ---- Lien Google Flights prérempli (paramètre « tfs » = protobuf encodé en base64) ----
+// ---- Lien Google Flights prérempli (paramètre « tfs ») ----
 function varint(n) { const o = []; while (n > 127) { o.push((n & 127) | 128); n >>>= 7; } o.push(n); return o; }
 function champ(num, bytes) { return [...varint((num << 3) | 2), ...varint(bytes.length), ...bytes]; }
 function champNum(num, n) { return [...varint(num << 3), ...varint(n)]; }
 const txt = (s) => [...new TextEncoder().encode(s)];
 const aeroport = (code) => [...champNum(1, 1), ...champ(2, txt(code))];
-function trajetPB(date, de, vers) {
-  return [...champ(2, txt(date)), ...de.flatMap((c) => champ(13, aeroport(c))), ...vers.flatMap((c) => champ(14, aeroport(c)))];
-}
+const trajetPB = (date, de, vers) => [...champ(2, txt(date)), ...de.flatMap((c) => champ(13, aeroport(c))), ...vers.flatMap((c) => champ(14, aeroport(c)))];
 function lienGoogleFlights(aller, retour, nb) {
   const paris = ['ORY', 'CDG'];
-  const trajets = [trajetPB(aller, paris, ['LAS']), trajetPB(retour.date, [retour.depuis], paris)];
   const octets = [
-    ...trajets.flatMap((t) => champ(3, t)),
-    ...Array.from({ length: nb }, () => champNum(8, 1)).flat(), // adultes
-    ...champNum(9, 1),                                         // économique
-    ...champNum(19, retour.depuis === 'LAS' ? 1 : 3),          // 1 = aller-retour, 3 = multi-destinations
+    ...[trajetPB(aller, paris, ['LAS']), trajetPB(retour.date, [retour.depuis], paris)].flatMap((t) => champ(3, t)),
+    ...Array.from({ length: nb }, () => champNum(8, 1)).flat(),
+    ...champNum(9, 1),
+    ...champNum(19, retour.depuis === 'LAS' ? 1 : 3),
   ];
   const tfs = btoa(String.fromCharCode(...octets)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
   return `https://www.google.com/travel/flights/search?tfs=${tfs}&hl=fr&curr=EUR`;
 }
 
-// ---- Calculs ----
+// ---- Données ----
 const combo = (a, r) => DATA.combinaisons[idCombo(a, r)];
 const valide = (c) => c && (c.statut === 'ok' || c.statut === 'ancien') && c.offres?.length;
 const prixPour = (o) => (etat.nb >= 2 && o.prix_groupe ? o.prix_groupe : o.prix);
-const offresTriees = (c) => valide(c) ? [...c.offres].sort((x, y) => prixPour(x) - prixPour(y)) : [];
-const minCombo = (a, r) => { const o = offresTriees(combo(a, r)); return o.length ? prixPour(o[0]) : null; };
-const minDe = (vals) => { const v = vals.filter((x) => x != null); return v.length ? Math.min(...v) : null; };
-const retoursDe = (dep) => RETOURS.filter((r) => r.depuis === dep);
+const offres = (a, r) => { const c = combo(a, r); return valide(c) ? c.offres : []; };
+const minCombo = (a, r) => { const o = offres(a, r); return o.length ? Math.min(...o.map(prixPour)) : null; };
+const minDe = (v) => { const x = v.filter((n) => n != null); return x.length ? Math.min(...x) : null; };
+const minVoyage = (dep) => minDe(ALLERS.flatMap((a) => retoursDe(dep).map((r) => minCombo(a, r))));
 
-function choisirParDefaut() {
+function meilleurPlan() {
   let best = null;
   for (const a of ALLERS) for (const r of RETOURS) {
-    const m = minCombo(a, r);
-    if (m != null && (!best || m < best.m)) best = { a, r, m };
+    for (const o of offres(a, r)) if (!best || prixPour(o) < prixPour(best.o)) best = { a, r, o };
   }
-  etat.aller = best ? best.a : ALLERS[1];
-  etat.retour = best ? best.r : RETOURS[0];
-  etat.choix = best ? 0 : null;
-  recentrer();
-}
-function recentrer() {
-  const ia = ALLERS.indexOf(etat.aller);
-  etat.decalAller = Math.max(0, Math.min(ia - 1, ALLERS.length - visibles()));
-  const liste = retoursDe(etat.retour.depuis);
-  const ir = liste.indexOf(etat.retour);
-  etat.decalRetour = Math.max(0, Math.min(ir - 1, liste.length - visibles()));
+  return best;
 }
 
-// ---- Une case « vol » façon grille de compagnie ----
-function caseVol({ o, t, actif, bas, label, onClick }) {
+function choisirParDefaut() {
+  const b = meilleurPlan();
+  etat.aller = b ? b.a : ALLERS[1];
+  etat.retour = b ? b.r : RETOURS[0];
+}
+
+// ---- Rendu : en-tête, plan, alertes ----
+function rendreEntete() {
+  const el = $('maj');
+  if (!DATA.maj) { el.textContent = 'En attente de la première mise à jour'; return; }
+  const h = (Date.now() - new Date(DATA.maj)) / 36e5;
+  const quand = h < 1 ? "il y a moins d'une heure" : h < 24 ? `il y a ${Math.round(h)} h` : `le ${new Date(DATA.maj).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', timeZone: 'Europe/Paris' })}`;
+  el.textContent = `Prix mis à jour ${quand}`;
+  el.title = new Date(DATA.maj).toLocaleString('fr-FR', { timeZone: 'Europe/Paris' });
+  el.classList.toggle('vieux', h > 26);
+
+  const al = (DATA.alertes || []).filter((a) => a.avant == null || a.avant - a.prix >= 10);
+  $('alertes').innerHTML = al.length ? `<div class="note baisse" role="status"><strong>↓ ${al.length === 1 ? 'Un prix a baissé' : `${al.length} prix ont baissé`} depuis la dernière mise à jour</strong>
+    <ul>${al.slice(0, 3).map((a) => `<li>${esc(a.texte.replace(/ — .*/, ''))}${a.avant ? ` (−${a.avant - a.prix} €)` : ''}</li>`).join('')}</ul></div>` : '';
+  $('source').textContent = DATA.source ? `Source : ${DATA.source.includes('google') ? 'Google Flights' : DATA.source === 'serpapi' ? 'Google Flights (via SerpApi)' : 'Duffel'}.` : '';
+}
+
+function rendrePlan() {
+  const b = meilleurPlan();
+  const el = $('plan');
+  if (!b) { el.hidden = true; return; }
+  el.hidden = false;
+  const p = prixPour(b.o);
+  el.innerHTML = `
+    <div class="etiquette" id="titrePlan">Le meilleur plan en ce moment</div>
+    <div class="prix-gros">${euros(p)} <small>par personne</small></div>
+    <div class="total">${etat.nb > 1 ? `soit ${euros(p * etat.nb)} pour ${etat.nb} voyageurs` : 'aller et retour compris'}</div>
+    <ul>
+      <li><span class="point" style="background:var(--bleu);display:inline-block;margin-right:8px"></span>Départ <strong>${esc(jourLong(b.a))}</strong> de Paris</li>
+      <li><span class="point" style="background:${couleur(b.r.depuis)};display:inline-block;margin-right:8px"></span>Retour <strong>${esc(jourLong(b.r.date))}</strong> depuis ${ville(b.r.depuis)}</li>
+      <li><span class="point" style="background:var(--tres-doux);display:inline-block;margin-right:8px"></span>${esc((b.o.compagnies || []).join(' + '))} · ${escMax(b.o) ? `${escMax(b.o)} escale${escMax(b.o) > 1 ? 's' : ''}` : 'direct'}</li>
+    </ul>
+    <button type="button" class="bouton large" id="voirPlan">Voir ce plan</button>`;
+  $('voirPlan').onclick = () => {
+    etat.aller = b.a; etat.retour = b.r; etat.filtre = 'tous'; etat.tri = 'prix'; etat.choix = b.o;
+    rendre(); voirVol(b.o);
+  };
+}
+
+// ---- 2. Voyage ----
+function rendreVoyages() {
+  const z = $('voyages');
+  const choix = [
+    { dep: 'LAS', cls: 'las', titre: 'Aller-retour Las Vegas', desc: 'Retour le 25 ou le 26 octobre · séjour court' },
+    { dep: 'LAX', cls: 'lax', titre: 'Las Vegas puis Los Angeles', desc: 'Retour de LA entre le 2 et le 6 novembre · on y va par ses propres moyens' },
+  ];
+  z.innerHTML = choix.map((c) => {
+    const m = minVoyage(c.dep);
+    return `<button type="button" class="voyage ${c.cls}" data-dep="${c.dep}" aria-pressed="${etat.retour.depuis === c.dep}">
+      <span class="coche" aria-hidden="true"></span>
+      <span class="titre">${c.titre}</span><span class="desc">${c.desc}</span>
+      <span class="des">${m == null ? 'Pas de prix pour le moment' : `Dès ${euros(m)} / pers.`}</span></button>`;
+  }).join('');
+  z.querySelectorAll('.voyage').forEach((b) => b.onclick = () => {
+    const dep = b.dataset.dep;
+    if (etat.retour.depuis === dep) return;
+    const liste = retoursDe(dep);
+    etat.retour = liste.reduce((x, y) => (minCombo(etat.aller, y) ?? 1e9) < (minCombo(etat.aller, x) ?? 1e9) ? y : x, liste[0]);
+    etat.filtre = 'tous'; etat.tout = false; etat.choix = null;
+    rendre();
+  });
+}
+
+// ---- 3. Dates ----
+function boutonDate(iso, prix, actif, meilleur, label, onClick) {
   const b = document.createElement('button');
-  b.type = 'button';
-  b.className = 'vol' + (actif ? ' sel' : '');
-  b.setAttribute('aria-pressed', actif);
-  const plusJ = t && t.depart && t.arrivee ? joursEcart(t.depart, t.arrivee) : 0;
-  const escales = t ? (t.escales?.length ? `1 escale · ${esc(t.escales[0].code)}` : 'Direct') : '';
-  b.innerHTML = `
-    <div class="h"><span>Dép.</span><span>${t ? hm(t.depart) : '—'}</span><span>Arr.</span><span>${t ? hm(t.arrivee) : '—'}${plusJ > 0 ? `<sup>+${plusJ}</sup>` : ''}</span></div>
-    ${bas ? '<div class="bas">PRIX LE PLUS BAS</div>' : ''}
-    <div class="b">
-      <div class="prix"><span>${euros(prixPour(o))}</span><span class="plus" aria-hidden="true">${actif ? '✓' : '+'}</span></div>
-      <div class="det">${esc((o.compagnies || []).join(' + '))}${t ? `<br>${escales}<br>${duree(t.duree_min)}` : '<br>Horaires : voir le détail'}</div>
-    </div>`;
-  b.setAttribute('aria-label', `${label}, ${t ? `départ ${hm(t.depart)}, arrivée ${hm(t.arrivee)}, ` : ''}${prixPour(o)} euros par personne aller-retour`);
+  b.type = 'button'; b.className = 'date'; b.setAttribute('aria-pressed', actif);
+  b.innerHTML = `<span class="j">${esc(jour(iso))}</span><span class="p${meilleur ? ' top' : ''}">${prix == null ? 'pas de prix' : (meilleur ? '★ ' : '') + euros(prix)}</span>`;
+  b.setAttribute('aria-label', `${label} ${jourLong(iso)}, ${prix == null ? 'pas de prix' : `dès ${prix} euros${meilleur ? ', le moins cher' : ''}`}`);
   b.onclick = onClick;
   return b;
 }
-
-// ---- Grille : une colonne par date, flèches pour changer de dates ----
-function grille(el, { dates, decal, setDecal, estActive, colLabel, minCol, offresCol, trajetDe, onDate, onVol, classe }) {
-  el.className = classe;
-  el.replaceChildren();
-  const nv = visibles();
-  decal = Math.max(0, Math.min(decal, dates.length - nv));
-  const vis = dates.slice(decal, decal + nv);
-  const n = vis.length;
-  const nav = document.createElement('div'); nav.className = 'nav';
-  const g = document.createElement('button'); g.type = 'button'; g.className = 'fleche'; g.textContent = '‹';
-  g.setAttribute('aria-label', 'Dates précédentes'); g.disabled = decal === 0; g.onclick = () => { setDecal(decal - 1); rendre(); };
-  const d = document.createElement('button'); d.type = 'button'; d.className = 'fleche'; d.textContent = '›';
-  d.setAttribute('aria-label', 'Dates suivantes'); d.disabled = decal + nv >= dates.length; d.onclick = () => { setDecal(decal + 1); rendre(); };
-  const cols = document.createElement('div'); cols.className = 'cols'; cols.style.setProperty('--n', n);
-  for (const x of vis) {
-    const h = document.createElement('button'); h.type = 'button';
-    h.className = 'jourcol' + (estActive(x) ? ' actif' : '');
-    const m = minCol(x);
-    h.innerHTML = `<b>${esc(jourSem(colLabel(x)))}</b>${esc(jourNum(colLabel(x)))}<small>${m == null ? 'pas de prix' : 'dès ' + euros(m)}</small>`;
-    h.setAttribute('aria-pressed', estActive(x));
-    h.onclick = () => onDate(x);
-    cols.append(h);
-  }
-  nav.append(g, cols, d);
-  const cartes = document.createElement('div'); cartes.className = 'cartes'; cartes.style.setProperty('--n', n);
-  const minVisible = minDe(vis.map(minCol));
-  for (const x of vis) {
-    const col = document.createElement('div'); col.className = 'colonne';
-    const offres = offresCol(x);
-    if (!offres.length) {
-      col.innerHTML = `<div class="vide-col">${DATA.maj ? 'Pas de prix' : '…'}</div>`;
-    }
-    offres.forEach((o, i) => {
-      col.append(caseVol({
-        o, t: trajetDe(o), bas: i === 0 && prixPour(o) === minVisible,
-        actif: estActive(x) && etat.choix === i,
-        label: jour(colLabel(x)),
-        onClick: () => onVol(x, i),
-      }));
-    });
-    cartes.append(col);
-  }
-  el.append(nav, cartes);
-}
-
-function rendreGrilles() {
+function rendreDates() {
   const r = etat.retour;
-  $('sousAller').textContent = `Prix aller + retour / pers., avec retour le ${jour(r.date)} depuis ${ville(r.depuis)}`;
-  grille($('grilleAller'), {
-    classe: 'bleu', dates: ALLERS, decal: etat.decalAller, setDecal: (v) => (etat.decalAller = v),
-    estActive: (a) => a === etat.aller, colLabel: (a) => a,
-    minCol: (a) => minCombo(a, r),
-    offresCol: (a) => offresTriees(combo(a, r)),
-    trajetDe: (o) => o.aller,
-    onDate: (a) => { etat.aller = a; etat.choix = null; rendre(); },
-    onVol: (a, i) => { etat.aller = a; etat.choix = i; rendre(); voirOffre(i); },
-  });
+  const za = $('allers'); za.replaceChildren();
+  const pa = ALLERS.map((a) => minDe(retoursDe(r.depuis).map((x) => minCombo(a, x))));
+  const ma = minDe(pa);
+  ALLERS.forEach((a, i) => za.append(boutonDate(a, pa[i], a === etat.aller, pa[i] != null && pa[i] === ma, 'Départ', () => {
+    etat.aller = a; etat.tout = false; etat.choix = null; rendre();
+  })));
 
-  // Choix Las Vegas / Los Angeles
-  const zone = $('choixRetour'); zone.replaceChildren();
-  for (const dep of ['LAS', 'LAX']) {
-    const b = document.createElement('button'); b.type = 'button';
-    b.className = `${couleur(dep)}${r.depuis === dep ? ' actif' : ''}`;
-    const m = minDe(retoursDe(dep).map((x) => minCombo(etat.aller, x)));
-    b.innerHTML = `Depuis ${ville(dep)}<small>${dep === 'LAS' ? '25-26 oct.' : '2 au 6 nov.'} · ${m == null ? 'pas de prix' : 'dès ' + euros(m)}</small>`;
-    b.setAttribute('aria-pressed', r.depuis === dep);
-    b.onclick = () => {
-      if (r.depuis === dep) return;
-      const liste = retoursDe(dep);
-      etat.retour = liste.reduce((best, x) => (minCombo(etat.aller, x) ?? 1e9) < (minCombo(etat.aller, best) ?? 1e9) ? x : best, liste[0]);
-      etat.choix = null; recentrer(); rendre();
-    };
-    zone.append(b);
-  }
-  const t = $('titreRetour');
-  t.className = `titre-grille ${couleur(r.depuis)}`;
-  t.innerHTML = `<b>Retour · ${ville(r.depuis)} → Paris</b><span>Prix aller + retour / pers., avec l'aller le ${esc(jour(etat.aller))}</span>`;
-  grille($('grilleRetour'), {
-    classe: couleur(r.depuis), dates: retoursDe(r.depuis), decal: etat.decalRetour, setDecal: (v) => (etat.decalRetour = v),
-    estActive: (x) => x === etat.retour, colLabel: (x) => x.date,
-    minCol: (x) => minCombo(etat.aller, x),
-    offresCol: (x) => offresTriees(combo(etat.aller, x)),
-    trajetDe: (o) => o.retour,
-    onDate: (x) => { etat.retour = x; etat.choix = null; rendre(); },
-    onVol: (x, i) => { etat.retour = x; etat.choix = i; rendre(); voirOffre(i); },
+  $('titreRetours').innerHTML = `<span class="point" style="background:${couleur(r.depuis)}"></span>Retour depuis ${ville(r.depuis)}`;
+  const zr = $('retours'); zr.replaceChildren(); zr.className = `dates ${r.depuis === 'LAS' ? 'las' : 'lax'}`;
+  const liste = retoursDe(r.depuis);
+  const pr = liste.map((x) => minCombo(etat.aller, x));
+  const mr = minDe(pr);
+  liste.forEach((x, i) => zr.append(boutonDate(x.date, pr[i], x === etat.retour, pr[i] != null && pr[i] === mr, 'Retour', () => {
+    etat.retour = x; etat.tout = false; etat.choix = null; rendre();
+  })));
+
+  // Tableau croisé départ × retour
+  const toutes = liste.flatMap((x) => ALLERS.map((a) => minCombo(a, x))).filter((v) => v != null);
+  const mini = toutes.length ? Math.min(...toutes) : null;
+  $('grillePrix').innerHTML = `<table class="grille-prix"><thead><tr><th scope="col"><span class="sr">Retour \\ Départ</span></th>
+    ${ALLERS.map((a) => `<th scope="col">${esc(dt(a, { weekday: 'short', day: 'numeric' }))}</th>`).join('')}</tr></thead><tbody>
+    ${liste.map((x) => `<tr><th scope="row">${esc(jour(x.date))}</th>${ALLERS.map((a) => {
+      const v = minCombo(a, x);
+      const cls = v == null ? '' : v === mini ? 'meilleur' : v <= mini * 1.06 ? 'bon' : '';
+      const actif = a === etat.aller && x === etat.retour;
+      return `<td><button type="button" class="case ${cls}" data-a="${a}" data-r="${x.date}" aria-pressed="${actif}" ${v == null ? 'disabled' : ''}
+        aria-label="Départ ${jour(a)}, retour ${jour(x.date)} : ${v == null ? 'pas de prix' : v + ' euros'}">${v == null ? '—' : euros(v)}</button></td>`;
+    }).join('')}</tr>`).join('')}</tbody></table>
+    <p class="legende-grille">Lignes : date de retour depuis ${ville(r.depuis)}. Colonnes : départ de Paris. En vert : les moins chers.</p>`;
+  $('grillePrix').querySelectorAll('.case').forEach((b) => b.onclick = () => {
+    etat.aller = b.dataset.a; etat.retour = liste.find((x) => x.date === b.dataset.r); etat.tout = false; etat.choix = null; rendre();
   });
 }
 
-function voirOffre(i) {
-  requestAnimationFrame(() => $('offre-' + i)?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
-}
-
-// ---- Détail complet des offres ----
-function blocTrajet(t, classe, titre) {
-  if (!t) {
-    return `<div class="trajet ${classe}"><div class="t">${titre}</div>
-      <div class="detail">Horaires du retour non récupérés pour cette offre : le prix inclut bien le retour. Détail sur Google Flights.</div></div>`;
-  }
-  const plusJ = t.arrivee && t.depart ? joursEcart(t.depart, t.arrivee) : 0;
+// ---- 4. Vols ----
+function ligneTemps(t, titre, coul) {
+  if (!t) return `<div class="trajet"><div class="qui"><span class="point" style="background:${coul}"></span>${titre}</div>
+    <p class="sans-detail">Horaires non relevés pour ce vol. Le prix inclut bien ce trajet : détail sur Google Flights.</p></div>`;
+  const plusJ = t.depart && t.arrivee ? joursEcart(t.depart, t.arrivee) : 0;
+  const n = t.escales?.length ?? 0;
+  const pts = n ? t.escales.map((_, i) => `<i style="left:${((i + 1) * 100) / (n + 1)}%"></i>`).join('') : '';
+  const milieu = n
+    ? `<span class="escale-txt">${n} escale${n > 1 ? 's' : ''} · ${t.escales.map((e) => esc(e.code)).join(', ')}</span>`
+    : `<span class="direct-txt">Direct</span>`;
   const segs = [];
   (t.vols || []).forEach((v, i) => {
-    if (i > 0) {
-      const e = t.escales?.[i - 1];
-      if (e) segs.push(`<li class="escale">⏱ Escale à ${esc(e.nom || e.code)} (${esc(e.code)}) : ${duree(e.duree_min)}</li>`);
+    if (i > 0 && t.escales?.[i - 1]) {
+      const e = t.escales[i - 1];
+      segs.push(`<li class="attente">Attente ${duree(e.duree_min)} à ${esc(e.code)}${e.nom && e.nom !== e.code ? ` (${esc(nomCourt(e.nom))})` : ''}</li>`);
     }
-    const extras = [v.numero, v.avion, v.duree_min ? duree(v.duree_min) : ''].filter(Boolean).map(esc).join(' · ');
-    segs.push(`<li>✈️ <strong>${esc(v.de)} ${heure(v.depart)} → ${esc(v.vers)} ${heure(v.arrivee)}</strong>${extras ? `<br><span class="detail">${extras}</span>` : ''}</li>`);
+    segs.push(`<li>${esc(v.de)} ${hm(v.depart)} → ${esc(v.vers)} ${hm(v.arrivee)} · ${[v.numero, v.avion].filter(Boolean).map(esc).join(' · ')}</li>`);
   });
-  return `<div class="trajet ${classe}"><div class="t">${titre} · ${jour(t.depart)}</div>
-    <div class="horaires">${heure(t.depart)} ${esc(t.de)} → ${heure(t.arrivee)} ${esc(t.vers)}${plusJ > 0 ? ` <small>(+${plusJ} j, ${jour(t.arrivee)})</small>` : ''}</div>
-    <div class="detail">${t.duree_min ? 'Durée totale ' + duree(t.duree_min) + ' · ' : ''}${t.escales?.length ? '1 escale' : '<strong>Vol direct</strong>'}${t.co2_kg ? ` · CO₂ ≈ ${t.co2_kg} kg/pers.` : ''}</div>
-    <ul class="segments">${segs.join('')}</ul></div>`;
+  return `<div class="trajet">
+    <div class="qui"><span class="point" style="background:${coul}"></span>${titre} · ${esc(jour(t.depart))}</div>
+    <div class="ligne-temps">
+      <div class="bout"><b>${hm(t.depart)}</b><span>${esc(t.de)}</span></div>
+      <div class="milieu"><span>${duree(t.duree_min)}</span><div class="barre-vol">${pts}</div>${milieu}</div>
+      <div class="bout fin"><b>${hm(t.arrivee)}${plusJ > 0 ? `<sup>+${plusJ}</sup>` : ''}</b><span>${esc(t.vers)}</span></div>
+    </div>
+    <ul class="segments">${segs.join('')}</ul>
+  </div>`;
 }
 
-function rendreResultats() {
-  const z = $('resultats');
-  const c = combo(etat.aller, etat.retour);
-  const r = etat.retour;
-  const gf = lienGoogleFlights(etat.aller, r, Math.min(9, etat.nb)); // Google : 9 passagers max
-  const type = r.depuis === 'LAS' ? 'aller-retour Paris ↔ Las Vegas' : 'multi-destinations Paris → Las Vegas, Los Angeles → Paris';
-  let html = `<p class="resume">Vos vols : aller ${jour(etat.aller)} · retour ${jour(r.date)} depuis ${ville(r.depuis)}</p>
-    <p class="sous" style="margin-left:4px">Billet ${type}, du moins cher au plus cher.</p>`;
+function listeFiltree() {
+  const toutes = offres(etat.aller, etat.retour);
+  let l = etat.filtre === 'tous' ? [...toutes] : toutes.filter((o) => escMax(o) === etat.filtre);
+  const cle = { prix: (o) => prixPour(o), duree: dureeTot, depart: (o) => o.aller?.depart || 'z' }[etat.tri];
+  l.sort((x, y) => (cle(x) < cle(y) ? -1 : cle(x) > cle(y) ? 1 : prixPour(x) - prixPour(y)));
+  return { toutes, l };
+}
 
-  if (!DATA.maj) {
-    html += `<div class="vide">Les prix n'ont pas encore été récupérés. Ils apparaîtront après la première mise à jour automatique.</div>`;
-  } else if (!valide(c)) {
-    html += `<div class="vide">${c?.statut === 'erreur' || !c ? 'Prix pas encore disponible : la recherche n\'a pas abouti, elle sera refaite à la prochaine mise à jour.' : 'Pas de vol trouvé pour ces dates.'}
-      <div class="boutons"><a class="btn secondaire" href="${gf}" target="_blank" rel="noopener">Vérifier sur Google Flights</a></div></div>`;
-  } else {
-    if (c.statut === 'ancien') {
-      html += `<div class="info">⚠️ La dernière recherche a échoué : prix trouvés le ${new Date(c.maj).toLocaleString('fr-FR', { dateStyle: 'long', timeStyle: 'short', timeZone: 'Europe/Paris' })}.</div>`;
-    }
-    if (etat.nb > 9) {
-      html += `<div class="info">👥 À ${etat.nb}, il faut réserver en 2 fois (par exemple ${Math.ceil(etat.nb / 2)} + ${Math.floor(etat.nb / 2)}) : les sites limitent une réservation à 9 personnes. Réservez les deux le même jour, sur les mêmes vols.</div>`;
-    }
-    offresTriees(c).forEach((o, i) => {
-      const pp = prixPour(o);
-      const note = etat.nb >= 2 ? (o.prix_groupe ? 'Prix vérifié pour 9 places sur ces vols.' : 'Prix pour 1 place : il peut monter s\'il reste peu de places à ce tarif. Vérifiez pour le groupe sur Google Flights.') : '';
-      html += `<article class="offre${i === 0 ? ' meilleure' : ''}${etat.choix === i ? ' sel' : ''}" id="offre-${i}">
-        <div class="tete">
-          <div>${i === 0 ? '<span class="badge">PRIX LE PLUS BAS</span><br>' : ''}<span class="compagnie">${esc((o.compagnies || []).join(' + ') || 'Compagnie non précisée')}</span></div>
-          <div><div class="pp">${euros(pp)}<small> /pers.</small></div>
-            <div class="tot">Total ${etat.nb} pers. : <strong>${euros(pp * etat.nb)}</strong></div></div>
-        </div>
-        ${blocTrajet(o.aller, 'bleu', 'Aller')}
-        ${blocTrajet(o.retour, couleur(r.depuis), 'Retour')}
-        ${note ? `<div class="detail">👥 ${note}</div>` : ''}
-        ${o.prix_origine ? `<div class="detail">Prix d'origine : ${esc(o.prix_origine)} (converti en euros)</div>` : ''}
-        <div class="boutons">
-          ${o.lien ? `<a class="btn" href="${esc(o.lien)}" target="_blank" rel="noopener">Voir l'offre</a>` : ''}
-          <a class="btn secondaire" href="${gf}" target="_blank" rel="noopener">Vérifier sur Google Flights</a>
-        </div></article>`;
-    });
+function rendreVols() {
+  const r = etat.retour;
+  const { toutes, l } = listeFiltree();
+  const c = combo(etat.aller, r);
+  const gf = lienGoogleFlights(etat.aller, r, Math.min(9, etat.nb));
+  $('resumeVols').textContent = `Départ ${jourLong(etat.aller)}, retour ${jourLong(r.date)} depuis ${ville(r.depuis)}. ${toutes.length ? `${toutes.length} options trouvées.` : ''}`;
+
+  // Filtres par escales
+  const cats = [['tous', 'Tous'], [0, 'Direct'], [1, '1 escale'], [2, '2 escales']];
+  $('filtres').innerHTML = cats.map(([k, lab]) => {
+    const sel = k === 'tous' ? toutes : toutes.filter((o) => escMax(o) === k);
+    const m = sel.length ? Math.min(...sel.map(prixPour)) : null;
+    return `<button type="button" class="filtre" data-f="${k}" aria-pressed="${etat.filtre === k}" ${sel.length ? '' : 'disabled'}>${lab}<small>${m == null ? 'aucun' : euros(m)}</small></button>`;
+  }).join('');
+  $('filtres').querySelectorAll('.filtre').forEach((b) => b.onclick = () => {
+    etat.filtre = b.dataset.f === 'tous' ? 'tous' : +b.dataset.f; etat.tout = false; rendreVols(); rendreBarre();
+  });
+  document.querySelectorAll('.tri button').forEach((b) => {
+    b.setAttribute('aria-pressed', b.dataset.tri === etat.tri);
+    b.onclick = () => { etat.tri = b.dataset.tri; rendreVols(); };
+  });
+
+  let info = '';
+  if (c?.statut === 'ancien') info += `<div class="note attention">La dernière recherche n'a pas abouti : ces prix datent du ${new Date(c.maj).toLocaleString('fr-FR', { dateStyle: 'long', timeStyle: 'short', timeZone: 'Europe/Paris' })}.</div>`;
+  if (etat.nb > 9 && toutes.length) info += `<div class="note info"><strong>À ${etat.nb}, deux réservations</strong>Les sites limitent à 9 personnes : réservez par exemple ${Math.ceil(etat.nb / 2)} + ${Math.floor(etat.nb / 2)}, le même jour, sur les mêmes vols.</div>`;
+  $('infosGroupe').innerHTML = info ? `<div style="margin-top:12px">${info}</div>` : '';
+
+  const z = $('vols');
+  if (!DATA.maj) { z.innerHTML = `<div class="vide">Les prix arrivent à la prochaine mise à jour.</div>`; $('plusOptions').innerHTML = ''; return; }
+  if (!toutes.length) {
+    z.innerHTML = `<div class="vide">${c?.statut === 'aucun' ? 'Aucun vol trouvé pour ces dates.' : "Prix pas encore disponibles pour ces dates : la recherche sera refaite à la prochaine mise à jour."}
+      <p><a class="bouton contour" href="${gf}" target="_blank" rel="noopener">Chercher sur Google Flights</a></p></div>`;
+    $('plusOptions').innerHTML = ''; return;
   }
-  z.innerHTML = html;
+  const moinsCher = Math.min(...toutes.map(prixPour));
+  const plusRapide = Math.min(...toutes.map(dureeTot));
+  const montrees = etat.tout ? l : l.slice(0, VISIBLES_DEPART);
+  z.innerHTML = montrees.map((o) => {
+    const i = toutes.indexOf(o);
+    const p = prixPour(o);
+    const badges = [
+      p === moinsCher ? '<span class="badge moins-cher">Le moins cher</span>' : '',
+      dureeTot(o) === plusRapide && o.retour ? '<span class="badge rapide">Le plus rapide</span>' : '',
+      escMax(o) === 0 ? '<span class="badge direct">Direct</span>' : '',
+    ].join('');
+    const ecart = p - moinsCher;
+    return `<article class="vol${etat.choix === o ? ' choisi' : ''}" id="vol-${i}">
+      <div class="haut">
+        <div><div class="cie">${esc((o.compagnies || []).join(' + ') || 'Compagnie non précisée')}</div>${badges ? `<div class="badges">${badges}</div>` : ''}</div>
+        <div class="prix"><b>${euros(p)}</b><span>par pers.</span></div>
+      </div>
+      <div style="color:var(--doux);margin-top:6px">${etat.nb > 1 ? `${euros(p * etat.nb)} pour ${etat.nb}` : ''}${ecart > 0 ? `${etat.nb > 1 ? ' · ' : ''}+${euros(ecart)} par rapport au moins cher` : ''}</div>
+      ${ligneTemps(o.aller, 'Aller', 'var(--bleu)')}
+      ${ligneTemps(o.retour, 'Retour', couleur(r.depuis))}
+      ${o.prix_origine ? `<p class="sans-detail">Prix d'origine : ${esc(o.prix_origine)}, converti en euros.</p>` : ''}
+      <div class="actions">
+        <button type="button" class="bouton ${etat.choix === o ? '' : 'leger'}" data-choix="${i}" aria-pressed="${etat.choix === o}">${etat.choix === o ? '✓ Vol sélectionné' : 'Sélectionner ce vol'}</button>
+        <a class="bouton contour" href="${esc(o.lien || gf)}" target="_blank" rel="noopener">${o.lien ? "Voir l'offre" : 'Voir sur Google Flights'}</a>
+      </div>
+    </article>`;
+  }).join('') || `<div class="vide">Aucun vol dans cette catégorie pour ces dates.</div>`;
+  z.querySelectorAll('[data-choix]').forEach((b) => b.onclick = () => {
+    const o = toutes[+b.dataset.choix];
+    etat.choix = etat.choix === o ? null : o; rendreVols(); rendreBarre();
+  });
+  const reste = l.length - montrees.length;
+  $('plusOptions').innerHTML = reste > 0
+    ? `<button type="button" class="bouton contour large plus-options" id="toutVoir">Voir ${reste} autre${reste > 1 ? 's' : ''} option${reste > 1 ? 's' : ''}</button>`
+    : `<p class="aide" style="margin:14px 0 0">Vous voyez toutes les options. <a href="${gf}" target="_blank" rel="noopener">Vérifier sur Google Flights</a> pour ${Math.min(9, etat.nb)} voyageur${etat.nb > 1 ? 's' : ''}.</p>`;
+  if (reste > 0) $('toutVoir').onclick = () => { etat.tout = true; rendreVols(); };
+}
+
+function voirVol(o) {
+  const i = offres(etat.aller, etat.retour).indexOf(o);
+  requestAnimationFrame(() => ($('vol-' + i) || $('sectionVols')).scrollIntoView({ block: 'start' }));
 }
 
 function rendreBarre() {
-  const offres = offresTriees(combo(etat.aller, etat.retour));
-  const o = etat.choix != null ? offres[etat.choix] : offres[0];
-  const m = o ? prixPour(o) : null;
-  $('barreLabPP').textContent = etat.choix != null && o ? 'Votre choix / pers.' : 'Meilleur prix / pers.';
-  $('barrePP').textContent = m == null ? 'pas de prix' : euros(m);
-  $('barreLab').textContent = `Total ${etat.nb} pers.`;
-  $('barreTot').textContent = m == null ? '—' : euros(m * etat.nb);
+  const toutes = offres(etat.aller, etat.retour);
+  const o = etat.choix && toutes.includes(etat.choix) ? etat.choix : listeFiltree().l[0];
+  const qui = etat.choix && o === etat.choix ? 'Votre vol' : 'Meilleur prix';
+  if (!o) { $('barreLab').textContent = `${jour(etat.aller)} → ${jour(etat.retour.date)}`; $('barreVal').textContent = 'Pas de prix'; $('barreBtn').hidden = true; return; }
+  const p = prixPour(o);
+  $('barreLab').textContent = etat.nb > 1 ? `${qui} · ${euros(p)} / pers.` : `${qui} · ${jour(etat.aller)} → ${jour(etat.retour.date)}`;
+  $('barreVal').textContent = etat.nb > 1 ? `${euros(p * etat.nb)} pour ${etat.nb}` : `${euros(p)} / pers.`;
+  $('barreBtn').hidden = false;
+  $('barreBtn').onclick = () => voirVol(o);
 }
 
 function rendreGraph() {
   const serie = HISTO.combinaisons?.[idCombo(etat.aller, etat.retour)] || {};
   const pts = Object.entries(serie).sort(([a], [b]) => a.localeCompare(b));
   const sec = $('graph');
-  if (pts.length < 2) {
-    sec.hidden = !DATA.maj;
-    $('graphZone').innerHTML = `<p class="sous">Le graphique apparaîtra après quelques jours de relevés.</p>`;
-    return;
-  }
-  sec.hidden = false;
-  const W = 640, H = 220, g = 48, d = 24, h = 20, b = 34;
+  sec.hidden = !DATA.maj;
+  if (pts.length < 2) { $('graphZone').innerHTML = `<p class="aide" style="margin:0">Le graphique se remplira au fil des jours (un point par jour).</p>`; return; }
+  const W = 640, H = 220, g = 56, d = 20, h = 24, b = 36;
   const vals = pts.map(([, v]) => v);
   const seuil = SEUILS[etat.retour.depuis];
   let min = Math.min(...vals, seuil), max = Math.max(...vals, seuil);
-  const marge = Math.max(10, (max - min) * 0.1); min -= marge; max += marge;
+  const marge = Math.max(10, (max - min) * 0.12); min -= marge; max += marge;
   const x = (i) => g + (i * (W - g - d)) / (pts.length - 1);
   const y = (v) => h + ((max - v) * (H - h - b)) / (max - min);
-  const coul = getComputedStyle(document.documentElement).getPropertyValue(etat.retour.depuis === 'LAS' ? '--rouge' : '--vert');
+  const coul = etat.retour.depuis === 'LAS' ? '#c93a57' : '#1d7f55';
   const ligne = pts.map(([, v], i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('');
-  const fmtJ = (s) => new Date(s + 'T12:00:00Z').toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', timeZone: 'UTC' });
-  const dernier = pts.at(-1);
-  $('graphZone').innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Prix le plus bas par jour, de ${euros(vals[0])} à ${euros(dernier[1])}">
-    <line x1="${g}" x2="${W - d}" y1="${y(seuil)}" y2="${y(seuil)}" stroke="#e3a008" stroke-dasharray="6 6" stroke-width="2"/>
-    <text x="${W - d}" y="${y(seuil) - 6}" text-anchor="end" font-size="16" fill="#8a5a00">seuil ${seuil} €</text>
-    <text x="${g - 6}" y="${y(Math.max(...vals)) + 5}" text-anchor="end" font-size="16" fill="#4b5563">${Math.max(...vals)}</text>
-    <text x="${g - 6}" y="${y(Math.min(...vals)) + 5}" text-anchor="end" font-size="16" fill="#4b5563">${Math.min(...vals)}</text>
-    <path d="${ligne}" fill="none" stroke="${coul}" stroke-width="3" stroke-linejoin="round"/>
-    ${pts.map(([, v], i) => `<circle cx="${x(i)}" cy="${y(v)}" r="${pts.length > 30 ? 2 : 4}" fill="${coul}"/>`).join('')}
-    <text x="${g}" y="${H - 8}" font-size="16" fill="#4b5563">${fmtJ(pts[0][0])}</text>
-    <text x="${W - d}" y="${H - 8}" font-size="16" fill="#4b5563" text-anchor="end">${fmtJ(dernier[0])}</text>
-  </svg><p class="legende">Prix minimum par personne pour les dates choisies. Aujourd'hui : <strong>${euros(dernier[1])}</strong>.</p>`;
+  const fmt = (s) => dt(s, { day: 'numeric', month: 'short' });
+  $('graphZone').innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Prix le plus bas par jour, de ${euros(vals[0])} à ${euros(vals.at(-1))}">
+    <line x1="${g}" x2="${W - d}" y1="${y(seuil)}" y2="${y(seuil)}" stroke="#d8a23a" stroke-dasharray="6 6" stroke-width="2"/>
+    <text x="${W - d}" y="${y(seuil) - 8}" text-anchor="end" font-size="18" fill="#8a5a00">objectif ${seuil} €</text>
+    <text x="${g - 8}" y="${y(Math.max(...vals)) + 6}" text-anchor="end" font-size="18" fill="#586174">${Math.max(...vals)}</text>
+    <text x="${g - 8}" y="${y(Math.min(...vals)) + 6}" text-anchor="end" font-size="18" fill="#586174">${Math.min(...vals)}</text>
+    <path d="${ligne}" fill="none" stroke="${coul}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    ${pts.map(([, v], i) => `<circle cx="${x(i)}" cy="${y(v)}" r="${pts.length > 30 ? 2.5 : 4.5}" fill="${coul}"/>`).join('')}
+    <text x="${g}" y="${H - 8}" font-size="18" fill="#586174">${fmt(pts[0][0])}</text>
+    <text x="${W - d}" y="${H - 8}" font-size="18" fill="#586174" text-anchor="end">${fmt(pts.at(-1)[0])}</text>
+  </svg>`;
 }
 
 function rendre() {
   $('nb').textContent = etat.nb;
-  $('nbLabel').textContent = etat.nb > 1 ? 'personnes' : 'personne';
+  $('nbLabel').textContent = etat.nb > 1 ? 'voyageurs' : 'voyageur';
   $('moins').disabled = etat.nb <= 1;
   $('plus').disabled = etat.nb >= 20;
-  rendreGrilles(); rendreResultats(); rendreBarre(); rendreGraph();
+  rendrePlan(); rendreVoyages(); rendreDates(); rendreVols(); rendreBarre(); rendreGraph();
 }
 
-function rendreEntete() {
-  $('maj').textContent = DATA.maj
-    ? 'Mis à jour le ' + new Date(DATA.maj).toLocaleString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' })
-    : 'En attente de la première mise à jour des prix.';
-  const al = DATA.alertes || [];
-  $('alertes').innerHTML = al.length
-    ? `<div class="bandeau" role="alert"><strong>🔔 Alerte prix</strong><ul>${al.slice(0, 3).map((a) => `<li>${esc(a.texte)}</li>`).join('')}</ul>${
-        al.length > 3 ? `<p style="margin:8px 0 0">… et ${al.length - 3} autre${al.length > 4 ? 's' : ''} combinaison${al.length > 4 ? 's' : ''} en baisse.</p>` : ''}</div>`
-    : '';
-  $('source').textContent = DATA.source ? `Source des prix : ${DATA.source === 'serpapi' ? 'Google Flights via SerpApi' : DATA.source.includes('google') ? 'Google Flights' : 'Duffel (offres des compagnies)'}.` : '';
-}
-
-addEventListener('resize', () => { if (DATA.maj) { recentrer(); rendre(); } });
-$('moins').onclick = () => { etat.nb = Math.max(1, etat.nb - 1); localStorage.setItem('nb', etat.nb); rendre(); };
-$('plus').onclick = () => { etat.nb = Math.min(20, etat.nb + 1); localStorage.setItem('nb', etat.nb); rendre(); };
+const changerNb = (d) => { etat.nb = Math.min(20, Math.max(1, etat.nb + d)); localStorage.setItem('nb', etat.nb); rendre(); };
+$('moins').onclick = () => changerNb(-1);
+$('plus').onclick = () => changerNb(1);
 
 (async () => {
   try {
@@ -520,7 +661,7 @@ $('plus').onclick = () => { etat.nb = Math.min(20, etat.nb + 1); localStorage.se
     ]);
     DATA = p; HISTO = h;
   } catch {
-    $('maj').textContent = 'Impossible de charger les prix pour le moment.';
+    $('maj').textContent = 'Impossible de charger les prix pour le moment';
   }
   choisirParDefaut();
   rendreEntete();
