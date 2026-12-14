@@ -1,0 +1,100 @@
+name: Mise à jour des prix
+
+on:
+  schedule:
+    # GitHub ne connaît que l'heure UTC : on planifie les deux possibilités
+    # (heure d'été / heure d'hiver) et l'étape « Horaire » ne garde que la bonne.
+    - cron: '30 6 * * *'   # 8h30 Paris en heure d'été
+    - cron: '30 7 * * *'   # 8h30 Paris en heure d'hiver
+    - cron: '30 17 * * *'  # 19h30 Paris en heure d'été
+    - cron: '30 18 * * *'  # 19h30 Paris en heure d'hiver
+  workflow_dispatch: {}     # bouton « Run workflow » pour un lancement manuel
+  push:
+    branches: [main]
+    paths: ['index.html']   # republie la page quand on la modifie
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: prix
+  cancel-in-progress: false
+
+jobs:
+  prix:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    outputs:
+      lancer: ${{ steps.horaire.outputs.lancer }}
+    steps:
+      - name: Horaire (heure de Paris)
+        id: horaire
+        env:
+          CRON: ${{ github.event.schedule }}
+        run: |
+          lancer=true
+          if [ -n "$CRON" ]; then
+            decalage=$(TZ=Europe/Paris date +%z)   # +0200 en été, +0100 en hiver
+            case "$CRON" in
+              "30 6 * * *"|"30 17 * * *") [ "$decalage" = "+0200" ] || lancer=false ;;
+              "30 7 * * *"|"30 18 * * *") [ "$decalage" = "+0100" ] || lancer=false ;;
+            esac
+          fi
+          echo "Planification: ${CRON:-manuel} / décalage Paris: $(TZ=Europe/Paris date +%z) / lancer=$lancer"
+          echo "lancer=$lancer" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v4
+        if: steps.horaire.outputs.lancer == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.horaire.outputs.lancer == 'true'
+        with:
+          node-version: 22
+
+      - name: Recherche des prix
+        if: steps.horaire.outputs.lancer == 'true'
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          DUFFEL_TOKEN: ${{ secrets.DUFFEL_TOKEN }}
+          SERPAPI_DETAILS_RETOUR: ${{ vars.SERPAPI_DETAILS_RETOUR || '1' }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PAGE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: node scripts/maj-prix.mjs
+
+      - name: Enregistrement des données
+        if: steps.horaire.outputs.lancer == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "Aucun changement"; exit 0; fi
+          git commit -m "Prix du $(TZ=Europe/Paris date '+%d/%m/%Y %H:%M')"
+          for i in 1 2 3 4; do git push && break; git pull --rebase; sleep $((i*5)); done
+
+  publier:
+    needs: prix
+    if: always() && (github.event_name == 'push' || needs.prix.outputs.lancer == 'true') && needs.prix.result != 'failure'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Préparation du site
+        run: |
+          mkdir _site
+          cp index.html _site/
+          cp -r data _site/
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploiement
+        uses: actions/deploy-pages@v4
