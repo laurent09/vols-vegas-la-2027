@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T11:49:20.711Z",
+ "maj": "2026-12-14T12:03:36.063Z",
  "source": "google",
  "devise": "EUR",
  "combinaisons": {
@@ -8,20 +8,514 @@
    "retour_depuis": "LAS",
    "retour_date": "2027-10-25",
    "type": "vegas",
-   "statut": "erreur",
-   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
-   "min": null,
-   "offres": []
+   "statut": "ok",
+   "maj": "2026-12-14T12:03:36.063Z",
+   "min": 816,
+   "source": "google",
+   "groupe": null,
+   "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAWoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAWoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+   "offres": [
+    {
+     "prix": 816,
+     "devise": "EUR",
+     "compagnies": [
+      "American"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-23T10:00",
+      "arrivee": "2027-10-23T18:19",
+      "duree_min": 1039,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "AA 49",
+        "de": "CDG",
+        "vers": "DFW",
+        "depart": "2027-10-23T10:00",
+        "arrivee": "2027-10-23T13:50",
+        "duree_min": 650
+       },
+       {
+        "compagnie": null,
+        "numero": "AA 2243",
+        "de": "DFW",
+        "vers": "LAS",
+        "depart": "2027-10-23T17:21",
+        "arrivee": "2027-10-23T18:19",
+        "duree_min": 178
+       }
+      ],
+      "escales": [
+       {
+        "code": "DFW",
+        "nom": "Aéroport international de Dallas-Fort Worth",
+        "duree_min": 211
+       }
+      ]
+     },
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAWoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAWoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+    },
+    {
+     "prix": 816,
+     "devise": "EUR",
+     "compagnies": [
+      "American"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-23T13:55",
+      "arrivee": "2027-10-23T20:47",
+      "duree_min": 952,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "AA 755",
+        "de": "CDG",
+        "vers": "PHL",
+        "depart": "2027-10-23T13:55",
+        "arrivee": "2027-10-23T16:10",
+        "duree_min": 495
+       },
+       {
+        "compagnie": null,
+        "numero": "AA 2357",
+        "de": "PHL",
+        "vers": "LAS",
+        "depart": "2027-10-23T18:05",
+        "arrivee": "2027-10-23T20:47",
+        "duree_min": 342
+       }
+      ],
+      "escales": [
+       {
+        "code": "PHL",
+        "nom": "Aéroport international de Philadelphie",
+        "duree_min": 115
+       }
+      ]
+     },
+     "retour": {
+      "de": "LAS",
+      "vers": "CDG",
+      "depart": "2027-10-25T09:00",
+      "arrivee": "2027-10-26T07:20",
+      "duree_min": 800,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "AA 3028",
+        "de": "LAS",
+        "vers": "JFK",
+        "depart": "2027-10-25T09:00",
+        "arrivee": "2027-10-25T17:06",
+        "duree_min": 306
+       },
+       {
+        "compagnie": null,
+        "numero": "AA 42",
+        "de": "JFK",
+        "vers": "CDG",
+        "depart": "2027-10-25T17:50",
+        "arrivee": "2027-10-26T07:20",
+        "duree_min": 450
+       }
+      ],
+      "escales": [
+       {
+        "code": "JFK",
+        "nom": "Aéroport international John F. Kennedy",
+        "duree_min": 44
+       }
+      ]
+     },
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDUEhMKgJBQTIDNzU1IiAKA1BITBIKMjAyNy0xMC0yMxoDTEFTKgJBQTIEMjM1N2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI1IiAKA0xBUxIKMjAyNy0xMC0yNRoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjUaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAGYAQE&hl=fr&curr=EUR&tfu=CnRDalJJVGt0TGMxOUVlVE53WlVsQlVuZHlURUZDUnkwdExTMHRMUzB0Y0dwaWMzY3hNVUZCUVVGQlIzTm1NakZuVFd4T1NrZEJFZ3RCUVRNd01qaDhRVUUwTWhvTENQLzhCQkFDR2dORlZWSTRIWENlclFVPRICCAAiAA%3D%3D"
+    },
+    {
+     "prix": 891,
+     "devise": "EUR",
+     "compagnies": [
+      "American"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-23T10:00",
+      "arrivee": "2027-10-23T16:31",
+      "duree_min": 931,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "AA 49",
+        "de": "CDG",
+        "vers": "DFW",
+        "depart": "2027-10-23T10:00",
+        "arrivee": "2027-10-23T13:50",
+        "duree_min": 650
+       },
+       {
+        "compagnie": null,
+        "numero": "AA 1569",
+        "de": "DFW",
+        "vers": "LAS",
+        "depart": "2027-10-23T15:33",
+        "arrivee": "2027-10-23T16:31",
+        "duree_min": 178
+       }
+      ],
+      "escales": [
+       {
+        "code": "DFW",
+        "nom": "Aéroport international de Dallas-Fort Worth",
+        "duree_min": 103
+       }
+      ]
+     },
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAWoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAWoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+    },
+    {
+     "prix": 932,
+     "devise": "EUR",
+     "compagnies": [
+      "JetBlue"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-23T11:25",
+      "arrivee": "2027-10-23T21:08",
+      "duree_min": 1123,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "B6 34",
+        "de": "CDG",
+        "vers": "BOS",
+        "depart": "2027-10-23T11:25",
+        "arrivee": "2027-10-23T13:43",
+        "duree_min": 498
+       },
+       {
+        "compagnie": null,
+        "numero": "B6 177",
+        "de": "BOS",
+        "vers": "LAS",
+        "depart": "2027-10-23T18:15",
+        "arrivee": "2027-10-23T21:08",
+        "duree_min": 353
+       }
+      ],
+      "escales": [
+       {
+        "code": "BOS",
+        "nom": "Aéroport international de Boston Logan",
+        "duree_min": 272
+       }
+      ]
+     },
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAWoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAWoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+    },
+    {
+     "prix": 956,
+     "devise": "EUR",
+     "compagnies": [
+      "Delta"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-23T16:00",
+      "arrivee": "2027-10-23T22:48",
+      "duree_min": 948,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "DL 81",
+        "de": "CDG",
+        "vers": "SEA",
+        "depart": "2027-10-23T16:00",
+        "arrivee": "2027-10-23T17:27",
+        "duree_min": 627
+       },
+       {
+        "compagnie": null,
+        "numero": "DL 2949",
+        "de": "SEA",
+        "vers": "LAS",
+        "depart": "2027-10-23T20:10",
+        "arrivee": "2027-10-23T22:48",
+        "duree_min": 158
+       }
+      ],
+      "escales": [
+       {
+        "code": "SEA",
+        "nom": "Aéroport international de Seattle-Tacoma",
+        "duree_min": 163
+       }
+      ]
+     },
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAWoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAWoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+    }
+   ]
   },
   "2027-10-23_LAS_2027-10-26": {
    "aller": "2027-10-23",
    "retour_depuis": "LAS",
    "retour_date": "2027-10-26",
    "type": "vegas",
-   "statut": "erreur",
-   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
-   "min": null,
-   "offres": []
+   "statut": "ok",
+   "maj": "2026-12-14T12:03:36.063Z",
+   "min": 891,
+   "source": "google",
+   "groupe": null,
+   "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAWoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAWoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+   "offres": [
+    {
+     "prix": 891,
+     "devise": "EUR",
+     "compagnies": [
+      "American"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-23T10:00",
+      "arrivee": "2027-10-23T16:31",
+      "duree_min": 931,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "AA 49",
+        "de": "CDG",
+        "vers": "DFW",
+        "depart": "2027-10-23T10:00",
+        "arrivee": "2027-10-23T13:50",
+        "duree_min": 650
+       },
+       {
+        "compagnie": null,
+        "numero": "AA 1569",
+        "de": "DFW",
+        "vers": "LAS",
+        "depart": "2027-10-23T15:33",
+        "arrivee": "2027-10-23T16:31",
+        "duree_min": 178
+       }
+      ],
+      "escales": [
+       {
+        "code": "DFW",
+        "nom": "Aéroport international de Dallas-Fort Worth",
+        "duree_min": 103
+       }
+      ]
+     },
+     "retour": {
+      "de": "LAS",
+      "vers": "CDG",
+      "depart": "2027-10-26T09:00",
+      "arrivee": "2027-10-27T07:20",
+      "duree_min": 800,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "AA 3028",
+        "de": "LAS",
+        "vers": "JFK",
+        "depart": "2027-10-26T09:00",
+        "arrivee": "2027-10-26T17:06",
+        "duree_min": 306
+       },
+       {
+        "compagnie": null,
+        "numero": "AA 42",
+        "de": "JFK",
+        "vers": "CDG",
+        "depart": "2027-10-26T17:50",
+        "arrivee": "2027-10-27T07:20",
+        "duree_min": 450
+       }
+      ],
+      "escales": [
+       {
+        "code": "JFK",
+        "nom": "Aéroport international John F. Kennedy",
+        "duree_min": 44
+       }
+      ]
+     },
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTEwLTIzIh4KA0NERxIKMjAyNy0xMC0yMxoDREZXKgJBQTICNDkiIAoDREZXEgoyMDI3LTEwLTIzGgNMQVMqAkFBMgQxNTY5agcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTAtMjYiIAoDTEFTEgoyMDI3LTEwLTI2GgNKRksqAkFBMgQzMDI4Ih4KA0pGSxIKMjAyNy0xMC0yNhoDQ0RHKgJBQTICNDJqBwgBEgNMQVNyBwgBEgNDREdAAUgBcAGCAQIIAZgBAQ&hl=fr&curr=EUR&tfu=CnRDalJJZGtocVlXeEJMVkZKUjBGQlVVNVBNWGRDUnkwdExTMHRMUzB0TFhCbWEzRXhOMEZCUVVGQlIzTm1NamN3U1VkSWFUaEJFZ3RCUVRNd01qaDhRVUUwTWhvTENNdTNCUkFDR2dORlZWSTRIWENqN0FVPRICCAAiAA%3D%3D"
+    },
+    {
+     "prix": 902,
+     "devise": "EUR",
+     "compagnies": [
+      "JetBlue"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-23T11:25",
+      "arrivee": "2027-10-23T21:08",
+      "duree_min": 1123,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "B6 34",
+        "de": "CDG",
+        "vers": "BOS",
+        "depart": "2027-10-23T11:25",
+        "arrivee": "2027-10-23T13:43",
+        "duree_min": 498
+       },
+       {
+        "compagnie": null,
+        "numero": "B6 177",
+        "de": "BOS",
+        "vers": "LAS",
+        "depart": "2027-10-23T18:15",
+        "arrivee": "2027-10-23T21:08",
+        "duree_min": 353
+       }
+      ],
+      "escales": [
+       {
+        "code": "BOS",
+        "nom": "Aéroport international de Boston Logan",
+        "duree_min": 272
+       }
+      ]
+     },
+     "retour": {
+      "de": "LAS",
+      "vers": "CDG",
+      "depart": "2027-10-26T06:00",
+      "arrivee": "2027-10-27T09:15",
+      "duree_min": 1095,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "B6 2348",
+        "de": "LAS",
+        "vers": "JFK",
+        "depart": "2027-10-26T06:00",
+        "arrivee": "2027-10-26T13:59",
+        "duree_min": 299
+       },
+       {
+        "compagnie": null,
+        "numero": "B6 1407",
+        "de": "JFK",
+        "vers": "CDG",
+        "depart": "2027-10-26T19:33",
+        "arrivee": "2027-10-27T09:15",
+        "duree_min": 462
+       }
+      ],
+      "escales": [
+       {
+        "code": "JFK",
+        "nom": "Aéroport international John F. Kennedy",
+        "duree_min": 334
+       }
+      ]
+     },
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpfEgoyMDI3LTEwLTIzIh4KA0NERxIKMjAyNy0xMC0yMxoDQk9TKgJCNjICMzQiHwoDQk9TEgoyMDI3LTEwLTIzGgNMQVMqAkI2MgMxNzdqBwgBEgNDREdyBwgBEgNMQVMaYhIKMjAyNy0xMC0yNiIgCgNMQVMSCjIwMjctMTAtMjYaA0pGSyoCQjYyBDIzNDgiIAoDSkZLEgoyMDI3LTEwLTI2GgNDREcqAkI2MgQxNDA3agcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAGYAQE&hl=fr&curr=EUR&tfu=CnhDalJJZFZoV1YyaDBVWEU1WnpoQlVHUTFXVUZDUnkwdExTMHRMUzB0TFhCcWRIb3lNVUZCUVVGQlIzTm1NamxCVDJsQ2VXbEJFZzFDTmpJek5EaDhRall4TkRBM0dnc0kxTUFGRUFJYUEwVlZVamdkY0lQMkJRPT0SAggAIgA%3D"
+    },
+    {
+     "prix": 936,
+     "devise": "EUR",
+     "compagnies": [
+      "United"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-23T11:15",
+      "arrivee": "2027-10-23T18:17",
+      "duree_min": 962,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "UA 986",
+        "de": "CDG",
+        "vers": "ORD",
+        "depart": "2027-10-23T11:15",
+        "arrivee": "2027-10-23T13:15",
+        "duree_min": 540
+       },
+       {
+        "compagnie": null,
+        "numero": "UA 1521",
+        "de": "ORD",
+        "vers": "LAS",
+        "depart": "2027-10-23T16:20",
+        "arrivee": "2027-10-23T18:17",
+        "duree_min": 237
+       }
+      ],
+      "escales": [
+       {
+        "code": "ORD",
+        "nom": "Aéroport international O'Hare de Chicago",
+        "duree_min": 185
+       }
+      ]
+     },
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAWoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAWoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+    },
+    {
+     "prix": 959,
+     "devise": "EUR",
+     "compagnies": [
+      "Delta"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-23T12:30",
+      "arrivee": "2027-10-23T19:33",
+      "duree_min": 963,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "DL 213",
+        "de": "CDG",
+        "vers": "JFK",
+        "depart": "2027-10-23T12:30",
+        "arrivee": "2027-10-23T14:49",
+        "duree_min": 499
+       },
+       {
+        "compagnie": null,
+        "numero": "DL 806",
+        "de": "JFK",
+        "vers": "LAS",
+        "depart": "2027-10-23T16:40",
+        "arrivee": "2027-10-23T19:33",
+        "duree_min": 353
+       }
+      ],
+      "escales": [
+       {
+        "code": "JFK",
+        "nom": "Aéroport international John F. Kennedy",
+        "duree_min": 111
+       }
+      ]
+     },
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAWoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAWoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+    }
+   ]
   },
   "2027-10-23_LAX_2027-11-02": {
    "aller": "2027-10-23",
@@ -29,7 +523,7 @@
    "retour_date": "2027-11-02",
    "type": "la",
    "statut": "erreur",
-   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)",
    "min": null,
    "offres": []
   },
@@ -39,7 +533,7 @@
    "retour_date": "2027-11-03",
    "type": "la",
    "statut": "erreur",
-   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)",
    "min": null,
    "offres": []
   },
@@ -49,7 +543,7 @@
    "retour_date": "2027-11-04",
    "type": "la",
    "statut": "erreur",
-   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)",
    "min": null,
    "offres": []
   },
@@ -59,7 +553,7 @@
    "retour_date": "2027-11-05",
    "type": "la",
    "statut": "erreur",
-   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)",
    "min": null,
    "offres": []
   },
@@ -68,12 +562,9 @@
    "retour_depuis": "LAX",
    "retour_date": "2027-11-06",
    "type": "la",
-   "statut": "aucun",
-   "maj": "2026-12-14T11:49:20.711Z",
+   "statut": "erreur",
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)",
    "min": null,
-   "source": "google",
-   "groupe": null,
-   "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAWoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAWoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": []
   },
   "2027-10-24_LAS_2027-10-25": {
@@ -82,7 +573,7 @@
    "retour_date": "2027-10-25",
    "type": "vegas",
    "statut": "erreur",
-   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "erreur": "Google Flights : JSONDecodeError: Extra data: line 1 column 233 (char 232)",
    "min": null,
    "offres": []
   },
@@ -91,10 +582,295 @@
    "retour_depuis": "LAS",
    "retour_date": "2027-10-26",
    "type": "vegas",
-   "statut": "erreur",
-   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
-   "min": null,
-   "offres": []
+   "statut": "ok",
+   "maj": "2026-12-14T12:03:36.063Z",
+   "min": 1049,
+   "source": "google",
+   "groupe": null,
+   "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAWoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAWoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+   "offres": [
+    {
+     "prix": 1049,
+     "devise": "EUR",
+     "compagnies": [
+      "American"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-24T10:00",
+      "arrivee": "2027-10-24T18:19",
+      "duree_min": 1039,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "AA 49",
+        "de": "CDG",
+        "vers": "DFW",
+        "depart": "2027-10-24T10:00",
+        "arrivee": "2027-10-24T13:50",
+        "duree_min": 650
+       },
+       {
+        "compagnie": null,
+        "numero": "AA 2243",
+        "de": "DFW",
+        "vers": "LAS",
+        "depart": "2027-10-24T17:21",
+        "arrivee": "2027-10-24T18:19",
+        "duree_min": 178
+       }
+      ],
+      "escales": [
+       {
+        "code": "DFW",
+        "nom": "Aéroport international de Dallas-Fort Worth",
+        "duree_min": 211
+       }
+      ]
+     },
+     "retour": {
+      "de": "LAS",
+      "vers": "CDG",
+      "depart": "2027-10-26T09:00",
+      "arrivee": "2027-10-27T07:20",
+      "duree_min": 800,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "AA 3028",
+        "de": "LAS",
+        "vers": "JFK",
+        "depart": "2027-10-26T09:00",
+        "arrivee": "2027-10-26T17:06",
+        "duree_min": 306
+       },
+       {
+        "compagnie": null,
+        "numero": "AA 42",
+        "de": "JFK",
+        "vers": "CDG",
+        "depart": "2027-10-26T17:50",
+        "arrivee": "2027-10-27T07:20",
+        "duree_min": 450
+       }
+      ],
+      "escales": [
+       {
+        "code": "JFK",
+        "nom": "Aéroport international John F. Kennedy",
+        "duree_min": 44
+       }
+      ]
+     },
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTEwLTI0Ih4KA0NERxIKMjAyNy0xMC0yNBoDREZXKgJBQTICNDkiIAoDREZXEgoyMDI3LTEwLTI0GgNMQVMqAkFBMgQyMjQzagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTAtMjYiIAoDTEFTEgoyMDI3LTEwLTI2GgNKRksqAkFBMgQzMDI4Ih4KA0pGSxIKMjAyNy0xMC0yNhoDQ0RHKgJBQTICNDJqBwgBEgNMQVNyBwgBEgNDREdAAUgBcAGCAQIIAZgBAQ&hl=fr&curr=EUR&tfu=CnRDalJJWVV4a09IZ3lUakpzT1ZsQlVrbFZjR2RDUnkwdExTMHRMUzB0Y0daaVlYazBNRUZCUVVGQlIzTm1NMnBOUW5aWVRXOUJFZ3RCUVRNd01qaDhRVUUwTWhvTENJT3pCaEFDR2dORlZWSTRIWENIOFFZPRICCAAiAA%3D%3D"
+    },
+    {
+     "prix": 1226,
+     "devise": "EUR",
+     "compagnies": [
+      "WestJet"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-24T14:00",
+      "arrivee": "2027-10-24T21:40",
+      "duree_min": 1000,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "WS 9",
+        "de": "CDG",
+        "vers": "YYC",
+        "depart": "2027-10-24T14:00",
+        "arrivee": "2027-10-24T15:10",
+        "duree_min": 550
+       },
+       {
+        "compagnie": null,
+        "numero": "WS 1092",
+        "de": "YYC",
+        "vers": "LAS",
+        "depart": "2027-10-24T19:45",
+        "arrivee": "2027-10-24T21:40",
+        "duree_min": 175
+       }
+      ],
+      "escales": [
+       {
+        "code": "YYC",
+        "nom": "Aéroport international de Calgary",
+        "duree_min": 275
+       }
+      ]
+     },
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAWoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAWoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+    },
+    {
+     "prix": 1305,
+     "devise": "EUR",
+     "compagnies": [
+      "JetBlue"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-24T12:50",
+      "arrivee": "2027-10-25T00:44",
+      "duree_min": 1254,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "B6 1408",
+        "de": "CDG",
+        "vers": "JFK",
+        "depart": "2027-10-24T12:50",
+        "arrivee": "2027-10-24T15:21",
+        "duree_min": 511
+       },
+       {
+        "compagnie": null,
+        "numero": "B6 1411",
+        "de": "JFK",
+        "vers": "LAS",
+        "depart": "2027-10-24T21:59",
+        "arrivee": "2027-10-25T00:44",
+        "duree_min": 345
+       }
+      ],
+      "escales": [
+       {
+        "code": "JFK",
+        "nom": "Aéroport international John F. Kennedy",
+        "duree_min": 398
+       }
+      ]
+     },
+     "retour": {
+      "de": "LAS",
+      "vers": "CDG",
+      "depart": "2027-10-26T06:00",
+      "arrivee": "2027-10-27T09:15",
+      "duree_min": 1095,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "B6 2348",
+        "de": "LAS",
+        "vers": "JFK",
+        "depart": "2027-10-26T06:00",
+        "arrivee": "2027-10-26T13:59",
+        "duree_min": 299
+       },
+       {
+        "compagnie": null,
+        "numero": "B6 1407",
+        "de": "JFK",
+        "vers": "CDG",
+        "depart": "2027-10-26T19:33",
+        "arrivee": "2027-10-27T09:15",
+        "duree_min": 462
+       }
+      ],
+      "escales": [
+       {
+        "code": "JFK",
+        "nom": "Aéroport international John F. Kennedy",
+        "duree_min": 334
+       }
+      ]
+     },
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpiEgoyMDI3LTEwLTI0IiAKA0NERxIKMjAyNy0xMC0yNBoDSkZLKgJCNjIEMTQwOCIgCgNKRksSCjIwMjctMTAtMjQaA0xBUyoCQjYyBDE0MTFqBwgBEgNDREdyBwgBEgNMQVMaYhIKMjAyNy0xMC0yNiIgCgNMQVMSCjIwMjctMTAtMjYaA0pGSyoCQjYyBDIzNDgiIAoDSkZLEgoyMDI3LTEwLTI2GgNDREcqAkI2MgQxNDA3agcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAGYAQE&hl=fr&curr=EUR&tfu=CnhDalJJY2xsNGJHeHFlSGxJV2poQlVHTmhUMEZDUnkwdExTMHRMUzB0TFhCbWRYWXlNa0ZCUVVGQlIzTm1NMjl6UVZremVrRkJFZzFDTmpJek5EaDhRall4TkRBM0dnc0loL3NIRUFJYUEwVlZVamdkY09mSENBPT0SAggAIgA%3D"
+    },
+    {
+     "prix": 1619,
+     "devise": "EUR",
+     "compagnies": [
+      "British Airways"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-24T10:35",
+      "arrivee": "2027-10-24T15:10",
+      "duree_min": 815,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "BA 301",
+        "de": "CDG",
+        "vers": "LHR",
+        "depart": "2027-10-24T10:35",
+        "arrivee": "2027-10-24T11:00",
+        "duree_min": 85
+       },
+       {
+        "compagnie": null,
+        "numero": "BA 271",
+        "de": "LHR",
+        "vers": "LAS",
+        "depart": "2027-10-24T12:15",
+        "arrivee": "2027-10-24T15:10",
+        "duree_min": 655
+       }
+      ],
+      "escales": [
+       {
+        "code": "LHR",
+        "nom": "Aéroport de Londres-Heathrow",
+        "duree_min": 75
+       }
+      ]
+     },
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAWoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAWoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+    },
+    {
+     "prix": 1619,
+     "devise": "EUR",
+     "compagnies": [
+      "British Airways"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-24T14:20",
+      "arrivee": "2027-10-24T20:05",
+      "duree_min": 885,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "BA 305",
+        "de": "CDG",
+        "vers": "LHR",
+        "depart": "2027-10-24T14:20",
+        "arrivee": "2027-10-24T14:45",
+        "duree_min": 85
+       },
+       {
+        "compagnie": null,
+        "numero": "BA 275",
+        "de": "LHR",
+        "vers": "LAS",
+        "depart": "2027-10-24T17:10",
+        "arrivee": "2027-10-24T20:05",
+        "duree_min": 655
+       }
+      ],
+      "escales": [
+       {
+        "code": "LHR",
+        "nom": "Aéroport de Londres-Heathrow",
+        "duree_min": 145
+       }
+      ]
+     },
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAWoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAWoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+    }
+   ]
   },
   "2027-10-24_LAX_2027-11-02": {
    "aller": "2027-10-24",
@@ -102,7 +878,7 @@
    "retour_date": "2027-11-02",
    "type": "la",
    "statut": "erreur",
-   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)",
    "min": null,
    "offres": []
   },
@@ -112,7 +888,7 @@
    "retour_date": "2027-11-03",
    "type": "la",
    "statut": "erreur",
-   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)",
    "min": null,
    "offres": []
   },
@@ -122,7 +898,7 @@
    "retour_date": "2027-11-04",
    "type": "la",
    "statut": "erreur",
-   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)",
    "min": null,
    "offres": []
   },
@@ -131,12 +907,9 @@
    "retour_depuis": "LAX",
    "retour_date": "2027-11-05",
    "type": "la",
-   "statut": "aucun",
-   "maj": "2026-12-14T11:49:20.711Z",
+   "statut": "erreur",
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)",
    "min": null,
-   "source": "google",
-   "groupe": null,
-   "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAWoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAWoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": []
   },
   "2027-10-24_LAX_2027-11-06": {
@@ -145,11 +918,11 @@
    "retour_date": "2027-11-06",
    "type": "la",
    "statut": "erreur",
-   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)",
    "min": null,
    "offres": []
   }
  },
  "alertes": [],
- "appels_api": 2
+ "appels_api": 18
 }
