@@ -70,7 +70,7 @@ jobs:
           DUFFEL_TOKEN: ${{ secrets.DUFFEL_TOKEN }}
           SERPAPI_DETAILS_RETOUR: ${{ vars.SERPAPI_DETAILS_RETOUR || '0' }}
           GOOGLE_DETAILS_RETOUR: ${{ vars.GOOGLE_DETAILS_RETOUR || '3' }}
-          GROUPE_RECHERCHE: ${{ vars.GROUPE_RECHERCHE || '1' }}
+          GROUPE_RECHERCHE: ${{ vars.GROUPE_RECHERCHE || '9' }}
           DESACTIVER_GOOGLE: ${{ vars.DESACTIVER_GOOGLE || '0' }}
           AEROPORT_PARIS: ${{ vars.AEROPORT_PARIS || 'CDG' }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}

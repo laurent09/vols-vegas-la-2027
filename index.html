@@ -189,6 +189,10 @@
   .segments li { padding: 3px 0; }
   .segments li.attente { color: var(--ambre); }
   .sans-detail { color: var(--doux); margin: 0; }
+  .groupe { margin: 10px 0 0; padding: 8px 12px; border-radius: 10px; }
+  .groupe.ok { background: var(--vert-pale); color: #145c3d; }
+  .groupe.hausse { background: var(--ambre-pale); color: var(--ambre); }
+  .groupe.neutre { background: var(--fond); color: var(--doux); }
 
   .actions { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 16px; }
   @media (min-width: 480px) { .actions { grid-template-columns: 1fr 1fr; } }
@@ -231,7 +235,7 @@
 
   <section class="carte" aria-labelledby="t1">
     <h2 id="t1"><span class="num">1</span>Combien de voyageurs ?</h2>
-    <p class="aide">Pour calculer le total du groupe.</p>
+    <p class="aide">À partir de 2, les totaux utilisent le prix vérifié pour un groupe de 9 places.</p>
     <div class="compteur">
       <button type="button" class="rond" id="moins" aria-label="Un voyageur de moins">−</button>
       <div class="val" aria-live="polite"><span id="nb">1</span><small id="nbLabel">voyageur</small></div>
@@ -286,8 +290,8 @@
     <p>Non, cette page sert à comparer. Le bouton « Voir l'offre » ouvre Google Flights, qui liste les sites où acheter.</p>
     <h3>Comment réserver à plus de 9 ?</h3>
     <p>Les sites limitent une réservation à 9 personnes. À 10, faites deux réservations (par exemple 5 + 5), le même jour, sur exactement les mêmes vols.</p>
-    <h3>Le prix sera-t-il le même pour tout le groupe ?</h3>
-    <p>Le prix affiché est celui d'une place. S'il reste peu de places à ce tarif, il peut monter un peu pour un groupe : vérifiez avec « Vérifier sur Google Flights », prérempli pour votre nombre de voyageurs (9 au maximum).</p>
+    <h3>Pourquoi le prix change-t-il pour un groupe ?</h3>
+    <p>Une compagnie vend souvent seulement quelques places au tarif le plus bas. Pour 9 places d'un coup, les suivantes sont vendues plus cher. La page relève donc deux prix : pour 1 personne et pour 9 places. À partir de 2 voyageurs, le total utilise le prix « 9 places », plus réaliste pour le groupe.</p>
     <p style="margin-top:12px" id="source"></p>
   </section>
   <footer>Comparateur de prix · aucune réservation sur ce site</footer>
@@ -523,6 +527,16 @@ function listeFiltree() {
   return { toutes, l };
 }
 
+// Prix seul / prix pour 9 places (relevé séparément sur Google Flights)
+function noteGroupe(o) {
+  if (etat.nb < 2) return o.prix_groupe && o.prix_groupe > o.prix
+    ? `<p class="groupe neutre">En groupe de 9, ce vol passe à ${euros(o.prix_groupe)} / pers.</p>` : '';
+  if (!o.prix_groupe) return `<p class="groupe neutre">Prix relevé pour 1 place : il peut monter pour un groupe.</p>`;
+  const d = o.prix_groupe - o.prix;
+  if (d > 0) return `<p class="groupe hausse">👥 Prix pour un groupe de 9 places. Seul, ce vol coûte ${euros(o.prix)} : il reste peu de places au tarif le plus bas (+${euros(d)} / pers. en groupe).</p>`;
+  return `<p class="groupe ok">👥 Même prix vérifié pour un groupe de 9 places.</p>`;
+}
+
 function rendreVols() {
   const r = etat.retour;
   const { toutes, l } = listeFiltree();
@@ -575,6 +589,7 @@ function rendreVols() {
         <div class="prix"><b>${euros(p)}</b><span>par pers.</span></div>
       </div>
       <div style="color:var(--doux);margin-top:6px">${etat.nb > 1 ? `${euros(p * etat.nb)} pour ${etat.nb}` : ''}${ecart > 0 ? `${etat.nb > 1 ? ' · ' : ''}+${euros(ecart)} par rapport au moins cher` : ''}</div>
+      ${noteGroupe(o)}
       ${ligneTemps(o.aller, 'Aller', 'var(--bleu)')}
       ${ligneTemps(o.retour, 'Retour', couleur(r.depuis))}
       ${o.prix_origine ? `<p class="sans-detail">Prix d'origine : ${esc(o.prix_origine)}, converti en euros.</p>` : ''}

@@ -1,3 +1,4 @@
 node_modules/
 _site/
 .env
+__pycache__/

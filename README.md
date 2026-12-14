@@ -37,14 +37,15 @@ Ce n'est pas une API officielle : si Google change son site ou bloque la recherc
 Dans ce cas la page garde les derniers vrais prix avec leur date, et le workflow le signale dans son journal.
 
 Pour chaque combinaison de dates, le script fait :
-- une recherche pour **1 personne** (les 5 offres les moins chères) ;
+- une recherche pour **1 personne** (jusqu'à 12 offres variées : direct, 1 escale, 2 escales) ;
 - les horaires du retour pour l'offre la moins chère, gardés **seulement si Google redonne le même prix total** ;
 - des pauses entre les questions : si on va trop vite, Google répond « trop de requêtes » (erreur 429).
   Les combinaisons qui échouent gardent leurs derniers vrais prix (datés) et seront refaites à la mise à jour suivante.
 
-La recherche « 9 places » (`GROUPE_RECHERCHE=9`) existe mais est désactivée : lors des essais, Google
-ignorait souvent le nombre de passagers. Le prix affiché est donc celui d'une place ; vérifiez pour le groupe
-avec le bouton Google Flights, prérempli pour 9 personnes.
+- une seconde recherche pour **9 places** (`GROUPE_RECHERCHE=9`, le maximum par réservation) : une compagnie
+  vend souvent peu de places au tarif le plus bas, donc le prix par personne peut monter pour un groupe.
+  La page affiche les deux prix et calcule le total du groupe avec le prix « 9 places ».
+  Mettre la variable `GROUPE_RECHERCHE` à `1` désactive cette seconde recherche.
 
 ### 3. Secours facultatif : une clé API
 Si Google bloque, le script peut passer automatiquement par une API officielle. Il suffit d'ajouter **un**

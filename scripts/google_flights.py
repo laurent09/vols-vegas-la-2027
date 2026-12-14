@@ -18,14 +18,15 @@ import sys
 import time
 
 from fast_flights import FlightQuery, Passengers, SearchSession, ShoppingOptions, create_query, get_flights
-from fast_flights.fetcher import _extract_wiz_global_value, fetch_flights_html
+from fast_flights.fetcher import _build_default_client, _extract_wiz_global_value, fetch_flights_html
+from fast_flights.shopping import fetch_shopping_results
 from fast_flights.session import ShoppingContext
 
 PARIS = os.environ.get("AEROPORT_PARIS", "CDG")
 NB_OFFRES = int(os.environ.get("NB_OFFRES", "12"))
 MAX_ESCALES = int(os.environ.get("MAX_ESCALES", "2"))  # 0 direct, 1 ou 2 escales
 DETAILS_RETOUR = int(os.environ.get("GOOGLE_DETAILS_RETOUR", "3"))
-GROUPE = min(9, int(os.environ.get("GROUPE_RECHERCHE", "1")))  # 1 = désactivé (Google ignore souvent le nombre de passagers)  # Google : 9 passagers maximum
+GROUPE = min(9, int(os.environ.get("GROUPE_RECHERCHE", "9")))  # 9 = maximum de Google ; 1 = désactivé  # Google : 9 passagers maximum
 appels = 0
 
 
@@ -250,10 +251,28 @@ def main():
     # Prix pour le groupe : même recherche avec GROUPE passagers
     groupe = None
     if GROUPE > 1:
+        # Testé sur GitHub Actions (déc. 2026) : avec les identifiants de session frais,
+        # Google renvoie bien le total pour N passagers (ex. 816 € seul, 891 €/pers. à 9).
+        g = []
+        for essai in range(3):
+            try:
+                appels += 1
+                pause()
+                f_sid, bl = contexte_frais()
+                _, _, _, res = fetch_shopping_results(
+                    client=_build_default_client(proxy=None),
+                    legs=requete(combo, GROUPE)._flights, tokens=[],
+                    shopping=ShoppingOptions(ranking_mode="cheapest", result_sort="price"),
+                    language="fr", currency="EUR", seat="economy",
+                    passenger_counts=(GROUPE, 0, 0, 0), f_sid=f_sid, bl=bl,
+                )
+                g = filtrer(res)
+                if g:
+                    break
+            except Exception as e:  # noqa: BLE001
+                log(f"  recherche groupe, essai {essai + 1} : {str(e)[:120]}")
+                time.sleep(15)
         try:
-            appels += 1
-            pause()
-            g = filtrer(get_flights(requete(combo, GROUPE), shopping=ShoppingOptions(ranking_mode="cheapest", result_sort="price")))
             # Google renvoie le TOTAL pour tous les passagers. Si le prix ressemble à celui
             # d'une seule personne, c'est que le nombre de passagers a été ignoré : on jette.
             ratio = (min(x.price for x in g) / top[0].price) if g else 0
