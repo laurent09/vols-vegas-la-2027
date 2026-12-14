@@ -11,7 +11,8 @@ on:
   workflow_dispatch: {}     # bouton « Run workflow » pour un lancement manuel
   push:
     branches: [main]
-    paths: ['index.html']   # republie la page quand on la modifie
+    # relance la recherche et republie la page quand on modifie le code
+    paths: ['index.html', 'scripts/**', 'requirements.txt', '.github/workflows/prix.yml']
 
 permissions:
   contents: write
@@ -24,7 +25,6 @@ concurrency:
 
 jobs:
   prix:
-    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     outputs:
       lancer: ${{ steps.horaire.outputs.lancer }}
@@ -92,7 +92,7 @@ jobs:
 
   publier:
     needs: prix
-    if: always() && (github.event_name == 'push' || needs.prix.outputs.lancer == 'true') && needs.prix.result != 'failure'
+    if: needs.prix.outputs.lancer == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

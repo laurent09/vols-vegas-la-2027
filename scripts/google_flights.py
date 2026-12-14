@@ -17,7 +17,7 @@ import random
 import sys
 import time
 
-from fast_flights import FlightQuery, Passengers, SearchSession, ShoppingOptions, create_query
+from fast_flights import FlightQuery, Passengers, SearchSession, ShoppingOptions, create_query, get_flights
 
 PARIS = os.environ.get("AEROPORT_PARIS", "CDG")
 NB_OFFRES = 5
@@ -35,7 +35,7 @@ def pause():
     time.sleep(random.uniform(2.0, 4.5))  # rester discret
 
 
-def session(combo, adultes):
+def requete(combo, adultes):
     legs = [
         FlightQuery(date=combo["aller"], from_airport=PARIS, to_airport="LAS", max_stops=MAX_ESCALES),
         FlightQuery(date=combo["retour_date"], from_airport=combo["retour_depuis"], to_airport=PARIS, max_stops=MAX_ESCALES),
@@ -48,17 +48,33 @@ def session(combo, adultes):
         language="fr",
         currency="EUR",
     )
-    # Avec ShoppingOptions, la bibliothèque lève une erreur au lieu de retomber
-    # sur des prix « aller simple » : c'est voulu.
-    return SearchSession(q, shopping=ShoppingOptions(ranking_mode="cheapest", result_sort="price"))
+    return q
 
 
-def resultats(s):
-    global appels
-    appels += 1
-    pause()
-    res = s.results()
+def session(combo):
+    # Testé sur GitHub Actions (déc. 2026) : SearchSession sans ShoppingOptions répond
+    # pour l'aller-retour ET le multi-destinations. Le prix de la 1re étape est le prix
+    # total du billet. Pour l'étape retour, la bibliothèque peut retomber sur des prix
+    # « aller simple » : on ne garde donc un retour que s'il redonne le même prix total.
+    return SearchSession(requete(combo, 1))
+
+
+def filtrer(res):
     return [f for f in res if f.flights and len(f.flights) - 1 <= MAX_ESCALES and isinstance(f.price, (int, float)) and f.price > 0]
+
+
+def resultats(s, essais=2):
+    global appels
+    for essai in range(essais):
+        appels += 1
+        pause()
+        try:
+            return filtrer(s.results())
+        except Exception as e:  # noqa: BLE001
+            if essai == essais - 1:
+                raise
+            log(f"  nouvel essai après : {e}")
+            time.sleep(10)
 
 
 def iso(dt):
@@ -109,8 +125,9 @@ def signature(f):
 
 
 def main():
+    global appels
     combo = json.loads(sys.argv[1])
-    s1 = session(combo, 1)
+    s1 = session(combo)
     allers = sorted(resultats(s1), key=lambda f: f.price)
     lien_recherche = s1.current_search_url()
     if not allers:
@@ -159,15 +176,19 @@ def main():
     groupe = None
     if GROUPE > 1:
         try:
-            g = resultats(session(combo, GROUPE))
+            appels += 1
+            pause()
+            g = filtrer(get_flights(requete(combo, GROUPE), shopping=ShoppingOptions(ranking_mode="cheapest", result_sort="price")))
+            # Google renvoie le TOTAL pour tous les passagers. Si le prix ressemble à celui
+            # d'une seule personne, c'est que le nombre de passagers a été ignoré : on jette.
+            ratio = (min(x.price for x in g) / top[0].price) if g else 0
+            if g and ratio < GROUPE * 0.8:
+                log(f"  prix groupe ignoré (rapport {ratio:.1f}, nombre de passagers non pris en compte)")
+                g = []
             if g:
-                # Google affiche normalement le total pour tous les passagers ;
-                # on le vérifie en comparant avec le prix pour 1 personne.
-                ratio = min(x.price for x in g) / top[0].price
-                total = ratio > GROUPE / 3
                 par_sig = {}
                 for x in g:
-                    pp = round(x.price / GROUPE) if total else round(x.price)
+                    pp = round(x.price / GROUPE)
                     par_sig[signature(x)] = min(pp, par_sig.get(signature(x), 10**9))
                 for o in offres:
                     if o["_sig"] in par_sig:
