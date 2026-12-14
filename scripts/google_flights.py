@@ -18,6 +18,8 @@ import sys
 import time
 
 from fast_flights import FlightQuery, Passengers, SearchSession, ShoppingOptions, create_query, get_flights
+from fast_flights.fetcher import _extract_wiz_global_value, fetch_flights_html
+from fast_flights.session import ShoppingContext
 
 PARIS = os.environ.get("AEROPORT_PARIS", "CDG")
 NB_OFFRES = 5
@@ -51,12 +53,54 @@ def requete(combo, adultes):
     return q
 
 
+CACHE_CTX = os.path.join(os.environ.get("RUNNER_TEMP", "/tmp"), "google_flights_ctx.json")
+
+
+def contexte_frais():
+    """Identifiants de session Google (f.sid, bl) lus sur une vraie page de recherche.
+
+    Sans eux, la bibliothèque utilise des valeurs figées de mars 2026 : testé en déc. 2026,
+    les recherches multi-destinations étaient alors lentes (30 s) ou vides ; avec des
+    valeurs fraîches elles répondent en moins de 3 s. Gardés 30 min entre deux combinaisons.
+    """
+    global appels
+    try:
+        with open(CACHE_CTX) as f:
+            c = json.load(f)
+        if time.time() - c["t"] < 1800:
+            return c["f_sid"], c["bl"]
+    except Exception:  # noqa: BLE001
+        pass
+    q = create_query(
+        flights=[FlightQuery(date="2027-10-23", from_airport=PARIS, to_airport="LAS"),
+                 FlightQuery(date="2027-10-25", from_airport="LAS", to_airport=PARIS)],
+        trip="round-trip", seat="economy", passengers=Passengers(adults=1), language="fr", currency="EUR",
+    )
+    appels += 1
+    html = fetch_flights_html(q)
+    f_sid, bl = _extract_wiz_global_value(html, "FdrFJe"), _extract_wiz_global_value(html, "cfb2h")
+    if f_sid and bl:
+        with open(CACHE_CTX, "w") as f:
+            json.dump({"t": time.time(), "f_sid": f_sid, "bl": bl}, f)
+    else:
+        log("  identifiants de session Google introuvables : valeurs par défaut")
+    return f_sid, bl
+
+
 def session(combo):
     # Testé sur GitHub Actions (déc. 2026) : SearchSession sans ShoppingOptions répond
     # pour l'aller-retour ET le multi-destinations. Le prix de la 1re étape est le prix
     # total du billet. Pour l'étape retour, la bibliothèque peut retomber sur des prix
     # « aller simple » : on ne garde donc un retour que s'il redonne le même prix total.
-    return SearchSession(requete(combo, 1))
+    q = requete(combo, 1)
+    try:
+        f_sid, bl = contexte_frais()
+    except Exception as e:  # noqa: BLE001
+        log(f"  identifiants de session indisponibles : {e}")
+        f_sid = bl = None
+    if not (f_sid and bl):
+        return SearchSession(q)
+    return SearchSession(q, shopping_context=ShoppingContext(f_sid=f_sid, bl=bl, referer=q.url()))
 
 
 def filtrer(res):
