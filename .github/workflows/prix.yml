@@ -96,7 +96,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploiement.outputs.page_url }}
+      url: ${{ steps.deploiement.outputs.page_url || steps.deploiement2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -112,4 +112,11 @@ jobs:
         with:
           path: _site
       - id: deploiement
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      # GitHub perd parfois l'archive du site juste après l'envoi : on attend puis on réessaie.
+      - if: steps.deploiement.outcome == 'failure'
+        run: sleep 45
+      - id: deploiement2
+        if: steps.deploiement.outcome == 'failure'
         uses: actions/deploy-pages@v4
