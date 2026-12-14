@@ -1,7 +1,155 @@
 {
- "maj": null,
- "source": null,
+ "maj": "2026-12-14T11:49:20.711Z",
+ "source": "google",
  "devise": "EUR",
- "combinaisons": {},
- "alertes": []
+ "combinaisons": {
+  "2027-10-23_LAS_2027-10-25": {
+   "aller": "2027-10-23",
+   "retour_depuis": "LAS",
+   "retour_date": "2027-10-25",
+   "type": "vegas",
+   "statut": "erreur",
+   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "min": null,
+   "offres": []
+  },
+  "2027-10-23_LAS_2027-10-26": {
+   "aller": "2027-10-23",
+   "retour_depuis": "LAS",
+   "retour_date": "2027-10-26",
+   "type": "vegas",
+   "statut": "erreur",
+   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "min": null,
+   "offres": []
+  },
+  "2027-10-23_LAX_2027-11-02": {
+   "aller": "2027-10-23",
+   "retour_depuis": "LAX",
+   "retour_date": "2027-11-02",
+   "type": "la",
+   "statut": "erreur",
+   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "min": null,
+   "offres": []
+  },
+  "2027-10-23_LAX_2027-11-03": {
+   "aller": "2027-10-23",
+   "retour_depuis": "LAX",
+   "retour_date": "2027-11-03",
+   "type": "la",
+   "statut": "erreur",
+   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "min": null,
+   "offres": []
+  },
+  "2027-10-23_LAX_2027-11-04": {
+   "aller": "2027-10-23",
+   "retour_depuis": "LAX",
+   "retour_date": "2027-11-04",
+   "type": "la",
+   "statut": "erreur",
+   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "min": null,
+   "offres": []
+  },
+  "2027-10-23_LAX_2027-11-05": {
+   "aller": "2027-10-23",
+   "retour_depuis": "LAX",
+   "retour_date": "2027-11-05",
+   "type": "la",
+   "statut": "erreur",
+   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "min": null,
+   "offres": []
+  },
+  "2027-10-23_LAX_2027-11-06": {
+   "aller": "2027-10-23",
+   "retour_depuis": "LAX",
+   "retour_date": "2027-11-06",
+   "type": "la",
+   "statut": "aucun",
+   "maj": "2026-12-14T11:49:20.711Z",
+   "min": null,
+   "source": "google",
+   "groupe": null,
+   "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAWoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAWoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+   "offres": []
+  },
+  "2027-10-24_LAS_2027-10-25": {
+   "aller": "2027-10-24",
+   "retour_depuis": "LAS",
+   "retour_date": "2027-10-25",
+   "type": "vegas",
+   "statut": "erreur",
+   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "min": null,
+   "offres": []
+  },
+  "2027-10-24_LAS_2027-10-26": {
+   "aller": "2027-10-24",
+   "retour_depuis": "LAS",
+   "retour_date": "2027-10-26",
+   "type": "vegas",
+   "statut": "erreur",
+   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "min": null,
+   "offres": []
+  },
+  "2027-10-24_LAX_2027-11-02": {
+   "aller": "2027-10-24",
+   "retour_depuis": "LAX",
+   "retour_date": "2027-11-02",
+   "type": "la",
+   "statut": "erreur",
+   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "min": null,
+   "offres": []
+  },
+  "2027-10-24_LAX_2027-11-03": {
+   "aller": "2027-10-24",
+   "retour_depuis": "LAX",
+   "retour_date": "2027-11-03",
+   "type": "la",
+   "statut": "erreur",
+   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "min": null,
+   "offres": []
+  },
+  "2027-10-24_LAX_2027-11-04": {
+   "aller": "2027-10-24",
+   "retour_depuis": "LAX",
+   "retour_date": "2027-11-04",
+   "type": "la",
+   "statut": "erreur",
+   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "min": null,
+   "offres": []
+  },
+  "2027-10-24_LAX_2027-11-05": {
+   "aller": "2027-10-24",
+   "retour_depuis": "LAX",
+   "retour_date": "2027-11-05",
+   "type": "la",
+   "statut": "aucun",
+   "maj": "2026-12-14T11:49:20.711Z",
+   "min": null,
+   "source": "google",
+   "groupe": null,
+   "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAWoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAWoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+   "offres": []
+  },
+  "2027-10-24_LAX_2027-11-06": {
+   "aller": "2027-10-24",
+   "retour_depuis": "LAX",
+   "retour_date": "2027-11-06",
+   "type": "la",
+   "statut": "erreur",
+   "erreur": "Google Flights : ValueError: not enough values to unpack (expected 2, got 1)",
+   "min": null,
+   "offres": []
+  }
+ },
+ "alertes": [],
+ "appels_api": 2
 }
