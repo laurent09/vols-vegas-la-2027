@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T17:19:29.878Z",
+ "maj": "2026-12-14T18:27:19.717Z",
  "source": "google",
  "devise": "EUR",
  "combinaisons": {
@@ -9,10 +9,13 @@
    "retour_date": "2027-10-25",
    "type": "vegas",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 786,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 785
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -95,7 +98,7 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTEwLTIyIh4KA0NERxIKMjAyNy0xMC0yMhoDREZXKgJBQTICNDkiIAoDREZXEgoyMDI3LTEwLTIyGgNMQVMqAkFBMgQyMjQzagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTAtMjUiIAoDTEFTEgoyMDI3LTEwLTI1GgNKRksqAkFBMgQzMDI4Ih4KA0pGSxIKMjAyNy0xMC0yNRoDQ0RHKgJBQTICNDJqBwgBEgNMQVNyBwgBEgNDREdAAUgBcAGCAQIIApgBAQ&hl=fr&curr=EUR&tfu=CnRDalJJVHkxb1RtTTBkR2hpVG1OQlRHRlBSRUZDUnkwdExTMHRMVzlyZUhFeU1DMXVNVUZCUVVGQlIzTm5TbFJWUTJZM1UyMUJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRISEQra2dVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTEwLTIyIh4KA0NERxIKMjAyNy0xMC0yMhoDREZXKgJBQTICNDkiIAoDREZXEgoyMDI3LTEwLTIyGgNMQVMqAkFBMgQyMjQzagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTAtMjUiIAoDTEFTEgoyMDI3LTEwLTI1GgNKRksqAkFBMgQzMDI4Ih4KA0pGSxIKMjAyNy0xMC0yNRoDQ0RHKgJBQTICNDJqBwgBEgNMQVNyBwgBEgNDREdAAUgBcAGCAQIIApgBAQ&hl=fr&curr=EUR&tfu=CnRDalJJVFhaamNqaHdOM0pzVm5kQlVuVm5TMEZDUnkwdExTMHRMUzB0Y0dwaVpXMHhNRUZCUVVGQlIzTm5UbE5aUVdaaGJuTkJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRIWENVa3dVPRICCAAiAA%3D%3D"
     },
     {
      "prix": 786,
@@ -177,7 +180,7 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDQ0xUKgJBQTIDNzg3IiAKA0NMVBIKMjAyNy0xMC0yMhoDTEFTKgJBQTIEMTAzMWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI1IiAKA0xBUxIKMjAyNy0xMC0yNRoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjUaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJZGpkcGF6Qm1RVzlhVUVsQllXNWxhWGRDUnkwdExTMHRMUzB0TFMxdmEydHZPRUZCUVVGQlIzTm5TbFZCU21GbkxWZEJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRISEQra2dVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDQ0xUKgJBQTIDNzg3IiAKA0NMVBIKMjAyNy0xMC0yMhoDTEFTKgJBQTIEMTAzMWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI1IiAKA0xBUxIKMjAyNy0xMC0yNRoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjUaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJTmpGbk0yNXpOVXd5VUd0QlVscFBNMEZDUnkwdExTMHRMUzB0TFhCcWVuWXhNRUZCUVVGQlIzTm5UbE0wUW5KbVJuVkJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRISENVa3dVPRICCAAiAA%3D%3D"
     },
     {
      "prix": 786,
@@ -259,7 +262,7 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDUEhMKgJBQTIDNzU1IiAKA1BITBIKMjAyNy0xMC0yMhoDTEFTKgJBQTIEMjM1N2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI1IiAKA0xBUxIKMjAyNy0xMC0yNRoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjUaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJYnpSNWNrTlpkemRQVDBsQlEydDNSV2RDUnkwdExTMHRMUzB0TFMxdmEyWjNPVUZCUVVGQlIzTm5TbFZ2UTNaYU9EaEJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRISEQra2dVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDUEhMKgJBQTIDNzU1IiAKA1BITBIKMjAyNy0xMC0yMhoDTEFTKgJBQTIEMjM1N2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI1IiAKA0xBUxIKMjAyNy0xMC0yNRoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjUaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJZFZoV1YyaDBVWEU1WnpoQlVrSm9jMEZDUnkwdExTMHRMUzB0TFhCcWRIb3lNVUZCUVVGQlIzTm5UbFJuVG5WcWJXRkJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRISENVa3dVPRICCAAiAA%3D%3D"
     },
     {
      "prix": 786,
@@ -305,7 +308,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 785
     },
     {
      "prix": 816,
@@ -666,7 +670,7 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDTEhSKgJCQTIDMzAxIh8KA0xIUhIKMjAyNy0xMC0yMhoDTEFTKgJCQTIDMjcxagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTAtMjUiIAoDTEFTEgoyMDI3LTEwLTI1GgNKRksqAkFBMgQzMDI4Ih4KA0pGSxIKMjAyNy0xMC0yNRoDQ0RHKgJBQTICNDJqBwgBEgNMQVNyBwgBEgNDREdAAUgBcAGCAQIIApgBAQ&hl=fr&curr=EUR&tfu=CnRDalJJVUhGRmRtTnFTWGxFWXpoQldtVlFOVUZDUnkwdExTMHRMVzlyYzJ3eE9DMXVNVUZCUVVGQlIzTm5TbFpaVEVnNWFsVkJFZ3RCUVRNd01qaDhRVUUwTWhvTENLdm1CaEFDR2dORlZWSTRISERrcGdjPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDTEhSKgJCQTIDMzAxIh8KA0xIUhIKMjAyNy0xMC0yMhoDTEFTKgJCQTIDMjcxagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTAtMjUiIAoDTEFTEgoyMDI3LTEwLTI1GgNKRksqAkFBMgQzMDI4Ih4KA0pGSxIKMjAyNy0xMC0yNRoDQ0RHKgJBQTICNDJqBwgBEgNMQVNyBwgBEgNDREdAAUgBcAGCAQIIApgBAQ&hl=fr&curr=EUR&tfu=CnRDalJJU21vM1h5MVFlRUUzU1d0QlRsQnVUbWRDUnkwdExTMHRMUzB0TFMxd1ptcG1PRUZCUVVGQlIzTm5UbFZSUzBGelVtTkJFZ3RCUVRNd01qaDhRVUUwTWhvTENLdm1CaEFDR2dORlZWSTRISENDcHdjPRICCAAiAA%3D%3D"
     },
     {
      "prix": 1146,
@@ -722,10 +726,13 @@
    "retour_date": "2027-10-26",
    "type": "vegas",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 786,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 785
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -808,7 +815,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDQ0xUKgJBQTIDNzg3IiAKA0NMVBIKMjAyNy0xMC0yMhoDTEFTKgJBQTIEMTAzMWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI2IiAKA0xBUxIKMjAyNy0xMC0yNhoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjYaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJYkdaWlpuTklWV0pOYUVGQlltcGlWMmRDUnkwdExTMHRMVzk1WjJFeE9TMXVNVUZCUVVGQlIzTm5TbGhKU1hscFgyRkJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRISEQra2dVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDQ0xUKgJBQTIDNzg3IiAKA0NMVBIKMjAyNy0xMC0yMhoDTEFTKgJBQTIEMTAzMWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI2IiAKA0xBUxIKMjAyNy0xMC0yNhoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjYaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJYkZONVJuUjVPRnBpT0ZWQlVWVmthR2RDUnkwdExTMHRMUzB0TFhCbWFXZ3lNVUZCUVVGQlIzTm5UbGhyVDFZNGFWRkJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRIWENVa3dVPRICCAAiAA%3D%3D",
+     "prix_groupe": 785
     },
     {
      "prix": 786,
@@ -890,7 +898,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTEwLTIyIh4KA0NERxIKMjAyNy0xMC0yMhoDREZXKgJBQTICNDkiIAoDREZXEgoyMDI3LTEwLTIyGgNMQVMqAkFBMgQyMjQzagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTAtMjYiIAoDTEFTEgoyMDI3LTEwLTI2GgNKRksqAkFBMgQzMDI4Ih4KA0pGSxIKMjAyNy0xMC0yNhoDQ0RHKgJBQTICNDJqBwgBEgNMQVNyBwgBEgNDREdAAUgBcAGCAQIIApgBAQ&hl=fr&curr=EUR&tfu=CnRDalJJZVVsUlkzWllWVmRvUVVsQlZ6QkZkV2RDUnkwdExTMHRMUzB0TFc5clltaHVOMEZCUVVGQlIzTm5TbGc0VDFWUGFrMUJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRISEQra2dVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTEwLTIyIh4KA0NERxIKMjAyNy0xMC0yMhoDREZXKgJBQTICNDkiIAoDREZXEgoyMDI3LTEwLTIyGgNMQVMqAkFBMgQyMjQzagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTAtMjYiIAoDTEFTEgoyMDI3LTEwLTI2GgNKRksqAkFBMgQzMDI4Ih4KA0pGSxIKMjAyNy0xMC0yNhoDQ0RHKgJBQTICNDJqBwgBEgNMQVNyBwgBEgNDREdAAUgBcAGCAQIIApgBAQ&hl=fr&curr=EUR&tfu=CnRDalJJYkZONVJuUjVPRnBpT0ZWQlVWVm5UM2RDUnkwdExTMHRMUzB0TFhCbWFXZ3lNVUZCUVVGQlIzTm5UbGxaUjFCUGFWbEJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRISENVa3dVPRICCAAiAA%3D%3D",
+     "prix_groupe": 835
     },
     {
      "prix": 786,
@@ -972,7 +981,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDUEhMKgJBQTIDNzU1IiAKA1BITBIKMjAyNy0xMC0yMhoDTEFTKgJBQTIEMjM1N2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI2IiAKA0xBUxIKMjAyNy0xMC0yNhoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjYaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJTWtOMmJFSk1SbVJuVFZWQlJrTnlORUZDUnkwdExTMHRMUzB0TFc5NWVHTXhOMEZCUVVGQlIzTm5TbHBWUTNsdVNuZEJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRISEQra2dVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDUEhMKgJBQTIDNzU1IiAKA1BITBIKMjAyNy0xMC0yMhoDTEFTKgJBQTIEMjM1N2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI2IiAKA0xBUxIKMjAyNy0xMC0yNhoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjYaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJVURCTVIxaHlXVzVNTTBGQlVYcG5PV2RDUnkwdExTMHRMUzB0TFhCcWFHRXhPVUZCUVVGQlIzTm5UbHBSUmpOSldFdEJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRISENVa3dVPRICCAAiAA%3D%3D",
+     "prix_groupe": 785
     },
     {
      "prix": 786,
@@ -1018,7 +1028,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 785
     },
     {
      "prix": 816,
@@ -1064,7 +1075,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 910
     },
     {
      "prix": 902,
@@ -1156,7 +1168,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 935
     },
     {
      "prix": 936,
@@ -1202,7 +1215,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 935
     },
     {
      "prix": 936,
@@ -1248,7 +1262,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 935
     },
     {
      "prix": 936,
@@ -1390,41 +1405,42 @@
      "retour": {
       "de": "LAS",
       "vers": "CDG",
-      "depart": "2027-10-26T09:00",
-      "arrivee": "2027-10-27T07:20",
-      "duree_min": 800,
+      "depart": "2027-10-26T13:48",
+      "arrivee": "2027-10-27T12:40",
+      "duree_min": 832,
       "vols": [
        {
         "compagnie": null,
-        "numero": "AA 3028",
+        "numero": "AA 533",
         "de": "LAS",
-        "vers": "JFK",
-        "depart": "2027-10-26T09:00",
-        "arrivee": "2027-10-26T17:06",
-        "duree_min": 306,
-        "avion": "Boeing 737MAX 8 Passenger"
+        "vers": "ORD",
+        "depart": "2027-10-26T13:48",
+        "arrivee": "2027-10-26T19:59",
+        "duree_min": 251,
+        "avion": "Airbus A321"
        },
        {
         "compagnie": null,
-        "numero": "AA 42",
-        "de": "JFK",
+        "numero": "AA 150",
+        "de": "ORD",
         "vers": "CDG",
-        "depart": "2027-10-26T17:50",
-        "arrivee": "2027-10-27T07:20",
-        "duree_min": 450,
-        "avion": "Boeing 777"
+        "depart": "2027-10-26T21:30",
+        "arrivee": "2027-10-27T12:40",
+        "duree_min": 490,
+        "avion": "Boeing 787"
        }
       ],
-      "co2_kg": 788,
+      "co2_kg": 641,
       "escales": [
        {
-        "code": "JFK",
-        "nom": "Aéroport international John F. Kennedy",
-        "duree_min": 44
+        "code": "ORD",
+        "nom": "Aéroport international O'Hare de Chicago",
+        "duree_min": 91
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDTEhSKgJCQTIDMzAxIh8KA0xIUhIKMjAyNy0xMC0yMhoDTEFTKgJCQTIDMjcxagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTAtMjYiIAoDTEFTEgoyMDI3LTEwLTI2GgNKRksqAkFBMgQzMDI4Ih4KA0pGSxIKMjAyNy0xMC0yNhoDQ0RHKgJBQTICNDJqBwgBEgNMQVNyBwgBEgNDREdAAUgBcAGCAQIIApgBAQ&hl=fr&curr=EUR&tfu=CnRDalJJYkdaWlpuTklWV0pOYUVGQlltbzJVMEZDUnkwdExTMHRMVzk1WjJFeE9TMXVNVUZCUVVGQlIzTm5TbUU0UWxvMFowdEJFZ3RCUVRNd01qaDhRVUUwTWhvTENLdm1CaEFDR2dORlZWSTRIWERrcGdjPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDTEhSKgJCQTIDMzAxIh8KA0xIUhIKMjAyNy0xMC0yMhoDTEFTKgJCQTIDMjcxagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTAtMjYiHwoDTEFTEgoyMDI3LTEwLTI2GgNPUkQqAkFBMgM1MzMiHwoDT1JEEgoyMDI3LTEwLTI2GgNDREcqAkFBMgMxNTBqBwgBEgNMQVNyBwgBEgNDREdAAUgBcAGCAQIIApgBAQ&hl=fr&curr=EUR&tfu=CnRDalJJWVV4a09IZ3lUakpzT1ZsQlV6Wk1ZVkZDUnkwdExTMHRMUzB0Y0daaVlYazBNRUZCUVVGQlIzTm5UbUZaUlVSUGIzbEJFZ3RCUVRVek0zeEJRVEUxTUJvTENLdm1CaEFDR2dORlZWSTRISENDcHdjPRICCAAiAA%3D%3D",
+     "prix_groupe": 1133
     }
    ]
   },
@@ -1434,10 +1450,13 @@
    "retour_date": "2027-11-02",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 771,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 770
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -1520,7 +1539,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yMhoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpfEgoyMDI3LTExLTAyIh8KA0xBWBIKMjAyNy0xMS0wMhoDREZXKgJBQTIDMzg3Ih4KA0RGVxIKMjAyNy0xMS0wMhoDQ0RHKgJBQTICNDhqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJUkZKV2JXcEpjV2xUZG1OQllsVlJaV2RDUnkwdExTMHRMUzF2ZVdkdU1pMXVNVUZCUVVGQlIzTm5TbVE0UVc5dVRIRkJFZ3BCUVRNNE4zeEJRVFE0R2dzSTY5a0VFQUlhQTBWVlVqZ2NjTE9HQlE9PRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yMhoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpfEgoyMDI3LTExLTAyIh8KA0xBWBIKMjAyNy0xMS0wMhoDREZXKgJBQTIDMzg3Ih4KA0RGVxIKMjAyNy0xMS0wMhoDQ0RHKgJBQTICNDhqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJWTNsM1YxSnVTM2RYYW10QlUyOWhiMUZDUnkwdExTMHRMUzB0TFhCbVltTnlOMEZCUVVGQlIzTm5UbWd3U1VKaGRFTkJFZ3BCUVRNNE4zeEJRVFE0R2dzSTY5a0VFQUlhQTBWVlVqZ2NjTWlHQlE9PRICCAAiAA%3D%3D",
+     "prix_groupe": 770
     },
     {
      "prix": 821,
@@ -1565,44 +1585,9 @@
        }
       ]
      },
-     "retour": {
-      "de": "LAX",
-      "vers": "CDG",
-      "depart": "2027-11-02T10:57",
-      "arrivee": "2027-11-03T09:05",
-      "duree_min": 848,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "AA 387",
-        "de": "LAX",
-        "vers": "DFW",
-        "depart": "2027-11-02T10:57",
-        "arrivee": "2027-11-02T16:16",
-        "duree_min": 199,
-        "avion": "Airbus A321neo"
-       },
-       {
-        "compagnie": null,
-        "numero": "AA 48",
-        "de": "DFW",
-        "vers": "CDG",
-        "depart": "2027-11-02T17:35",
-        "arrivee": "2027-11-03T09:05",
-        "duree_min": 570,
-        "avion": "Boeing 777"
-       }
-      ],
-      "co2_kg": 826,
-      "escales": [
-       {
-        "code": "DFW",
-        "nom": "Aéroport international de Dallas-Fort Worth",
-        "duree_min": 79
-       }
-      ]
-     },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIyIh4KA0NERxIKMjAyNy0xMC0yMhoDREZXKgJBQTICNDkiIAoDREZXEgoyMDI3LTEwLTIyGgNMQVMqAkFBMgQxNTY5agcIARIDQ0RHcgcIARIDTEFTGl8SCjIwMjctMTEtMDIiHwoDTEFYEgoyMDI3LTExLTAyGgNERlcqAkFBMgMzODciHgoDREZXEgoyMDI3LTExLTAyGgNDREcqAkFBMgI0OGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJZW5CVlluTXRialpEWjBsQlltZGhkR2RDUnkwdExTMHRMUzB0TFc5NVlYUXlOVUZCUVVGQlIzTm5TbVZyVGpBd1Z6SkJFZ3BCUVRNNE4zeEJRVFE0R2dzSTg0QUZFQUlhQTBWVlVqZ2NjSzJ3QlE9PRICCAAiAA%3D%3D"
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 895
     },
     {
      "prix": 986,
@@ -1684,7 +1669,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMhoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAyIiAKA0xBWBIKMjAyNy0xMS0wMhoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDIaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJU0ZCemVtWjNjRFpqY0dOQlltMU1jbmRDUnkwdExTMHRMVzk1WTNReU5TMXVNVUZCUVVGQlIzTm5TbVpaUkZaTVluTkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3NTdvRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMhoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAyIiAKA0xBWBIKMjAyNy0xMS0wMhoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDIaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJWTNsM1YxSnVTM2RYYW10QlUyOTBVV2RDUnkwdExTMHRMUzB0TFhCbVltTnlOMEZCUVVGQlIzTm5UbXhWUldkSldHMUJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3Z3JzRxICCAAiAA%3D%3D",
+     "prix_groupe": 985
     },
     {
      "prix": 986,
@@ -1730,7 +1716,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1036
     },
     {
      "prix": 986,
@@ -1776,7 +1763,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 985
     },
     {
      "prix": 986,
@@ -1822,7 +1810,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 985
     },
     {
      "prix": 996,
@@ -1868,7 +1857,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 995
     },
     {
      "prix": 1119,
@@ -1951,7 +1941,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDTEhSKgJCQTIDMzAxIh8KA0xIUhIKMjAyNy0xMC0yMhoDTEFTKgJCQTIDMjcxagcIARIDQ0RHcgcIARIDTEFTGl8SCjIwMjctMTEtMDIiHwoDTEFYEgoyMDI3LTExLTAyGgNERlcqAkFBMgMzODciHgoDREZXEgoyMDI3LTExLTAyGgNDREcqAkFBMgI0OGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJYkd4U1pVcEJRMVZxWVRSQlVXVndjWGRDUnkwdExTMHRMUzB0TFhCbWFHTXlPRUZCUVVGQlIzTm5TbWRGUmw5a2NpMUJFZ3BCUVRNNE4zeEJRVFE0R2dzSTB1a0dFQUlhQTBWVlVqZ2NjS3FxQnc9PRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDTEhSKgJCQTIDMzAxIh8KA0xIUhIKMjAyNy0xMC0yMhoDTEFTKgJCQTIDMjcxagcIARIDQ0RHcgcIARIDTEFTGl8SCjIwMjctMTEtMDIiHwoDTEFYEgoyMDI3LTExLTAyGgNERlcqAkFBMgMzODciHgoDREZXEgoyMDI3LTExLTAyGgNDREcqAkFBMgI0OGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJU21vM1h5MVFlRUUzU1d0QlRsSkhhbEZDUnkwdExTMHRMUzB0TFMxd1ptcG1PRUZCUVVGQlIzTm5UbTFKU21aSVlVZEJFZ3BCUVRNNE4zeEJRVFE0R2dzSTB1a0dFQUlhQTBWVlVqZ2NjTW1xQnc9PRICCAAiAA%3D%3D",
+     "prix_groupe": 1118
     },
     {
      "prix": 1136,
@@ -1997,7 +1988,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1135
     },
     {
      "prix": 1196,
@@ -2043,7 +2035,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1195
     },
     {
      "prix": 1236,
@@ -2099,10 +2092,13 @@
    "retour_date": "2027-11-03",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 766,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 766
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -2186,7 +2182,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yMhoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTAzIh8KA0xBWBIKMjAyNy0xMS0wMxoDTEhSKgJCQTIDMjgyIh8KA0xIUhIKMjAyNy0xMS0wNBoDQ0RHKgJCQTIDMzA4agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJZVVsUlkzWllWVmRvUVVsQlZ6RkhSMUZDUnkwdExTMHRMUzB0TFc5clltaHVOMEZCUVVGQlIzTm5TbWhaUm5KRWJVbEJFZ3RDUVRJNE1ueENRVE13T0JvTENJcldCQkFDR2dORlZWSTRISEN1Z2dVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yMhoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTAzIh8KA0xBWBIKMjAyNy0xMS0wMxoDTEhSKgJCQTIDMjgyIh8KA0xIUhIKMjAyNy0xMS0wNBoDQ0RHKgJCQTIDMzA4agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJZDJwM1FpMXlaRmxRVTBGQlZXSlVVMEZDUnkwdExTMHRMUzB0TFhCcVluQnRPVUZCUVVGQlIzTm5UbkF3UXpWdFRFbEJFZ3RDUVRJNE1ueENRVE13T0JvTENJcldCQkFDR2dORlZWSTRISEREZ2dVPRICCAAiAA%3D%3D",
+     "prix_groupe": 766
     },
     {
      "prix": 816,
@@ -2269,7 +2266,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIyIh4KA0NERxIKMjAyNy0xMC0yMhoDREZXKgJBQTICNDkiIAoDREZXEgoyMDI3LTEwLTIyGgNMQVMqAkFBMgQxNTY5agcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTEtMDMiHwoDTEFYEgoyMDI3LTExLTAzGgNMSFIqAkJBMgMyODIiHwoDTEhSEgoyMDI3LTExLTA0GgNDREcqAkJBMgMzMDhqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJWTNaMWMzSXpNakU1UVdOQllUTkpNbWRDUnkwdExTMHRMUzF2ZVdkc05pMXVNVUZCUVVGQlIzTm5TbWxqVDBKUFVHTkJFZ3RDUVRJNE1ueENRVE13T0JvTENKTDlCQkFDR2dORlZWSTRISENwckFVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIyIh4KA0NERxIKMjAyNy0xMC0yMhoDREZXKgJBQTICNDkiIAoDREZXEgoyMDI3LTEwLTIyGgNMQVMqAkFBMgQxNTY5agcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTEtMDMiHwoDTEFYEgoyMDI3LTExLTAzGgNMSFIqAkJBMgMyODIiHwoDTEhSEgoyMDI3LTExLTA0GgNDREcqAkJBMgMzMDhqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJYkd4U1pVcEJRMVZxWVRSQlVYbEhNVkZDUnkwdExTMHRMUzB0TFhCbWFHTXlPRUZCUVVGQlIzTm5UbkZuU1V4YVZVbEJFZ3RDUVRJNE1ueENRVE13T0JvTENKTDlCQkFDR2dORlZWSTRISEMvckFVPRICCAAiAA%3D%3D",
+     "prix_groupe": 891
     },
     {
      "prix": 986,
@@ -2351,7 +2349,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMhoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAzIiAKA0xBWBIKMjAyNy0xMS0wMxoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDMaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJVUhGRmRtTnFTWGxFWXpoQldtWXRRbEZDUnkwdExTMHRMVzlyYzJ3eE9DMXVNVUZCUVVGQlIzTm5TbXBOUldzeGF6aEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3NTdvRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMhoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAzIiAKA0xBWBIKMjAyNy0xMS0wMxoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDMaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJVkRJNE5GZERhRFY2U3pSQlZGSnVZVUZDUnkwdExTMHRMUzB0TFhCcVltMTNOVUZCUVVGQlIzTm5UbkpuUjNnNWRtbEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3Z3JzRxICCAAiAA%3D%3D",
+     "prix_groupe": 985
     },
     {
      "prix": 986,
@@ -2397,7 +2396,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1036
     },
     {
      "prix": 986,
@@ -2443,7 +2443,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 985
     },
     {
      "prix": 986,
@@ -2489,7 +2490,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 985
     },
     {
      "prix": 991,
@@ -2535,7 +2537,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 991
     },
     {
      "prix": 1114,
@@ -2617,7 +2620,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDTEhSKgJCQTIDMzAxIh8KA0xIUhIKMjAyNy0xMC0yMhoDTEFTKgJCQTIDMjcxagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTEtMDMiHwoDTEFYEgoyMDI3LTExLTAzGgNMSFIqAkJBMgMyODIiHwoDTEhSEgoyMDI3LTExLTA0GgNDREcqAkJBMgMzMDhqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJYnpSNWNrTlpkemRQVDBsQlEyMTZhRkZDUnkwdExTMHRMUzB0TFMxdmEyWjNPVUZCUVVGQlIzTm5TbW80U1hWTFpWTkJFZ3RDUVRJNE1ueENRVE13T0JvTENQSGxCaEFDR2dORlZWSTRISENtcGdjPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDTEhSKgJCQTIDMzAxIh8KA0xIUhIKMjAyNy0xMC0yMhoDTEFTKgJCQTIDMjcxagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTEtMDMiHwoDTEFYEgoyMDI3LTExLTAzGgNMSFIqAkJBMgMyODIiHwoDTEhSEgoyMDI3LTExLTA0GgNDREcqAkJBMgMzMDhqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJZFZoV1YyaDBVWEU1WnpoQlVrUkthMmRDUnkwdExTMHRMUzB0TFhCcWRIb3lNVUZCUVVGQlIzTm5Ubk5KUkdONmFDMUJFZ3RDUVRJNE1ueENRVE13T0JvTENQSGxCaEFDR2dORlZWSTRISERFcGdjPRICCAAiAA%3D%3D",
+     "prix_groupe": 1114
     },
     {
      "prix": 1114,
@@ -2709,7 +2713,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1195
     },
     {
      "prix": 1236,
@@ -2765,10 +2770,13 @@
    "retour_date": "2027-11-04",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 986,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 985
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -2851,7 +2859,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMhoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTA0Ih8KA0xBWBIKMjAyNy0xMS0wNBoDT1JEKgJVQTIDNTkwIh8KA09SRBIKMjAyNy0xMS0wNBoDQ0RHKgJVQTIDOTg3agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJVDBaRFJYRnRNVzExTkhkQlZGa3RXSGRDUnkwdExTMHRMUzB0Y0daaVkzQXlNRUZCUVVGQlIzTm5TbTlOUms0eVRtZEJFZ3RWUVRVNU1IeFZRVGs0TnhvTENPZUJCaEFDR2dORlZWSTRISERudWdZPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMhoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTA0Ih8KA0xBWBIKMjAyNy0xMS0wNBoDT1JEKgJVQTIDNTkwIh8KA09SRBIKMjAyNy0xMS0wNBoDQ0RHKgJVQTIDOTg3agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJVGt0TGMxOUVlVE53WlVsQlZEVkJlbWRDUnkwdExTMHRMUzB0Y0dwaWMzY3hNVUZCUVVGQlIzTm5UbnBKUjBOVlprMUJFZ3RWUVRVNU1IeFZRVGs0TnhvTENPZUJCaEFDR2dORlZWSTRISENDdXdZPRICCAAiAA%3D%3D",
+     "prix_groupe": 985
     },
     {
      "prix": 986,
@@ -2918,7 +2927,8 @@
       "co2_kg": 685,
       "escales": []
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIyIh4KA0NERxIKMjAyNy0xMC0yMhoDU0VBKgJETDICODEiIAoDU0VBEgoyMDI3LTEwLTIyGgNMQVMqAkRMMgQyOTQ5agcIARIDQ0RHcgcIARIDTEFTGj4SCjIwMjctMTEtMDQiHgoDTEFYEgoyMDI3LTExLTA0GgNDREcqAkFGMgIyM2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CmxDalJJYkVSalNIbzFVa2xCVlVsQlkwazBRWGRDUnkwdExTMHRMVzk1WjJveE5DMXVNa0ZCUVVGQlIzTm5TbkJSUVRKSVdWRkJFZ1JCUmpJekdnc0k1NEVHRUFJYUEwVlZVamdjY09lNkJnPT0SAggAIgA%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIyIh4KA0NERxIKMjAyNy0xMC0yMhoDU0VBKgJETDICODEiIAoDU0VBEgoyMDI3LTEwLTIyGgNMQVMqAkRMMgQyOTQ5agcIARIDQ0RHcgcIARIDTEFTGj4SCjIwMjctMTEtMDQiHgoDTEFYEgoyMDI3LTExLTA0GgNDREcqAkFGMgIyM2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CmxDalJJVDBaRFJYRnRNVzExTkhkQlZIUTNNbEZDUnkwdExTMHRMUzB0Y0daaVkzQXlNRUZCUVVGQlIzTm5UakJWUVVSdlVGTkJFZ1JCUmpJekdnc0k1NEVHRUFJYUEwVlZVamdjY0lLN0JnPT0SAggAIgA%3D",
+     "prix_groupe": 1036
     },
     {
      "prix": 986,
@@ -3000,7 +3010,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDU0ZPKgJVQTIDOTg0Ih8KA1NGTxIKMjAyNy0xMC0yMhoDTEFTKgJVQTIDNjYxagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTEtMDQiHwoDTEFYEgoyMDI3LTExLTA0GgNPUkQqAlVBMgM1OTAiHwoDT1JEEgoyMDI3LTExLTA0GgNDREcqAlVBMgM5ODdqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJYjB0VVoyMUZhamxTTlVsQloxRlhUMEZDUnkwdExTMHRMUzB0TFc5cmNHSXpORUZCUVVGQlIzTm5Tbkp2UlV0b1puTkJFZ3RWUVRVNU1IeFZRVGs0TnhvTENPZUJCaEFDR2dORlZWSTRISERudWdZPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDU0ZPKgJVQTIDOTg0Ih8KA1NGTxIKMjAyNy0xMC0yMhoDTEFTKgJVQTIDNjYxagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTEtMDQiHwoDTEFYEgoyMDI3LTExLTA0GgNPUkQqAlVBMgM1OTAiHwoDT1JEEgoyMDI3LTExLTA0GgNDREcqAlVBMgM5ODdqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJVGt0TGMxOUVlVE53WlVsQlZEVk9OVUZDUnkwdExTMHRMUzB0Y0dwaWMzY3hNVUZCUVVGQlIzTm5UakZaUkY5bVkwMUJFZ3RWUVRVNU1IeFZRVGs0TnhvTENPZUJCaEFDR2dORlZWSTRISENDdXdZPRICCAAiAA%3D%3D",
+     "prix_groupe": 985
     },
     {
      "prix": 986,
@@ -3046,7 +3057,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 985
     },
     {
      "prix": 998,
@@ -3092,7 +3104,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 998
     },
     {
      "prix": 1036,
@@ -3154,7 +3167,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1036
     },
     {
      "prix": 1136,
@@ -3200,7 +3214,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1135
     },
     {
      "prix": 1136,
@@ -3246,7 +3261,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1135
     },
     {
      "prix": 1196,
@@ -3292,7 +3308,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1195
     },
     {
      "prix": 1236,
@@ -3384,7 +3401,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 7502
     }
    ]
   },
@@ -3394,10 +3412,13 @@
    "retour_date": "2027-11-05",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 986,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 985
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -3480,7 +3501,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDU0ZPKgJVQTIDOTg0Ih8KA1NGTxIKMjAyNy0xMC0yMhoDTEFTKgJVQTIDNjYxagcIARIDQ0RHcgcIARIDTEFTGmESCjIwMjctMTEtMDUiIAoDTEFYEgoyMDI3LTExLTA1GgNERU4qAlVBMgQyMTQ2Ih8KA0RFThIKMjAyNy0xMS0wNRoDQ0RHKgJVQTIDNDgzagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJTTNOSmMybGpPVUpCVDNOQlZESm1VMEZDUnkwdExTMHRMUzB0TFhCcVluRmpPVUZCUVVGQlIzTm5TblZ2U25wMFIwbEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3NTdvRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDU0ZPKgJVQTIDOTg0Ih8KA1NGTxIKMjAyNy0xMC0yMhoDTEFTKgJVQTIDNjYxagcIARIDQ0RHcgcIARIDTEFTGmESCjIwMjctMTEtMDUiIAoDTEFYEgoyMDI3LTExLTA1GgNERU4qAlVBMgQyMTQ2Ih8KA0RFThIKMjAyNy0xMS0wNRoDQ0RHKgJVQTIDNDgzagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJVGt0TGMxOUVlVE53WlVsQlZEVnlWRUZDUnkwdExTMHRMUzB0Y0dwaWMzY3hNVUZCUVVGQlIzTm5Ualp6Ukc1Q01DMUJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3Z3JzRxICCAAiAA%3D%3D",
+     "prix_groupe": 985
     },
     {
      "prix": 986,
@@ -3562,7 +3584,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDT1JEKgJVQTIDOTg2IiAKA09SRBIKMjAyNy0xMC0yMhoDTEFTKgJVQTIEMTUyMWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA1IiAKA0xBWBIKMjAyNy0xMS0wNRoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDUaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJU2s1S2RrTlhhRTFsU0ZGQlFrNTFaWGRDUnkwdExTMHRMUzB0TFc5NVkyY3lOVUZCUVVGQlIzTm5Tblp6UXpWNGRHRkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3NTdvRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDT1JEKgJVQTIDOTg2IiAKA09SRBIKMjAyNy0xMC0yMhoDTEFTKgJVQTIEMTUyMWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA1IiAKA0xBWBIKMjAyNy0xMS0wNRoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDUaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJZFZoV1YyaDBVWEU1WnpoQlVrVk9aRUZDUnkwdExTMHRMUzB0TFhCcWRIb3lNVUZCUVVGQlIzTm5UamRqUzB0ZlJtZEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3Z3JzRxICCAAiAA%3D%3D",
+     "prix_groupe": 985
     },
     {
      "prix": 986,
@@ -3644,7 +3667,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMhoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA1IiAKA0xBWBIKMjAyNy0xMS0wNRoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDUaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJTWtsUGVXRmFZMEl5TVdkQlkwSTRkbEZDUnkwdExTMHRMUzB0TFc5cmIza3pNRUZCUVVGQlIzTm5TbmRuU0RSMUxXOUJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3NTdvRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMhoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA1IiAKA0xBWBIKMjAyNy0xMS0wNRoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDUaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJTWkxU04zVllkazUxVWxWQlVUUnJhVkZDUnkwdExTMHRMUzB0TFhCbVltMTBOa0ZCUVVGQlIzTm5Uamh6U2xST2QwRkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3Z3JzRxICCAAiAA%3D%3D",
+     "prix_groupe": 985
     },
     {
      "prix": 991,
@@ -3690,7 +3714,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 991
     },
     {
      "prix": 1006,
@@ -3736,7 +3761,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1056
     },
     {
      "prix": 1156,
@@ -3782,7 +3808,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1155
     },
     {
      "prix": 1156,
@@ -3828,7 +3855,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1155
     },
     {
      "prix": 1216,
@@ -3874,7 +3902,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1215
     },
     {
      "prix": 1261,
@@ -3966,7 +3995,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 7502
     }
    ]
   },
@@ -3976,10 +4006,13 @@
    "retour_date": "2027-11-06",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 986,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 985
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -4062,7 +4095,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDU0ZPKgJVQTIDOTg0Ih8KA1NGTxIKMjAyNy0xMC0yMhoDTEFTKgJVQTIDNjYxagcIARIDQ0RHcgcIARIDTEFTGmESCjIwMjctMTEtMDYiIAoDTEFYEgoyMDI3LTExLTA2GgNERU4qAlVBMgQyMTQ2Ih8KA0RFThIKMjAyNy0xMS0wNhoDQ0RHKgJVQTIDNDgzagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJZVVsUlkzWllWVmRvUVVsQlZ6Sm5VRkZDUnkwdExTMHRMUzB0TFc5clltaHVOMEZCUVVGQlIzTm5TbnBWVFZsbFVYZEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3NTdvRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDU0ZPKgJVQTIDOTg0Ih8KA1NGTxIKMjAyNy0xMC0yMhoDTEFTKgJVQTIDNjYxagcIARIDQ0RHcgcIARIDTEFTGmESCjIwMjctMTEtMDYiIAoDTEFYEgoyMDI3LTExLTA2GgNERU4qAlVBMgQyMTQ2Ih8KA0RFThIKMjAyNy0xMS0wNhoDQ0RHKgJVQTIDNDgzagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJWVV4a09IZ3lUakpzT1ZsQlV6bGhlSGRDUnkwdExTMHRMUzB0Y0daaVlYazBNRUZCUVVGQlIzTm5UME5aUTFwTE1qQkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3Z3JzRxICCAAiAA%3D%3D",
+     "prix_groupe": 985
     },
     {
      "prix": 986,
@@ -4144,7 +4178,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDT1JEKgJVQTIDOTg2IiAKA09SRBIKMjAyNy0xMC0yMhoDTEFTKgJVQTIEMTUyMWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA2IiAKA0xBWBIKMjAyNy0xMS0wNhoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDYaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJU2s1S2RrTlhhRTFsU0ZGQlFrOVhNV2RDUnkwdExTMHRMUzB0TFc5NVkyY3lOVUZCUVVGQlIzTm5TakJOUjBGcGVESkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3NTdvRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDT1JEKgJVQTIDOTg2IiAKA09SRBIKMjAyNy0xMC0yMhoDTEFTKgJVQTIEMTUyMWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA2IiAKA0xBWBIKMjAyNy0xMS0wNhoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDYaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJVDBaRFJYRnRNVzExTkhkQlZIWkRkR2RDUnkwdExTMHRMUzB0Y0daaVkzQXlNRUZCUVVGQlIzTm5UMFJKVFZCME1XdEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3Z3JzRxICCAAiAA%3D%3D",
+     "prix_groupe": 985
     },
     {
      "prix": 986,
@@ -4226,7 +4261,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMhoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA2IiAKA0xBWBIKMjAyNy0xMS0wNhoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDYaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJT0VkT1NrNXJkSFp6WkRCQlNtcG1OVUZDUnkwdExTMHRMUzB0TFc5cmFtOHlORUZCUVVGQlIzTm5TakZOUjNwU1VGTkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3NTdvRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMhoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA2IiAKA0xBWBIKMjAyNy0xMS0wNhoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDYaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJTW10TllUZGhhRVJRV0VGQlVuSmpNMmRDUnkwdExTMHRMUzB0TFMxd2FucG5ORUZCUVVGQlIzTm5UMFEwVFdwSldrRkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3Z3JzRxICCAAiAA%3D%3D",
+     "prix_groupe": 985
     },
     {
      "prix": 996,
@@ -4272,7 +4308,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 998
     },
     {
      "prix": 1006,
@@ -4318,7 +4355,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1056
     },
     {
      "prix": 1156,
@@ -4364,7 +4402,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1155
     },
     {
      "prix": 1156,
@@ -4410,7 +4449,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1155
     },
     {
      "prix": 1216,
@@ -4456,7 +4496,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1215
     },
     {
      "prix": 1261,
@@ -4548,7 +4589,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 7502
     }
    ]
   },
@@ -4558,10 +4600,13 @@
    "retour_date": "2027-10-25",
    "type": "vegas",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 786,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 785
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -4644,7 +4689,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDQ0xUKgJBQTIDNzg3IiAKA0NMVBIKMjAyNy0xMC0yMxoDTEFTKgJBQTIEMTAzMWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI1IiAKA0xBUxIKMjAyNy0xMC0yNRoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjUaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJVUhGRmRtTnFTWGxFWXpoQldtbEdaVUZDUnkwdExTMHRMVzlyYzJ3eE9DMXVNVUZCUVVGQlIzTm5Tak5uU2pRNVIwTkJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRISEQra2dVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDQ0xUKgJBQTIDNzg3IiAKA0NMVBIKMjAyNy0xMC0yMxoDTEFTKgJBQTIEMTAzMWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI1IiAKA0xBUxIKMjAyNy0xMC0yNRoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjUaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJVkRJNE5GZERhRFY2U3pSQlZGUjROSGRDUnkwdExTMHRMUzB0TFhCcVltMTNOVUZCUVVGQlIzTm5UMGxSVDFoTkxYTkJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRISENVa3dVPRICCAAiAA%3D%3D",
+     "prix_groupe": 785
     },
     {
      "prix": 786,
@@ -4726,7 +4772,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yMxoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI1IiAKA0xBUxIKMjAyNy0xMC0yNRoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjUaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJUkZKV2JXcEpjV2xUZG1OQllsaDJhV2RDUnkwdExTMHRMUzF2ZVdkdU1pMXVNVUZCUVVGQlIzTm5Tall3Um1SR1REaEJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRISEQra2dVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yMxoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI1IiAKA0xBUxIKMjAyNy0xMC0yNRoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjUaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJTkZWSlJDMWhTRjkxUld0QlFsRnVZMUZDUnkwdExTMHRMUzB0Y0dwaWMyb3hOVUZCUVVGQlIzTm5UMHBGVEZnd1FrZEJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRISENVa3dVPRICCAAiAA%3D%3D",
+     "prix_groupe": 785
     },
     {
      "prix": 816,
@@ -4808,7 +4855,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTEwLTIzIh4KA0NERxIKMjAyNy0xMC0yMxoDREZXKgJBQTICNDkiIAoDREZXEgoyMDI3LTEwLTIzGgNMQVMqAkFBMgQyMjQzagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTAtMjUiIAoDTEFTEgoyMDI3LTEwLTI1GgNKRksqAkFBMgQzMDI4Ih4KA0pGSxIKMjAyNy0xMC0yNRoDQ0RHKgJBQTICNDJqBwgBEgNMQVNyBwgBEgNDREdAAUgBcAGCAQIIApgBAQ&hl=fr&curr=EUR&tfu=CnRDalJJYkVSalNIbzFVa2xCVlVsQlkwc3RXa0ZDUnkwdExTMHRMVzk1WjJveE5DMXVNa0ZCUVVGQlIzTm5TamRWVEc5S0xXZEJFZ3RCUVRNd01qaDhRVUUwTWhvTENQLzhCQkFDR2dORlZWSTRISENVckFVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTEwLTIzIh4KA0NERxIKMjAyNy0xMC0yMxoDREZXKgJBQTICNDkiIAoDREZXEgoyMDI3LTEwLTIzGgNMQVMqAkFBMgQyMjQzagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTAtMjUiIAoDTEFTEgoyMDI3LTEwLTI1GgNKRksqAkFBMgQzMDI4Ih4KA0pGSxIKMjAyNy0xMC0yNRoDQ0RHKgJBQTICNDJqBwgBEgNMQVNyBwgBEgNDREdAAUgBcAGCAQIIApgBAQ&hl=fr&curr=EUR&tfu=CnRDalJJVDBaRFJYRnRNVzExTkhkQlZIWm5NMUZDUnkwdExTMHRMUzB0Y0daaVkzQXlNRUZCUVVGQlIzTm5UMHRCUTIxT1ozbEJFZ3RCUVRNd01qaDhRVUUwTWhvTENQLzhCQkFDR2dORlZWSTRISENyckFVPRICCAAiAA%3D%3D",
+     "prix_groupe": 785
     },
     {
      "prix": 816,
@@ -4854,7 +4902,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 1010
     },
     {
      "prix": 891,
@@ -4900,7 +4949,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 910
     },
     {
      "prix": 932,
@@ -4992,7 +5042,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 955
     },
     {
      "prix": 956,
@@ -5039,7 +5090,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 956
     },
     {
      "prix": 1048,
@@ -5106,7 +5158,7 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTEwLTIzIh4KA0NERxIKMjAyNy0xMC0yMxoDTEFTKgJBRjICNTZqBwgBEgNDREdyBwgBEgNMQVMaYBIKMjAyNy0xMC0yNSIfCgNMQVMSCjIwMjctMTAtMjUaA0pGSyoCREwyAzc5NSIfCgNKRksSCjIwMjctMTAtMjUaA0NERyoCREwyAzI0OGoHCAESA0xBU3IHCAESA0NER0ABSAFwAYIBAggCmAEB&hl=fr&curr=EUR&tfu=CnRDalJJVHkxb1RtTTBkR2hpVG1OQlRHVnJPSGRDUnkwdExTMHRMVzlyZUhFeU1DMXVNVUZCUVVGQlIzTm5TamhKUzI5NFpGVkJFZ3RFVERjNU5YeEVUREkwT0JvTENMS3lCaEFDR2dORlZWSTRISEQvN2dZPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTEwLTIzIh4KA0NERxIKMjAyNy0xMC0yMxoDTEFTKgJBRjICNTZqBwgBEgNDREdyBwgBEgNMQVMaYBIKMjAyNy0xMC0yNSIfCgNMQVMSCjIwMjctMTAtMjUaA0pGSyoCREwyAzc5NSIfCgNKRksSCjIwMjctMTAtMjUaA0NERyoCREwyAzI0OGoHCAESA0xBU3IHCAESA0NER0ABSAFwAYIBAggCmAEB&hl=fr&curr=EUR&tfu=CnRDalJJTkZWSlJDMWhTRjkxUld0QlFsRjJYMmRDUnkwdExTMHRMUzB0Y0dwaWMyb3hOVUZCUVVGQlIzTm5UMHN3VFhsRlJrVkJFZ3RFVERjNU5YeEVUREkwT0JvTENMS3lCaEFDR2dORlZWSTRISENiN3dZPRICCAAiAA%3D%3D"
     },
     {
      "prix": 1224,
@@ -5152,7 +5204,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 1325
     }
    ]
   },
@@ -5162,10 +5215,13 @@
    "retour_date": "2027-10-26",
    "type": "vegas",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 786,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 785
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -5248,7 +5304,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDQ0xUKgJBQTIDNzg3IiAKA0NMVBIKMjAyNy0xMC0yMxoDTEFTKgJBQTIEMTAzMWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI2IiAKA0xBUxIKMjAyNy0xMC0yNhoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjYaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJWm01aVFVNUVha3d5UWtWQlFraG5NRUZDUnkwdExTMHRMUzB0TFc5NVkyZHROMEZCUVVGQlIzTm5TamxaU2xGemVrOUJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRISEQra2dVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDQ0xUKgJBQTIDNzg3IiAKA0NMVBIKMjAyNy0xMC0yMxoDTEFTKgJBQTIEMTAzMWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI2IiAKA0xBUxIKMjAyNy0xMC0yNhoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjYaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJTW5oTWFuQkpOVFZzYW5kQlFVMHlUMEZDUnkwdExTMHRMUzB0TFMxd1ptVjZPVUZCUVVGQlIzTm5UMUZGU1ZwRmJuRkJFZ3RCUVRNd01qaDhRVUUwTWhvTENNZmxCQkFDR2dORlZWSTRISENVa3dVPRICCAAiAA%3D%3D",
+     "prix_groupe": 785
     },
     {
      "prix": 786,
@@ -5330,7 +5387,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yMxoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI2Ih8KA0xBUxIKMjAyNy0xMC0yNhoDT1JEKgJBQTIDNTMzIh8KA09SRBIKMjAyNy0xMC0yNhoDQ0RHKgJBQTIDMTUwagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJZW5CVlluTXRialpEWjBsQlltdFZiSGRDUnkwdExTMHRMUzB0TFc5NVlYUXlOVUZCUVVGQlIzTm5TaTFqVG5GeWRrbEJFZ3RCUVRVek0zeEJRVEUxTUJvTENNZmxCQkFDR2dORlZWSTRISEQra2dVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yMxoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI2Ih8KA0xBUxIKMjAyNy0xMC0yNhoDT1JEKgJBQTIDNTMzIh8KA09SRBIKMjAyNy0xMC0yNhoDQ0RHKgJBQTIDMTUwagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJU21vM1h5MVFlRUUzU1d0QlRsVlJVMUZDUnkwdExTMHRMUzB0TFMxd1ptcG1PRUZCUVVGQlIzTm5UMUpSUkhNMlR6QkJFZ3RCUVRVek0zeEJRVEUxTUJvTENNZmxCQkFDR2dORlZWSTRISENVa3dVPRICCAAiAA%3D%3D",
+     "prix_groupe": 785
     },
     {
      "prix": 816,
@@ -5412,7 +5470,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTEwLTIzIh4KA0NERxIKMjAyNy0xMC0yMxoDREZXKgJBQTICNDkiIAoDREZXEgoyMDI3LTEwLTIzGgNMQVMqAkFBMgQyMjQzagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTAtMjYiIAoDTEFTEgoyMDI3LTEwLTI2GgNKRksqAkFBMgQzMDI4Ih4KA0pGSxIKMjAyNy0xMC0yNhoDQ0RHKgJBQTICNDJqBwgBEgNMQVNyBwgBEgNDREdAAUgBcAGCAQIIApgBAQ&hl=fr&curr=EUR&tfu=CnRDalJJU0ZCemVtWjNjRFpqY0dOQlluQTRkSGRDUnkwdExTMHRMVzk1WTNReU5TMXVNVUZCUVVGQlIzTm5TbDlSU2xsMloyOUJFZ3RCUVRNd01qaDhRVUUwTWhvTENQLzhCQkFDR2dORlZWSTRISENVckFVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTEwLTIzIh4KA0NERxIKMjAyNy0xMC0yMxoDREZXKgJBQTICNDkiIAoDREZXEgoyMDI3LTEwLTIzGgNMQVMqAkFBMgQyMjQzagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTAtMjYiIAoDTEFTEgoyMDI3LTEwLTI2GgNKRksqAkFBMgQzMDI4Ih4KA0pGSxIKMjAyNy0xMC0yNhoDQ0RHKgJBQTICNDJqBwgBEgNMQVNyBwgBEgNDREdAAUgBcAGCAQIIApgBAQ&hl=fr&curr=EUR&tfu=CnRDalJJVFhaamNqaHdOM0pzVm5kQlVua3RXV2RDUnkwdExTMHRMUzB0Y0dwaVpXMHhNRUZCUVVGQlIzTm5UMU5uUTFaTlpHdEJFZ3RCUVRNd01qaDhRVUUwTWhvTENQLzhCQkFDR2dORlZWSTRISENyckFVPRICCAAiAA%3D%3D",
+     "prix_groupe": 785
     },
     {
      "prix": 816,
@@ -5458,7 +5517,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 1010
     },
     {
      "prix": 891,
@@ -5504,7 +5564,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 910
     },
     {
      "prix": 902,
@@ -5596,7 +5657,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 935
     },
     {
      "prix": 959,
@@ -5642,7 +5704,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 955
     },
     {
      "prix": 1048,
@@ -5709,7 +5772,7 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTEwLTIzIh4KA0NERxIKMjAyNy0xMC0yMxoDTEFTKgJBRjICNTZqBwgBEgNDREdyBwgBEgNMQVMaYBIKMjAyNy0xMC0yNiIfCgNMQVMSCjIwMjctMTAtMjYaA0pGSyoCREwyAzc5NSIfCgNKRksSCjIwMjctMTAtMjYaA0NERyoCREwyAzI0OGoHCAESA0xBU3IHCAESA0NER0ABSAFwAYIBAggCmAEB&hl=fr&curr=EUR&tfu=CnRDalJJZVVsUlkzWllWVmRvUVVsQlZ6TjFUVkZDUnkwdExTMHRMUzB0TFc5clltaHVOMEZCUVVGQlIzTm5TMEZuUW0xR1NrZEJFZ3RFVERjNU5YeEVUREkwT0JvTENMS3lCaEFDR2dORlZWSTRISEQvN2dZPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTEwLTIzIh4KA0NERxIKMjAyNy0xMC0yMxoDTEFTKgJBRjICNTZqBwgBEgNDREdyBwgBEgNMQVMaYBIKMjAyNy0xMC0yNiIfCgNMQVMSCjIwMjctMTAtMjYaA0pGSyoCREwyAzc5NSIfCgNKRksSCjIwMjctMTAtMjYaA0NERyoCREwyAzI0OGoHCAESA0xBU3IHCAESA0NER0ABSAFwAYIBAggCmAEB&hl=fr&curr=EUR&tfu=CnRDalJJZDJwM1FpMXlaRmxRVTBGQlZXVnpiRUZDUnkwdExTMHRMUzB0TFhCcVluQnRPVUZCUVVGQlIzTm5UMVJuUkZvd01qSkJFZ3RFVERjNU5YeEVUREkwT0JvTENMS3lCaEFDR2dORlZWSTRISENiN3dZPRICCAAiAA%3D%3D"
     }
    ]
   },
@@ -5719,10 +5782,13 @@
    "retour_date": "2027-11-02",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 771,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 770
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -5805,7 +5871,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yMxoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpfEgoyMDI3LTExLTAyIh8KA0xBWBIKMjAyNy0xMS0wMhoDREZXKgJBQTIDMzg3Ih4KA0RGVxIKMjAyNy0xMS0wMhoDQ0RHKgJBQTICNDhqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJUkZKV2JXcEpjV2xUZG1OQllsbDJVV2RDUnkwdExTMHRMUzF2ZVdkdU1pMXVNVUZCUVVGQlIzTm5TMFF3Umtrd1VVTkJFZ3BCUVRNNE4zeEJRVFE0R2dzSTY5a0VFQUlhQTBWVlVqZ2NjTE9HQlE9PRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yMxoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpfEgoyMDI3LTExLTAyIh8KA0xBWBIKMjAyNy0xMS0wMhoDREZXKgJBQTIDMzg3Ih4KA0RGVxIKMjAyNy0xMS0wMhoDQ0RHKgJBQTICNDhqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJTkZWSlJDMWhTRjkxUld0QlFsTkdRVUZDUnkwdExTMHRMUzB0Y0dwaWMyb3hOVUZCUVVGQlIzTm5UMkV3UTNKRGNEaEJFZ3BCUVRNNE4zeEJRVFE0R2dzSTY5a0VFQUlhQTBWVlVqZ2NjTWlHQlE9PRICCAAiAA%3D%3D",
+     "prix_groupe": 770
     },
     {
      "prix": 986,
@@ -5887,7 +5954,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAyIiAKA0xBWBIKMjAyNy0xMS0wMhoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDIaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJU0ZCemVtWjNjRFpqY0dOQlluRnJiRUZDUnkwdExTMHRMVzk1WTNReU5TMXVNVUZCUVVGQlIzTm5TMFZ6U2tWRFdVTkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3NTdvRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAyIiAKA0xBWBIKMjAyNy0xMS0wMhoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDIaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJTWkxU04zVllkazUxVWxWQlVUWnFWbEZDUnkwdExTMHRMUzB0TFhCbVltMTBOa0ZCUVVGQlIzTm5UMkl3UzFObFRtdEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3Z3JzRxICCAAiAA%3D%3D",
+     "prix_groupe": 1025
     },
     {
      "prix": 996,
@@ -5985,7 +6053,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhqDARIKMjAyNy0xMC0yMyIfCgNDREcSCjIwMjctMTAtMjMaA1lVTCoCQUMyAzg3NSIgCgNZVUwSCjIwMjctMTAtMjMaA09SRCoCQUMyBDg0NzkiIAoDT1JEEgoyMDI3LTEwLTIzGgNMQVMqAlVBMgQxNTIxagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTEtMDIiHwoDTEFYEgoyMDI3LTExLTAyGgNZWVoqAkFDMgM3ODQiHwoDWVlaEgoyMDI3LTExLTAyGgNDREcqAkFDMgM4NzJqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJZW5CVlluTXRialpEWjBsQllteEVVbEZDUnkwdExTMHRMUzB0TFc5NVlYUXlOVUZCUVVGQlIzTm5TMFpSUkRCZlNUSkJFZ3RCUXpjNE5IeEJRemczTWhvTENJdUtCaEFDR2dORlZWSTRISERhd3dZPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhqDARIKMjAyNy0xMC0yMyIfCgNDREcSCjIwMjctMTAtMjMaA1lVTCoCQUMyAzg3NSIgCgNZVUwSCjIwMjctMTAtMjMaA09SRCoCQUMyBDg0NzkiIAoDT1JEEgoyMDI3LTEwLTIzGgNMQVMqAlVBMgQxNTIxagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTEtMDIiHwoDTEFYEgoyMDI3LTExLTAyGgNZWVoqAkFDMgM3ODQiHwoDWVlaEgoyMDI3LTExLTAyGgNDREcqAkFDMgM4NzJqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJY2xsNGJHeHFlSGxJV2poQlVTMUZNa0ZDUnkwdExTMHRMUzB0TFhCbWRYWXlNa0ZCUVVGQlIzTm5UMk00U2xJMlVWRkJFZ3RCUXpjNE5IeEJRemczTWhvTENJdUtCaEFDR2dORlZWSTRISEQxd3dZPRICCAAiAA%3D%3D",
+     "prix_groupe": 996
     },
     {
      "prix": 996,
@@ -6031,7 +6100,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 995
     },
     {
      "prix": 1006,
@@ -6077,7 +6147,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1005
     },
     {
      "prix": 1236,
@@ -6206,7 +6277,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIiAKA0NERxIKMjAyNy0xMC0yMxoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjMaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAyIiAKA0xBWBIKMjAyNy0xMS0wMhoDU0xDKgJETDIEMTY0NyIfCgNTTEMSCjIwMjctMTEtMDIaA0NERyoCREwyAzMwMGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJZW5CVlluTXRialpEWjBsQllteE9lWGRDUnkwdExTMHRMUzB0TFc5NVlYUXlOVUZCUVVGQlIzTm5TMGRqU0RKR0xVOUJFZ3hFVERFMk5EZDhSRXd6TURBYUN3anM0Z2NRQWhvRFJWVlNPQnh3d2F3SRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIiAKA0NERxIKMjAyNy0xMC0yMxoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjMaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAyIiAKA0xBWBIKMjAyNy0xMS0wMhoDU0xDKgJETDIEMTY0NyIfCgNTTEMSCjIwMjctMTEtMDIaA0NERyoCREwyAzMwMGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJVDBaRFJYRnRNVzExTkhkQlZIYzVjVUZDUnkwdExTMHRMUzB0Y0daaVkzQXlNRUZCUVVGQlIzTm5UMlZOU2xGS01EaEJFZ3hFVERFMk5EZDhSRXd6TURBYUN3anM0Z2NRQWhvRFJWVlNPQnh3NUt3SRICCAAiAA%3D%3D",
+     "prix_groupe": 1365
     },
     {
      "prix": 1374,
@@ -6252,7 +6324,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1373
     },
     {
      "prix": 1419,
@@ -6298,7 +6371,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1418
     }
    ]
   },
@@ -6308,10 +6382,13 @@
    "retour_date": "2027-11-03",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 766,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 766
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -6395,7 +6472,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yMxoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTAzIh8KA0xBWBIKMjAyNy0xMS0wMxoDTEhSKgJCQTIDMjgyIh8KA0xIUhIKMjAyNy0xMS0wNBoDQ0RHKgJCQTIDMzA4agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJVUhGRmRtTnFTWGxFWXpoQldtdFFaa0ZDUnkwdExTMHRMVzlyYzJ3eE9DMXVNVUZCUVVGQlIzTm5TMHRyUzNoQ2NVRkJFZ3RDUVRJNE1ueENRVE13T0JvTENJcldCQkFDR2dORlZWSTRISEN1Z2dVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yMxoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTAzIh8KA0xBWBIKMjAyNy0xMS0wMxoDTEhSKgJCQTIDMjgyIh8KA0xIUhIKMjAyNy0xMS0wNBoDQ0RHKgJCQTIDMzA4agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJVlRGeFlYRk5MVEJpZEZsQlVTMXhTVkZDUnkwdExTMHRMUzB0Y0dwaVltc3lNMEZCUVVGQlIzTm5UMnRCUVhVemMyVkJFZ3RDUVRJNE1ueENRVE13T0JvTENJcldCQkFDR2dORlZWSTRISEREZ2dVPRICCAAiAA%3D%3D",
+     "prix_groupe": 766
     },
     {
      "prix": 986,
@@ -6477,7 +6555,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAzIiAKA0xBWBIKMjAyNy0xMS0wMxoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDMaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJU2s1S2RrTlhhRTFsU0ZGQlFsSjVkbEZDUnkwdExTMHRMUzB0TFc5NVkyY3lOVUZCUVVGQlIzTm5TMHhSUzJac1dXMUJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3NTdvRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAzIiAKA0xBWBIKMjAyNy0xMS0wMxoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDMaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJYkd4U1pVcEJRMVZxWVRSQlVUSlFUV2RDUnkwdExTMHRMUzB0TFhCbWFHTXlPRUZCUVVGQlIzTm5UMnR2UlMxNk0zRkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3Z3JzRxICCAAiAA%3D%3D",
+     "prix_groupe": 1025
     },
     {
      "prix": 991,
@@ -6559,7 +6638,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDWVlaKgJBQzIDODczIiAKA1lZWhIKMjAyNy0xMC0yMxoDTEFTKgJBQzIEMTcwNWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTAzIh8KA0xBWBIKMjAyNy0xMS0wMxoDWVVMKgJBQzIDNzc0Ih8KA1lVTBIKMjAyNy0xMS0wMxoDQ0RHKgJBQzIDODc0agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJTFV4M1ZsTnVlRTVQUkUxQldtMWFZMUZDUnkwdExTMHRMUzB0TFc5cmJIWXhNRUZCUVVGQlIzTm5TMDFCUmxSbE0ybEJFZ3RCUXpjM05IeEJRemczTkJvTENJYUdCaEFDR2dORlZWSTRISEN1dndZPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDWVlaKgJBQzIDODczIiAKA1lZWhIKMjAyNy0xMC0yMxoDTEFTKgJBQzIEMTcwNWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTAzIh8KA0xBWBIKMjAyNy0xMS0wMxoDWVVMKgJBQzIDNzc0Ih8KA1lVTBIKMjAyNy0xMS0wMxoDQ0RHKgJBQzIDODc0agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJTXpSNlZHMWhSVE5SY1RoQlVVUnlZbWRDUnkwdExTMHRMUzB0TFhCbVpISXlOMEZCUVVGQlIzTm5UMnhuU2xadk1YbEJFZ3RCUXpjM05IeEJRemczTkJvTENJYUdCaEFDR2dORlZWSTRISERKdndZPRICCAAiAA%3D%3D",
+     "prix_groupe": 991
     },
     {
      "prix": 992,
@@ -6621,7 +6701,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 992
     },
     {
      "prix": 1006,
@@ -6667,7 +6748,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1005
     },
     {
      "prix": 1236,
@@ -6796,7 +6878,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIiAKA0NERxIKMjAyNy0xMC0yMxoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjMaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAzIiAKA0xBWBIKMjAyNy0xMS0wMxoDU0xDKgJETDIEMTY0NyIfCgNTTEMSCjIwMjctMTEtMDMaA0NERyoCREwyAzMwMGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJTWtsUGVXRmFZMEl5TVdkQlkwVXRNa0ZDUnkwdExTMHRMUzB0TFc5cmIza3pNRUZCUVVGQlIzTm5TMDVCUkc5MFZEUkJFZ3hFVERFMk5EZDhSRXd6TURBYUN3anM0Z2NRQWhvRFJWVlNPQnh3d2F3SRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIiAKA0NERxIKMjAyNy0xMC0yMxoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjMaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAzIiAKA0xBWBIKMjAyNy0xMS0wMxoDU0xDKgJETDIEMTY0NyIfCgNTTEMSCjIwMjctMTEtMDMaA0NERyoCREwyAzMwMGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJVkRJNE5GZERhRFY2U3pSQlZGWTRUbmRDUnkwdExTMHRMUzB0TFhCcVltMTNOVUZCUVVGQlIzTm5UMjFSU2pkSFdFMUJFZ3hFVERFMk5EZDhSRXd6TURBYUN3anM0Z2NRQWhvRFJWVlNPQnh3NUt3SRICCAAiAA%3D%3D",
+     "prix_groupe": 1365
     },
     {
      "prix": 1374,
@@ -6842,7 +6925,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1373
     },
     {
      "prix": 1414,
@@ -6888,7 +6972,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1414
     }
    ]
   },
@@ -6898,10 +6983,13 @@
    "retour_date": "2027-11-04",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 986,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 998
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -6984,7 +7072,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTA0Ih8KA0xBWBIKMjAyNy0xMS0wNBoDT1JEKgJVQTIDNTkwIh8KA09SRBIKMjAyNy0xMS0wNBoDQ0RHKgJVQTIDOTg3agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJY2tKTmNuZGxSa2cxVEhkQllqbEhOSGRDUnkwdExTMHRMUzB0TFMwdGIydDFPVUZCUVVGQlIzTm5TMUJaUkUxdlZVVkJFZ3RWUVRVNU1IeFZRVGs0TnhvTENPZUJCaEFDR2dORlZWSTRISERudWdZPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTA0Ih8KA0xBWBIKMjAyNy0xMS0wNBoDT1JEKgJVQTIDNTkwIh8KA09SRBIKMjAyNy0xMS0wNBoDQ0RHKgJVQTIDOTg3agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJVGt0TGMxOUVlVE53WlVsQlZEbDFSa0ZDUnkwdExTMHRMUzB0Y0dwaWMzY3hNVUZCUVVGQlIzTm5UM0pWUVU1TllTMUJFZ3RWUVRVNU1IeFZRVGs0TnhvTENPZUJCaEFDR2dORlZWSTRISENDdXdZPRICCAAiAA%3D%3D",
+     "prix_groupe": 1025
     },
     {
      "prix": 998,
@@ -7067,7 +7156,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDWVlaKgJBQzIDODczIiAKA1lZWhIKMjAyNy0xMC0yMxoDTEFTKgJBQzIEMTcwNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA0IiAKA0xBWBIKMjAyNy0xMS0wNBoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDQaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJUkZKV2JXcEpjV2xUZG1OQlltRmhVbmRDUnkwdExTMHRMUzF2ZVdkdU1pMXVNVUZCUVVGQlIzTm5TMUZaUldOcUxXRkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3akdpd1lRQWhvRFJWVlNPQnh3b3NVRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDWVlaKgJBQzIDODczIiAKA1lZWhIKMjAyNy0xMC0yMxoDTEFTKgJBQzIEMTcwNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA0IiAKA0xBWBIKMjAyNy0xMS0wNBoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDQaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJZDJwM1FpMXlaRmxRVTBGQlZXZHhhRUZDUnkwdExTMHRMUzB0TFhCcVluQnRPVUZCUVVGQlIzTm5UM05SUlhVMlJ6aEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3akdpd1lRQWhvRFJWVlNPQnh3dnNVRxICCAAiAA%3D%3D",
+     "prix_groupe": 998
     },
     {
      "prix": 1006,
@@ -7134,7 +7224,8 @@
       "co2_kg": 685,
       "escales": []
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIzIh4KA0NERxIKMjAyNy0xMC0yMxoDU0VBKgJETDICODEiIAoDU0VBEgoyMDI3LTEwLTIzGgNMQVMqAkRMMgQyOTQ5agcIARIDQ0RHcgcIARIDTEFTGj4SCjIwMjctMTEtMDQiHgoDTEFYEgoyMDI3LTExLTA0GgNDREcqAkFGMgIyM2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CmxDalJJVUhGRmRtTnFTWGxFWXpoQldteERWbEZDUnkwdExTMHRMVzlyYzJ3eE9DMXVNVUZCUVVGQlIzTm5TMUpGU0RkTVUybEJFZ1JCUmpJekdnc0l0NUVHRUFJYUEwVlZVamdjY012TEJnPT0SAggAIgA%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIzIh4KA0NERxIKMjAyNy0xMC0yMxoDU0VBKgJETDICODEiIAoDU0VBEgoyMDI3LTEwLTIzGgNMQVMqAkRMMgQyOTQ5agcIARIDQ0RHcgcIARIDTEFTGj4SCjIwMjctMTEtMDQiHgoDTEFYEgoyMDI3LTExLTA0GgNDREcqAkFGMgIyM2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CmxDalJJTTNOSmMybGpPVUpCVDNOQlZWSTNlR2RDUnkwdExTMHRMUzB0TFhCcVluRmpPVUZCUVVGQlIzTm5UM1JCUXpsRVdGbEJFZ1JCUmpJekdnc0l0NUVHRUFJYUEwVlZVamdjY09mTEJnPT0SAggAIgA%3D",
+     "prix_groupe": 1005
     },
     {
      "prix": 1036,
@@ -7196,7 +7287,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1036
     },
     {
      "prix": 1236,
@@ -7309,7 +7401,8 @@
       "co2_kg": 685,
       "escales": []
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIiAKA0NERxIKMjAyNy0xMC0yMxoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjMaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxo-EgoyMDI3LTExLTA0Ih4KA0xBWBIKMjAyNy0xMS0wNBoDQ0RHKgJBRjICMjNqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CmxDalJJZGpkcGF6Qm1RVzlhVUVsQllYVmpOVkZDUnkwdExTMHRMUzB0TFMxdmEydHZPRUZCUVVGQlIzTm5TMU5KU1RoVE5VZEJFZ1JCUmpJekdnc0k3T0lIRUFJYUEwVlZVamdjY01Hc0NBPT0SAggAIgA%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIiAKA0NERxIKMjAyNy0xMC0yMxoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjMaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxo-EgoyMDI3LTExLTA0Ih4KA0xBWBIKMjAyNy0xMS0wNBoDQ0RHKgJBRjICMjNqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CmxDalJJTmpGbk0yNXpOVXd5VUd0QlVtWmtNM2RDUnkwdExTMHRMUzB0TFhCcWVuWXhNRUZCUVVGQlIzTm5UM1ZaVDA1eE4zVkJFZ1JCUmpJekdnc0k3T0lIRUFJYUEwVlZVamdjY09Tc0NBPT0SAggAIgA%3D",
+     "prix_groupe": 1365
     },
     {
      "prix": 1374,
@@ -7355,7 +7448,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1373
     },
     {
      "prix": 1569,
@@ -7447,7 +7541,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 7502
     }
    ]
   },
@@ -7457,10 +7552,13 @@
    "retour_date": "2027-11-05",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 986,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 991
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -7543,7 +7641,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA1IiAKA0xBWBIKMjAyNy0xMS0wNRoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDUaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJZGpkcGF6Qm1RVzlhVUVsQllYVjBibWRDUnkwdExTMHRMUzB0TFMxdmEydHZPRUZCUVVGQlIzTm5TMVE0VEVWTmRGRkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3NTdvRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA1IiAKA0xBWBIKMjAyNy0xMS0wNRoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDUaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJVGt0TGMxOUVlVE53WlVsQlZDMVVXRUZDUnkwdExTMHRMUzB0Y0dwaWMzY3hNVUZCUVVGQlIzTm5UM2cwUVUxelFYZEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3Z3JzRxICCAAiAA%3D%3D",
+     "prix_groupe": 1025
     },
     {
      "prix": 991,
@@ -7625,7 +7724,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDWVlaKgJBQzIDODczIiAKA1lZWhIKMjAyNy0xMC0yMxoDTEFTKgJBQzIEMTcwNWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTA1Ih8KA0xBWBIKMjAyNy0xMS0wNRoDWVVMKgJBQzIDNzc0Ih8KA1lVTBIKMjAyNy0xMS0wNRoDQ0RHKgJBQzIDODc0agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJTFV4M1ZsTnVlRTVQUkUxQldtNVRjMEZDUnkwdExTMHRMUzB0TFc5cmJIWXhNRUZCUVVGQlIzTm5TMVU0U0dab1p6WkJFZ3RCUXpjM05IeEJRemczTkJvTENJYUdCaEFDR2dORlZWSTRISEN1dndZPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDWVlaKgJBQzIDODczIiAKA1lZWhIKMjAyNy0xMC0yMxoDTEFTKgJBQzIEMTcwNWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTA1Ih8KA0xBWBIKMjAyNy0xMS0wNRoDWVVMKgJBQzIDNzc0Ih8KA1lVTBIKMjAyNy0xMS0wNRoDQ0RHKgJBQzIDODc0agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJYVc1M1JUWkVZMmcxY1RSQlJ6ZG1jVkZDUnkwdExTMHRMUzB0TFMxd1puZ3hNRUZCUVVGQlIzTm5UM3BKVGxNeWJIZEJFZ3RCUXpjM05IeEJRemczTkJvTENJYUdCaEFDR2dORlZWSTRISERKdndZPRICCAAiAA%3D%3D",
+     "prix_groupe": 991
     },
     {
      "prix": 992,
@@ -7723,7 +7823,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhqDARIKMjAyNy0xMC0yMyIfCgNDREcSCjIwMjctMTAtMjMaA1lVTCoCQUMyAzg3NSIgCgNZVUwSCjIwMjctMTAtMjMaA09SRCoCQUMyBDg0NzkiIAoDT1JEEgoyMDI3LTEwLTIzGgNMQVMqAlVBMgQxNTIxagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTEtMDUiHwoDTEFYEgoyMDI3LTExLTA1GgNZVUwqAkFDMgM3NzQiHwoDWVVMEgoyMDI3LTExLTA1GgNDREcqAkFDMgM4NzRqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJYkVSalNIbzFVa2xCVlVsQlkwOUxYMEZDUnkwdExTMHRMVzk1WjJveE5DMXVNa0ZCUVVGQlIzTm5TMVp2UWtKamJWVkJFZ3RCUXpjM05IeEJRemczTkJvTENOdUdCaEFDR2dORlZWSTRISENLd0FZPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhqDARIKMjAyNy0xMC0yMyIfCgNDREcSCjIwMjctMTAtMjMaA1lVTCoCQUMyAzg3NSIgCgNZVUwSCjIwMjctMTAtMjMaA09SRCoCQUMyBDg0NzkiIAoDT1JEEgoyMDI3LTEwLTIzGgNMQVMqAlVBMgQxNTIxagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTEtMDUiHwoDTEFYEgoyMDI3LTExLTA1GgNZVUwqAkFDMgM3NzQiHwoDWVVMEgoyMDI3LTExLTA1GgNDREcqAkFDMgM4NzRqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJTmpGbk0yNXpOVXd5VUd0QlVtWXlWVUZDUnkwdExTMHRMUzB0TFhCcWVuWXhNRUZCUVVGQlIzTm5UM280U1Y5Vk4wVkJFZ3RCUXpjM05IeEJRemczTkJvTENOdUdCaEFDR2dORlZWSTRISENsd0FZPRICCAAiAA%3D%3D",
+     "prix_groupe": 992
     },
     {
      "prix": 1026,
@@ -7769,7 +7870,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1025
     },
     {
      "prix": 1261,
@@ -7898,7 +8000,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIiAKA0NERxIKMjAyNy0xMC0yMxoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjMaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA1IiAKA0xBWBIKMjAyNy0xMS0wNRoDU0xDKgJETDIEMTY0NyIfCgNTTEMSCjIwMjctMTEtMDUaA0NERyoCREwyAzMwMGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJWTNaMWMzSXpNakU1UVdOQllUbFRNSGRDUnkwdExTMHRMUzF2ZVdkc05pMXVNVUZCUVVGQlIzTm5TMWRSUzNwaGRUUkJFZ3hFVERFMk5EZDhSRXd6TURBYUN3aTg4Z2NRQWhvRFJWVlNPQnh3cGIwSRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIiAKA0NERxIKMjAyNy0xMC0yMxoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjMaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA1IiAKA0xBWBIKMjAyNy0xMS0wNRoDU0xDKgJETDIEMTY0NyIfCgNTTEMSCjIwMjctMTEtMDUaA0NERyoCREwyAzMwMGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJVlRGeFlYRk5MVEJpZEZsQlVWOXZlVkZDUnkwdExTMHRMUzB0Y0dwaVltc3lNMEZCUVVGQlIzTm5UekEwUzFOMk5sbEJFZ3hFVERFMk5EZDhSRXd6TURBYUN3aTg4Z2NRQWhvRFJWVlNPQnh3eWIwSRICCAAiAA%3D%3D",
+     "prix_groupe": 1395
     },
     {
      "prix": 1394,
@@ -7944,7 +8047,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1393
     },
     {
      "prix": 1569,
@@ -8036,7 +8140,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 7502
     }
    ]
   },
@@ -8046,10 +8151,13 @@
    "retour_date": "2027-11-06",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 986,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 998
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -8132,7 +8240,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA2IiAKA0xBWBIKMjAyNy0xMS0wNhoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDYaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJWm01aVFVNUVha3d5UWtWQlFreEtWMUZDUnkwdExTMHRMUzB0TFc5NVkyZHROMEZCUVVGQlIzTm5TMWcwU2tzNVltZEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3NTdvRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA2IiAKA0xBWBIKMjAyNy0xMS0wNhoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDYaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJY2xsNGJHeHFlSGxJV2poQlVWOHhiRUZDUnkwdExTMHRMUzB0TFhCbWRYWXlNa0ZCUVVGQlIzTm5UelJKUW1Zd1kydEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3am5nUVlRQWhvRFJWVlNPQnh3Z3JzRxICCAAiAA%3D%3D",
+     "prix_groupe": 1025
     },
     {
      "prix": 996,
@@ -8230,7 +8339,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhqDARIKMjAyNy0xMC0yMyIfCgNDREcSCjIwMjctMTAtMjMaA1lVTCoCQUMyAzg3NSIgCgNZVUwSCjIwMjctMTAtMjMaA09SRCoCQUMyBDg0NzkiIAoDT1JEEgoyMDI3LTEwLTIzGgNMQVMqAlVBMgQxNTIxagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTEtMDYiHwoDTEFYEgoyMDI3LTExLTA2GgNZWVoqAkFDMgM3ODQiHwoDWVlaEgoyMDI3LTExLTA2GgNDREcqAkFDMgM4NzJqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJWm01aVFVNUVha3d5UWtWQlFreFZWWGRDUnkwdExTMHRMUzB0TFc5NVkyZHROMEZCUVVGQlIzTm5TMWs0U1dFek1uRkJFZ3RCUXpjNE5IeEJRemczTWhvTENJdUtCaEFDR2dORlZWSTRISERhd3dZPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhqDARIKMjAyNy0xMC0yMyIfCgNDREcSCjIwMjctMTAtMjMaA1lVTCoCQUMyAzg3NSIgCgNZVUwSCjIwMjctMTAtMjMaA09SRCoCQUMyBDg0NzkiIAoDT1JEEgoyMDI3LTEwLTIzGgNMQVMqAlVBMgQxNTIxagcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTEtMDYiHwoDTEFYEgoyMDI3LTExLTA2GgNZWVoqAkFDMgM3ODQiHwoDWVlaEgoyMDI3LTExLTA2GgNDREcqAkFDMgM4NzJqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJVDFoS1JFWkdReTAyVm1kQlVuQkZZbmRDUnkwdExTMHRMUzB0TFhCcWNuRXhPVUZCUVVGQlIzTm5UelZOUWxGSlpYRkJFZ3RCUXpjNE5IeEJRemczTWhvTENJdUtCaEFDR2dORlZWSTRISEQxd3dZPRICCAAiAA%3D%3D",
+     "prix_groupe": 1036
     },
     {
      "prix": 996,
@@ -8312,7 +8422,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDWVlaKgJBQzIDODczIiAKA1lZWhIKMjAyNy0xMC0yMxoDTEFTKgJBQzIEMTcwNWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTA2Ih8KA0xBWBIKMjAyNy0xMS0wNhoDWVlaKgJBQzIDNzg0Ih8KA1lZWhIKMjAyNy0xMS0wNhoDQ0RHKgJBQzIDODcyagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJWTNaMWMzSXpNakU1UVdOQllUbHpZVkZDUnkwdExTMHRMUzF2ZVdkc05pMXVNVUZCUVVGQlIzTm5TMW8wUmtzdE0wbEJFZ3RCUXpjNE5IeEJRemczTWhvTENMYUpCaEFDR2dORlZWSTRISEQrd2dZPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDWVlaKgJBQzIDODczIiAKA1lZWhIKMjAyNy0xMC0yMxoDTEFTKgJBQzIEMTcwNWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTA2Ih8KA0xBWBIKMjAyNy0xMS0wNhoDWVlaKgJBQzIDNzg0Ih8KA1lZWhIKMjAyNy0xMS0wNhoDQ0RHKgJBQzIDODcyagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJYkd4U1pVcEJRMVZxWVRSQlVUTjFPV2RDUnkwdExTMHRMUzB0TFhCbWFHTXlPRUZCUVVGQlIzTm5UelpSUjFGWFJXZEJFZ3RCUXpjNE5IeEJRemczTWhvTENMYUpCaEFDR2dORlZWSTRISENhd3dZPRICCAAiAA%3D%3D",
+     "prix_groupe": 998
     },
     {
      "prix": 1026,
@@ -8358,7 +8469,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1025
     },
     {
      "prix": 1261,
@@ -8471,7 +8583,8 @@
       "co2_kg": 721,
       "escales": []
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIiAKA0NERxIKMjAyNy0xMC0yMxoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjMaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxo-EgoyMDI3LTExLTA2Ih4KA0xBWBIKMjAyNy0xMS0wNhoDQ0RHKgJETDICMjhqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CmxDalJJWm01aVFVNUVha3d5UWtWQlFreHBkVkZDUnkwdExTMHRMUzB0TFc5NVkyZHROMEZCUVVGQlIzTm5TMkUwVDJwTlVVdEJFZ1JFVERJNEdnc0l2UElIRUFJYUEwVlZVamdjY0tXOUNBPT0SAggAIgA%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIiAKA0NERxIKMjAyNy0xMC0yMxoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjMaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxo-EgoyMDI3LTExLTA2Ih4KA0xBWBIKMjAyNy0xMS0wNhoDQ0RHKgJETDICMjhqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CmxDalJJTW10TllUZGhhRVJRV0VGQlVuWkhXVUZDUnkwdExTMHRMUzB0TFMxd2FucG5ORUZCUVVGQlIzTm5UemRGUVVOQ2J6UkJFZ1JFVERJNEdnc0l2UElIRUFJYUEwVlZVamdjY01tOUNBPT0SAggAIgA%3D",
+     "prix_groupe": 1395
     },
     {
      "prix": 1394,
@@ -8517,7 +8630,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1393
     },
     {
      "prix": 1569,
@@ -8609,7 +8723,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 7502
     }
    ]
   },
@@ -8619,10 +8734,13 @@
    "retour_date": "2027-10-25",
    "type": "vegas",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 902,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 901
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -8705,7 +8823,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDQ0xUKgJBQTIDNzg3IiAKA0NMVBIKMjAyNy0xMC0yNBoDTEFTKgJBQTIEMTAzMWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI1IiAKA0xBUxIKMjAyNy0xMC0yNRoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjUaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJUkZKV2JXcEpjV2xUZG1OQlltSjJRa0ZDUnkwdExTMHRMUzF2ZVdkdU1pMXVNVUZCUVVGQlIzTm5TMk5OUjBsMVNqaEJFZ3RCUVRNd01qaDhRVUUwTWhvTENKZkFCUkFDR2dORlZWSTRISENwOUFVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDQ0xUKgJBQTIDNzg3IiAKA0NMVBIKMjAyNy0xMC0yNBoDTEFTKgJBQTIEMTAzMWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI1IiAKA0xBUxIKMjAyNy0xMC0yNRoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjUaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJVDBaRFJYRnRNVzExTkhkQlZIcE5NRUZDUnkwdExTMHRMUzB0Y0daaVkzQXlNRUZCUVVGQlIzTm5UemxyU0ZKUlltRkJFZ3RCUVRNd01qaDhRVUUwTWhvTENKZkFCUkFDR2dORlZWSTRISERDOUFVPRICCAAiAA%3D%3D",
+     "prix_groupe": 971
     },
     {
      "prix": 902,
@@ -8787,7 +8906,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDUEhMKgJBQTIDNzU1IiAKA1BITBIKMjAyNy0xMC0yNBoDTEFTKgJBQTIEMjM1N2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI1IiAKA0xBUxIKMjAyNy0xMC0yNRoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjUaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJVTBvNFZVRTBTSEpKZUZsQlltMTNUbmRDUnkwdExTMHRMUzB0YjNsaVpXVXhNMEZCUVVGQlIzTm5TMlJOVDFkeGFtdEJFZ3RCUVRNd01qaDhRVUUwTWhvTENKZkFCUkFDR2dORlZWSTRISENwOUFVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDUEhMKgJBQTIDNzU1IiAKA1BITBIKMjAyNy0xMC0yNBoDTEFTKgJBQTIEMjM1N2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI1IiAKA0xBUxIKMjAyNy0xMC0yNRoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjUaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJTXpSNlZHMWhSVE5SY1RoQlVVWnJSbWRDUnkwdExTMHRMUzB0TFhCbVpISXlOMEZCUVVGQlIzTm5UeTFWUkhOcU5VbEJFZ3RCUVRNd01qaDhRVUUwTWhvTENKZkFCUkFDR2dORlZWSTRISERDOUFVPRICCAAiAA%3D%3D",
+     "prix_groupe": 901
     },
     {
      "prix": 902,
@@ -8869,7 +8989,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yNBoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI1IiAKA0xBUxIKMjAyNy0xMC0yNRoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjUaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJTjNCd2MyMDNRMjVLWWtsQldUWnliM2RDUnkwdExTMHRMUzB0TFMxdmEyMTNOa0ZCUVVGQlIzTm5TMlV3UVU5TmIxZEJFZ3RCUVRNd01qaDhRVUUwTWhvTENKZkFCUkFDR2dORlZWSTRISENwOUFVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yNBoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI1IiAKA0xBUxIKMjAyNy0xMC0yNRoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjUaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJY2xsNGJHeHFlSGxJV2poQlVrRlRNbEZDUnkwdExTMHRMUzB0TFhCbWRYWXlNa0ZCUVVGQlIzTm5UeTA0VG5sQmRYZEJFZ3RCUVRNd01qaDhRVUUwTWhvTENKZkFCUkFDR2dORlZWSTRISERDOUFVPRICCAAiAA%3D%3D",
+     "prix_groupe": 901
     },
     {
      "prix": 995,
@@ -8915,7 +9036,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 1023
     },
     {
      "prix": 999,
@@ -8961,7 +9083,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 1026
     },
     {
      "prix": 1302,
@@ -9177,7 +9300,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 1788
     },
     {
      "prix": 1828,
@@ -9223,7 +9347,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 1811
     },
     {
      "prix": 1987,
@@ -9269,7 +9394,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 1986
     },
     {
      "prix": 2221,
@@ -9336,7 +9462,8 @@
       "co2_kg": 486,
       "escales": []
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTI0IiAKA0NERxIKMjAyNy0xMC0yNBoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjQaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxo-EgoyMDI3LTEwLTI1Ih4KA0xBUxIKMjAyNy0xMC0yNRoDQ0RHKgJBRjICNTdqBwgBEgNMQVNyBwgBEgNDREdAAUgBcAGCAQIIApgBAQ&hl=fr&curr=EUR&tfu=CmxDalJJTFV4M1ZsTnVlRTVQUkUxQldtOU5OMmRDUnkwdExTMHRMUzB0TFc5cmJIWXhNRUZCUVVGQlIzTm5TMlp6UjI5aFYyOUJFZ1JCUmpVM0dnc0kyTVlORUFJYUEwVlZVamdjY0pISERnPT0SAggAIgA%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTI0IiAKA0NERxIKMjAyNy0xMC0yNBoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjQaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxo-EgoyMDI3LTEwLTI1Ih4KA0xBUxIKMjAyNy0xMC0yNRoDQ0RHKgJBRjICNTdqBwgBEgNMQVNyBwgBEgNDREdAAUgBcAGCAQIIApgBAQ&hl=fr&curr=EUR&tfu=CmxDalJJUWt0bFdFWmhOVFV4TldOQlUxODRWV2RDUnkwdExTMHRMUzB0TFhCcVluQnFPRUZCUVVGQlIzTm5VRUZGUW1aM09UWkJFZ1JCUmpVM0dnc0kyTVlORUFJYUEwVlZVamdjY003SERnPT0SAggAIgA%3D",
+     "prix_groupe": 2220
     }
    ]
   },
@@ -9346,10 +9473,13 @@
    "retour_date": "2027-10-26",
    "type": "vegas",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 902,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 901
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -9432,7 +9562,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDQ0xUKgJBQTIDNzg3IiAKA0NMVBIKMjAyNy0xMC0yNBoDTEFTKgJBQTIEMTAzMWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI2IiAKA0xBUxIKMjAyNy0xMC0yNhoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjYaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJTjNCd2MyMDNRMjVLWWtsQldUWXRhbEZDUnkwdExTMHRMUzB0TFMxdmEyMTNOa0ZCUVVGQlIzTm5TMmhWUTJaallVTkJFZ3RCUVRNd01qaDhRVUUwTWhvTENKZkFCUkFDR2dORlZWSTRISENwOUFVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDQ0xUKgJBQTIDNzg3IiAKA0NMVBIKMjAyNy0xMC0yNBoDTEFTKgJBQTIEMTAzMWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI2IiAKA0xBUxIKMjAyNy0xMC0yNhoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjYaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJYkZONVJuUjVPRnBpT0ZWQlVXSjVObEZDUnkwdExTMHRMUzB0TFhCbWFXZ3lNVUZCUVVGQlIzTm5VRVZWUzFsbVUwZEJFZ3RCUVRNd01qaDhRVUUwTWhvTENKZkFCUkFDR2dORlZWSTRISERDOUFVPRICCAAiAA%3D%3D",
+     "prix_groupe": 971
     },
     {
      "prix": 902,
@@ -9514,7 +9645,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDUEhMKgJBQTIDNzU1IiAKA1BITBIKMjAyNy0xMC0yNBoDTEFTKgJBQTIEMjM1N2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI2IiAKA0xBUxIKMjAyNy0xMC0yNhoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjYaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJYkdaWlpuTklWV0pOYUVGQlluTndVSGRDUnkwdExTMHRMVzk1WjJFeE9TMXVNVUZCUVVGQlIzTm5TMmc0VG10cVZqSkJFZ3RCUVRNd01qaDhRVUUwTWhvTENKZkFCUkFDR2dORlZWSTRISENwOUFVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDUEhMKgJBQTIDNzU1IiAKA1BITBIKMjAyNy0xMC0yNBoDTEFTKgJBQTIEMjM1N2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI2IiAKA0xBUxIKMjAyNy0xMC0yNhoDSkZLKgJBQTIEMzAyOCIeCgNKRksSCjIwMjctMTAtMjYaA0NERyoCQUEyAjQyagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJVkRJNE5GZERhRFY2U3pSQlZGbFpNbWRDUnkwdExTMHRMUzB0TFhCcVltMTNOVUZCUVVGQlIzTm5VRVpaUmt4elNtdEJFZ3RCUVRNd01qaDhRVUUwTWhvTENKZkFCUkFDR2dORlZWSTRISERDOUFVPRICCAAiAA%3D%3D",
+     "prix_groupe": 901
     },
     {
      "prix": 902,
@@ -9596,7 +9728,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yNBoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI2Ih8KA0xBUxIKMjAyNy0xMC0yNhoDT1JEKgJBQTIDNTMzIh8KA09SRBIKMjAyNy0xMC0yNhoDQ0RHKgJBQTIDMTUwagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJWjJ4RWNIbGpjbW8yUVc5Qlltb3hSVkZDUnkwdExTMHRMVzk1WjJJeU55MXVNa0ZCUVVGQlIzTm5TMms0UldGM1ZVVkJFZ3RCUVRVek0zeEJRVEUxTUJvTENKZkFCUkFDR2dORlZWSTRISENwOUFVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yNBoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI2Ih8KA0xBUxIKMjAyNy0xMC0yNhoDT1JEKgJBQTIDNTMzIh8KA09SRBIKMjAyNy0xMC0yNhoDQ0RHKgJBQTIDMTUwagcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJTW10TllUZGhhRVJRV0VGQlVuWTBOWGRDUnkwdExTMHRMUzB0TFMxd2FucG5ORUZCUVVGQlIzTm5VRWRKVFhGb1J6WkJFZ3RCUVRVek0zeEJRVEUxTUJvTENKZkFCUkFDR2dORlZWSTRISERDOUFVPRICCAAiAA%3D%3D",
+     "prix_groupe": 901
     },
     {
      "prix": 1049,
@@ -9642,7 +9775,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 1076
     },
     {
      "prix": 1226,
@@ -9934,7 +10068,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
+     "prix_groupe": 2161
     },
     {
      "prix": 2221,
@@ -10018,7 +10153,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTI0IiAKA0NERxIKMjAyNy0xMC0yNBoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjQaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI2IiAKA0xBUxIKMjAyNy0xMC0yNhoDTEFYKgJETDIEMjk5MSIeCgNMQVgSCjIwMjctMTAtMjYaA0NERyoCQUYyAjI1agcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJYnpSNWNrTlpkemRQVDBsQlEzVnJUR2RDUnkwdExTMHRMUzB0TFMxdmEyWjNPVUZCUVVGQlIzTm5TMnRGUjFaTk4wTkJFZ3RFVERJNU9URjhRVVl5TlJvTENOakdEUkFDR2dORlZWSTRISENSeHc0PRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTEwLTI0IiAKA0NERxIKMjAyNy0xMC0yNBoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjQaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTEwLTI2IiAKA0xBUxIKMjAyNy0xMC0yNhoDTEFYKgJETDIEMjk5MSIeCgNMQVgSCjIwMjctMTAtMjYaA0NERyoCQUYyAjI1agcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJZFZoV1YyaDBVWEU1WnpoQlVrcFVTM2RDUnkwdExTMHRMUzB0TFhCcWRIb3lNVUZCUVVGQlIzTm5VRWhCUm5GUE4wTkJFZ3RFVERJNU9URjhRVVl5TlJvTENOakdEUkFDR2dORlZWSTRISERPeHc0PRICCAAiAA%3D%3D",
+     "prix_groupe": 2220
     }
    ]
   },
@@ -10028,10 +10164,13 @@
    "retour_date": "2027-11-02",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 771,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 770
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -10114,7 +10253,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yNBoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpfEgoyMDI3LTExLTAyIh8KA0xBWBIKMjAyNy0xMS0wMhoDREZXKgJBQTIDMzg3Ih4KA0RGVxIKMjAyNy0xMS0wMhoDQ0RHKgJBQTICNDhqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJY2tKTmNuZGxSa2cxVEhkQllsOW5OMUZDUnkwdExTMHRMUzB0TFMwdGIydDFPVUZCUVVGQlIzTm5TMnhyVG5CT1NXTkJFZ3BCUVRNNE4zeEJRVFE0R2dzSTY5a0VFQUlhQTBWVlVqZ2NjTE9HQlE9PRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yNBoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpfEgoyMDI3LTExLTAyIh8KA0xBWBIKMjAyNy0xMS0wMhoDREZXKgJBQTIDMzg3Ih4KA0RGVxIKMjAyNy0xMS0wMhoDQ0RHKgJBQTICNDhqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJVDBaRFJYRnRNVzExTkhkQlZEQlhXbEZDUnkwdExTMHRMUzB0Y0daaVkzQXlNRUZCUVVGQlIzTm5VRXhyVG1SSU9FVkJFZ3BCUVRNNE4zeEJRVFE0R2dzSTY5a0VFQUlhQTBWVlVqZ2NjTWlHQlE9PRICCAAiAA%3D%3D",
+     "prix_groupe": 770
     },
     {
      "prix": 993,
@@ -10197,7 +10337,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTI0IiAKA0NERxIKMjAyNy0xMC0yNBoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjQaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAyIiAKA0xBWBIKMjAyNy0xMS0wMhoDU0xDKgJETDIEMTY0NyIfCgNTTEMSCjIwMjctMTEtMDIaA0NERyoCREwyAzMwMGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJT0VkT1NrNXJkSFp6WkRCQlNtODVOMUZDUnkwdExTMHRMUzB0TFc5cmFtOHlORUZCUVVGQlIzTm5TMjFSUlRreGNrMUJFZ3hFVERFMk5EZDhSRXd6TURBYUN3aW9od1lRQWhvRFJWVlNPQnh3M01BRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTI0IiAKA0NERxIKMjAyNy0xMC0yNBoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjQaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAyIiAKA0xBWBIKMjAyNy0xMS0wMhoDU0xDKgJETDIEMTY0NyIfCgNTTEMSCjIwMjctMTEtMDIaA0NERyoCREwyAzMwMGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJVGt0TGMxOUVlVE53WlVsQlZVRnlaM2RDUnkwdExTMHRMUzB0Y0dwaWMzY3hNVUZCUVVGQlIzTm5VRTV2UlRKTGNHRkJFZ3hFVERFMk5EZDhSRXd6TURBYUN3aW9od1lRQWhvRFJWVlNPQnh3K01BRxICCAAiAA%3D%3D",
+     "prix_groupe": 992
     },
     {
      "prix": 1000,
@@ -10279,7 +10420,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDREVOKgJVQTIDNDg0Ih8KA0RFThIKMjAyNy0xMC0yNBoDTEFTKgJVQTIDNjI0agcIARIDQ0RHcgcIARIDTEFTGmESCjIwMjctMTEtMDIiIAoDTEFYEgoyMDI3LTExLTAyGgNERU4qAlVBMgQyMTQ2Ih8KA0RFThIKMjAyNy0xMS0wMhoDQ0RHKgJVQTIDNDgzagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJTTBwMVVXTkNSbUV5TVdkQlFuSjNObWRDUnkwdExTMHRMUzB0TFMxdmEzWjZNMEZCUVVGQlIzTm5TMjVGUm1jemNtVkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amZqQVlRQWhvRFJWVlNPQnh3eDhZRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDREVOKgJVQTIDNDg0Ih8KA0RFThIKMjAyNy0xMC0yNBoDTEFTKgJVQTIDNjI0agcIARIDQ0RHcgcIARIDTEFTGmESCjIwMjctMTEtMDIiIAoDTEFYEgoyMDI3LTExLTAyGgNERU4qAlVBMgQyMTQ2Ih8KA0RFThIKMjAyNy0xMS0wMhoDQ0RHKgJVQTIDNDgzagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJTTNOSmMybGpPVUpCVDNOQlZWVjRNbWRDUnkwdExTMHRMUzB0TFhCcVluRmpPVUZCUVVGQlIzTm5VRTlyVDNsRmFHVkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amZqQVlRQWhvRFJWVlNPQnh3NHNZRxICCAAiAA%3D%3D",
+     "prix_groupe": 1038
     },
     {
      "prix": 1006,
@@ -10325,7 +10467,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1005
     },
     {
      "prix": 1039,
@@ -10371,7 +10514,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1063
     },
     {
      "prix": 1087,
@@ -10417,7 +10561,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1086
     },
     {
      "prix": 1156,
@@ -10463,7 +10608,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1215
     },
     {
      "prix": 1374,
@@ -10509,7 +10655,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1373
     },
     {
      "prix": 1444,
@@ -10555,7 +10702,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1443
     }
    ]
   },
@@ -10565,10 +10713,13 @@
    "retour_date": "2027-11-03",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 766,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 766
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -10652,7 +10803,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yNBoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTAzIh8KA0xBWBIKMjAyNy0xMS0wMxoDTEhSKgJCQTIDMjgyIh8KA0xIUhIKMjAyNy0xMS0wNBoDQ0RHKgJCQTIDMzA4agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJYnpSNWNrTlpkemRQVDBsQlEzWXdWa0ZDUnkwdExTMHRMUzB0TFMxdmEyWjNPVUZCUVVGQlIzTm5TM0pKU1dkS2VtdEJFZ3RDUVRJNE1ueENRVE13T0JvTENJcldCQkFDR2dORlZWSTRISEN1Z2dVPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDT1JEKgJBQTIDMTUxIiAKA09SRBIKMjAyNy0xMC0yNBoDTEFTKgJBQTIEMTY2M2oHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTAzIh8KA0xBWBIKMjAyNy0xMS0wMxoDTEhSKgJCQTIDMjgyIh8KA0xIUhIKMjAyNy0xMS0wNBoDQ0RHKgJCQTIDMzA4agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJVlRGeFlYRk5MVEJpZEZsQlVrSllTRkZDUnkwdExTMHRMUzB0Y0dwaVltc3lNMEZCUVVGQlIzTm5VRkU0UTI1ek1sZEJFZ3RDUVRJNE1ueENRVE13T0JvTENJcldCQkFDR2dORlZWSTRISEREZ2dVPRICCAAiAA%3D%3D",
+     "prix_groupe": 766
     },
     {
      "prix": 993,
@@ -10735,7 +10887,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTI0IiAKA0NERxIKMjAyNy0xMC0yNBoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjQaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAzIiAKA0xBWBIKMjAyNy0xMS0wMxoDU0xDKgJETDIEMTY0NyIfCgNTTEMSCjIwMjctMTEtMDMaA0NERyoCREwyAzMwMGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJWDJSTE4zaDFTMWRXTURCQlFVRlhhbWRDUnkwdExTMHRMUzB0TFc5NVkycGtPVUZCUVVGQlIzTm5TM0k0UmpKMmNFbEJFZ3hFVERFMk5EZDhSRXd6TURBYUN3aW9od1lRQWhvRFJWVlNPQnh3M01BRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTI0IiAKA0NERxIKMjAyNy0xMC0yNBoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjQaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAzIiAKA0xBWBIKMjAyNy0xMS0wMxoDU0xDKgJETDIEMTY0NyIfCgNTTEMSCjIwMjctMTEtMDMaA0NERyoCREwyAzMwMGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJVURCTVIxaHlXVzVNTTBGQlVUZG9NM2RDUnkwdExTMHRMUzB0TFhCcWFHRXhPVUZCUVVGQlIzTm5VRkp2Umt0NFJWVkJFZ3hFVERFMk5EZDhSRXd6TURBYUN3aW9od1lRQWhvRFJWVlNPQnh3K01BRxICCAAiAA%3D%3D",
+     "prix_groupe": 992
     },
     {
      "prix": 1000,
@@ -10817,7 +10970,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDREVOKgJVQTIDNDg0Ih8KA0RFThIKMjAyNy0xMC0yNBoDTEFTKgJVQTIDNjI0agcIARIDQ0RHcgcIARIDTEFTGmESCjIwMjctMTEtMDMiIAoDTEFYEgoyMDI3LTExLTAzGgNERU4qAlVBMgQyMTQ2Ih8KA0RFThIKMjAyNy0xMS0wMxoDQ0RHKgJVQTIDNDgzagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJVHkxb1RtTTBkR2hpVG1OQlRHb3hiRUZDUnkwdExTMHRMVzlyZUhFeU1DMXVNVUZCUVVGQlIzTm5TM05yU0Vsb2NITkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amZqQVlRQWhvRFJWVlNPQnh3eDhZRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDREVOKgJVQTIDNDg0Ih8KA0RFThIKMjAyNy0xMC0yNBoDTEFTKgJVQTIDNjI0agcIARIDQ0RHcgcIARIDTEFTGmESCjIwMjctMTEtMDMiIAoDTEFYEgoyMDI3LTExLTAzGgNERU4qAlVBMgQyMTQ2Ih8KA0RFThIKMjAyNy0xMS0wMxoDQ0RHKgJVQTIDNDgzagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJVlRGeFlYRk5MVEJpZEZsQlVrSmtNSGRDUnkwdExTMHRMUzB0Y0dwaVltc3lNMEZCUVVGQlIzTm5VRk5WUWw5RGJsbEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amZqQVlRQWhvRFJWVlNPQnh3NHNZRxICCAAiAA%3D%3D",
+     "prix_groupe": 1038
     },
     {
      "prix": 1006,
@@ -10863,7 +11017,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1005
     },
     {
      "prix": 1039,
@@ -10909,7 +11064,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1063
     },
     {
      "prix": 1082,
@@ -10955,7 +11111,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1082
     },
     {
      "prix": 1156,
@@ -11001,7 +11158,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1215
     },
     {
      "prix": 1374,
@@ -11047,7 +11205,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1373
     },
     {
      "prix": 1564,
@@ -11093,7 +11252,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1564
     }
    ]
   },
@@ -11103,10 +11263,13 @@
    "retour_date": "2027-11-04",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 993,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 992
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -11174,7 +11337,8 @@
       "co2_kg": 685,
       "escales": []
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTI0IiAKA0NERxIKMjAyNy0xMC0yNBoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjQaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxo-EgoyMDI3LTExLTA0Ih4KA0xBWBIKMjAyNy0xMS0wNBoDQ0RHKgJBRjICMjNqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CmxDalJJU2s1S2RrTlhhRTFsU0ZGQlFsZDZaSGRDUnkwdExTMHRMUzB0TFc5NVkyY3lOVUZCUVVGQlIzTm5TM2ROVG1KNlUwZEJFZ1JCUmpJekdnc0lxSWNHRUFJYUEwVlZVamdjY056QUJnPT0SAggAIgA%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTI0IiAKA0NERxIKMjAyNy0xMC0yNBoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjQaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxo-EgoyMDI3LTExLTA0Ih4KA0xBWBIKMjAyNy0xMS0wNBoDQ0RHKgJBRjICMjNqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CmxDalJJVURCTVIxaHlXVzVNTTBGQlVUZDROVUZDUnkwdExTMHRMUzB0TFhCcWFHRXhPVUZCUVVGQlIzTm5VRlpOVDFvMFRIVkJFZ1JCUmpJekdnc0lxSWNHRUFJYUEwVlZVamdjY1BqQUJnPT0SAggAIgA%3D",
+     "prix_groupe": 992
     },
     {
      "prix": 1000,
@@ -11256,7 +11420,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDREVOKgJVQTIDNDg0Ih8KA0RFThIKMjAyNy0xMC0yNBoDTEFTKgJVQTIDNjI0agcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTEtMDQiHwoDTEFYEgoyMDI3LTExLTA0GgNPUkQqAlVBMgM1OTAiHwoDT1JEEgoyMDI3LTExLTA0GgNDREcqAlVBMgM5ODdqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJVTBvNFZVRTBTSEpKZUZsQlluQklVVkZDUnkwdExTMHRMUzB0YjNsaVpXVXhNMEZCUVVGQlIzTm5TM2MwVFZsbVJHbEJFZ3RWUVRVNU1IeFZRVGs0TnhvTENOK01CaEFDR2dORlZWSTRISERIeGdZPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDREVOKgJVQTIDNDg0Ih8KA0RFThIKMjAyNy0xMC0yNBoDTEFTKgJVQTIDNjI0agcIARIDQ0RHcgcIARIDTEFTGmASCjIwMjctMTEtMDQiHwoDTEFYEgoyMDI3LTExLTA0GgNPUkQqAlVBMgM1OTAiHwoDT1JEEgoyMDI3LTExLTA0GgNDREcqAlVBMgM5ODdqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CnRDalJJVGt0TGMxOUVlVE53WlVsQlZVSmFWbWRDUnkwdExTMHRMUzB0Y0dwaWMzY3hNVUZCUVVGQlIzTm5VRmRGUzFaWFYzVkJFZ3RWUVRVNU1IeFZRVGs0TnhvTENOK01CaEFDR2dORlZWSTRISERpeGdZPRICCAAiAA%3D%3D",
+     "prix_groupe": 1038
     },
     {
      "prix": 1006,
@@ -11323,7 +11488,8 @@
       "co2_kg": 685,
       "escales": []
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTI0Ih4KA0NERxIKMjAyNy0xMC0yNBoDTEFYKgJETDICMjkiIAoDTEFYEgoyMDI3LTEwLTI0GgNMQVMqAkRMMgQyNjUzagcIARIDQ0RHcgcIARIDTEFTGj4SCjIwMjctMTEtMDQiHgoDTEFYEgoyMDI3LTExLTA0GgNDREcqAkFGMgIyM2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CmxDalJJTWtOMmJFSk1SbVJuVFZWQlJrNUVVVkZDUnkwdExTMHRMUzB0TFc5NWVHTXhOMEZCUVVGQlIzTm5TM2d3VFU1dE5ESkJFZ1JCUmpJekdnc0l0NUVHRUFJYUEwVlZVamdjY012TEJnPT0SAggAIgA%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTI0Ih4KA0NERxIKMjAyNy0xMC0yNBoDTEFYKgJETDICMjkiIAoDTEFYEgoyMDI3LTEwLTI0GgNMQVMqAkRMMgQyNjUzagcIARIDQ0RHcgcIARIDTEFTGj4SCjIwMjctMTEtMDQiHgoDTEFYEgoyMDI3LTExLTA0GgNDREcqAkFGMgIyM2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CmxDalJJY2xsNGJHeHFlSGxJV2poQlVrSXhSbmRDUnkwdExTMHRMUzB0TFhCbWRYWXlNa0ZCUVVGQlIzTm5VRmM0UWpsTU1UQkJFZ1JCUmpJekdnc0l0NUVHRUFJYUEwVlZVamdjY09mTEJnPT0SAggAIgA%3D",
+     "prix_groupe": 1005
     },
     {
      "prix": 1039,
@@ -11369,7 +11535,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1063
     },
     {
      "prix": 1089,
@@ -11415,7 +11582,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1089
     },
     {
      "prix": 1156,
@@ -11461,7 +11629,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1215
     },
     {
      "prix": 1241,
@@ -11553,7 +11722,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1373
     },
     {
      "prix": 2156,
@@ -11599,7 +11769,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 7502
     }
    ]
   },
@@ -11609,10 +11780,13 @@
    "retour_date": "2027-11-05",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 1000,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 1012
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -11695,7 +11869,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDREVOKgJVQTIDNDg0Ih8KA0RFThIKMjAyNy0xMC0yNBoDTEFTKgJVQTIDNjI0agcIARIDQ0RHcgcIARIDTEFTGmESCjIwMjctMTEtMDUiIAoDTEFYEgoyMDI3LTExLTA1GgNERU4qAlVBMgQyMTQ2Ih8KA0RFThIKMjAyNy0xMS0wNRoDQ0RHKgJVQTIDNDgzagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJYnpSNWNrTlpkemRQVDBsQlEzYzJXbmRDUnkwdExTMHRMUzB0TFMxdmEyWjNPVUZCUVVGQlIzTm5TM3BOUzIxRFIzRkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amZqQVlRQWhvRFJWVlNPQnh3eDhZRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDREVOKgJVQTIDNDg0Ih8KA0RFThIKMjAyNy0xMC0yNBoDTEFTKgJVQTIDNjI0agcIARIDQ0RHcgcIARIDTEFTGmESCjIwMjctMTEtMDUiIAoDTEFYEgoyMDI3LTExLTA1GgNERU4qAlVBMgQyMTQ2Ih8KA0RFThIKMjAyNy0xMS0wNRoDQ0RHKgJVQTIDNDgzagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJY2xsNGJHeHFlSGxJV2poQlVrTkxhM2RDUnkwdExTMHRMUzB0TFhCbWRYWXlNa0ZCUVVGQlIzTm5VR0p2VDJSQ1V6QkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amZqQVlRQWhvRFJWVlNPQnh3NHNZRxICCAAiAA%3D%3D",
+     "prix_groupe": 1038
     },
     {
      "prix": 1013,
@@ -11778,7 +11953,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTI0IiAKA0NERxIKMjAyNy0xMC0yNBoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjQaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA1IiAKA0xBWBIKMjAyNy0xMS0wNRoDU0xDKgJETDIEMTY0NyIfCgNTTEMSCjIwMjctMTEtMDUaA0NERyoCREwyAzMwMGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJTWtOMmJFSk1SbVJuVFZWQlJrNVZlWGRDUnkwdExTMHRMUzB0TFc5NWVHTXhOMEZCUVVGQlIzTm5TekJCUVZRM01GZEJFZ3hFVERFMk5EZDhSRXd6TURBYUN3ajRsZ1lRQWhvRFJWVlNPQnh3d05FRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTI0IiAKA0NERxIKMjAyNy0xMC0yNBoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjQaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA1IiAKA0xBWBIKMjAyNy0xMS0wNRoDU0xDKgJETDIEMTY0NyIfCgNTTEMSCjIwMjctMTEtMDUaA0NERyoCREwyAzMwMGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJTmpGbk0yNXpOVXd5VUd0QlVtbDFabEZDUnkwdExTMHRMUzB0TFhCcWVuWXhNRUZCUVVGQlIzTm5VR05qUjBkYWNVTkJFZ3hFVERFMk5EZDhSRXd6TURBYUN3ajRsZ1lRQWhvRFJWVlNPQnh3M05FRxICCAAiAA%3D%3D",
+     "prix_groupe": 1012
     },
     {
      "prix": 1026,
@@ -11860,7 +12036,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTI0Ih4KA0NERxIKMjAyNy0xMC0yNBoDTEFYKgJETDICMjkiIAoDTEFYEgoyMDI3LTEwLTI0GgNMQVMqAkRMMgQyNjUzagcIARIDQ0RHcgcIARIDTEFTGmESCjIwMjctMTEtMDUiIAoDTEFYEgoyMDI3LTExLTA1GgNTTEMqAkRMMgQxNjQ3Ih8KA1NMQxIKMjAyNy0xMS0wNRoDQ0RHKgJETDIDMzAwagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJZW5CVlluTXRialpEWjBsQlluRmFWWGRDUnkwdExTMHRMUzB0TFc5NVlYUXlOVUZCUVVGQlIzTm5TekJ6U1ZCNlVFZEJFZ3hFVERFMk5EZDhSRXd6TURBYUN3aUhvUVlRQWhvRFJWVlNPQnh3cjl3RxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTI0Ih4KA0NERxIKMjAyNy0xMC0yNBoDTEFYKgJETDICMjkiIAoDTEFYEgoyMDI3LTEwLTI0GgNMQVMqAkRMMgQyNjUzagcIARIDQ0RHcgcIARIDTEFTGmESCjIwMjctMTEtMDUiIAoDTEFYEgoyMDI3LTExLTA1GgNTTEMqAkRMMgQxNjQ3Ih8KA1NMQxIKMjAyNy0xMS0wNRoDQ0RHKgJETDIDMzAwagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJTXpSNlZHMWhSVE5SY1RoQlVVaDJSbmRDUnkwdExTMHRMUzB0TFhCbVpISXlOMEZCUVVGQlIzTm5VR1JKVG5oSFNYZEJFZ3hFVERFMk5EZDhSRXd6TURBYUN3aUhvUVlRQWhvRFJWVlNPQnh3eTl3RxICCAAiAA%3D%3D",
+     "prix_groupe": 1025
     },
     {
      "prix": 1034,
@@ -11921,7 +12098,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1034
     },
     {
      "prix": 1039,
@@ -11967,7 +12145,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1063
     },
     {
      "prix": 1082,
@@ -12013,7 +12192,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1082
     },
     {
      "prix": 1176,
@@ -12059,7 +12239,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1235
     },
     {
      "prix": 1266,
@@ -12151,7 +12332,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1393
     },
     {
      "prix": 2156,
@@ -12197,7 +12379,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 7502
     }
    ]
   },
@@ -12207,10 +12390,13 @@
    "retour_date": "2027-11-06",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-14T17:19:29.878Z",
+   "maj": "2026-12-14T18:27:19.717Z",
    "min": 1000,
    "source": "google",
-   "groupe": null,
+   "groupe": {
+    "places": 9,
+    "min": 1012
+   },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -12293,7 +12479,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDREVOKgJVQTIDNDg0Ih8KA0RFThIKMjAyNy0xMC0yNBoDTEFTKgJVQTIDNjI0agcIARIDQ0RHcgcIARIDTEFTGmESCjIwMjctMTEtMDYiIAoDTEFYEgoyMDI3LTExLTA2GgNERU4qAlVBMgQyMTQ2Ih8KA0RFThIKMjAyNy0xMS0wNhoDQ0RHKgJVQTIDNDgzagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJZGpkcGF6Qm1RVzlhVUVsQllYbHFhMmRDUnkwdExTMHRMUzB0TFMxdmEydHZPRUZCUVVGQlIzTm5TekpOUmpodGRFTkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amZqQVlRQWhvRFJWVlNPQnh3eDhZRxICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDREVOKgJVQTIDNDg0Ih8KA0RFThIKMjAyNy0xMC0yNBoDTEFTKgJVQTIDNjI0agcIARIDQ0RHcgcIARIDTEFTGmESCjIwMjctMTEtMDYiIAoDTEFYEgoyMDI3LTExLTA2GgNERU4qAlVBMgQyMTQ2Ih8KA0RFThIKMjAyNy0xMS0wNhoDQ0RHKgJVQTIDNDgzagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJVDFoS1JFWkdReTAyVm1kQlVuTkJjRkZDUnkwdExTMHRMUzB0TFhCcWNuRXhPVUZCUVVGQlIzTm5VR3BaUldKWVpqUkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amZqQVlRQWhvRFJWVlNPQnh3NHNZRxICCAAiAA%3D%3D",
+     "prix_groupe": 1038
     },
     {
      "prix": 1013,
@@ -12360,7 +12547,8 @@
       "co2_kg": 721,
       "escales": []
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTI0IiAKA0NERxIKMjAyNy0xMC0yNBoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjQaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxo-EgoyMDI3LTExLTA2Ih4KA0xBWBIKMjAyNy0xMS0wNhoDQ0RHKgJETDICMjhqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CmxDalJJTTBwMVVXTkNSbUV5TVdkQlFuUmtkRUZDUnkwdExTMHRMUzB0TFMxdmEzWjZNMEZCUVVGQlIzTm5Tekk0U21aelJuZEJFZ1JFVERJNEdnc0krSllHRUFJYUEwVlZVamdjY01EUkJnPT0SAggAIgA%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTI0IiAKA0NERxIKMjAyNy0xMC0yNBoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjQaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxo-EgoyMDI3LTExLTA2Ih4KA0xBWBIKMjAyNy0xMS0wNhoDQ0RHKgJETDICMjhqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CmxDalJJTTNOSmMybGpPVUpCVDNOQlZWZHRPVUZDUnkwdExTMHRMUzB0TFhCcVluRmpPVUZCUVVGQlIzTm5VR3RqU1V0NVZVTkJFZ1JFVERJNEdnc0krSllHRUFJYUEwVlZVamdjY056UkJnPT0SAggAIgA%3D",
+     "prix_groupe": 1012
     },
     {
      "prix": 1026,
@@ -12426,7 +12614,8 @@
       "co2_kg": 721,
       "escales": []
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTI0Ih4KA0NERxIKMjAyNy0xMC0yNBoDTEFYKgJETDICMjkiIAoDTEFYEgoyMDI3LTEwLTI0GgNMQVMqAkRMMgQyNjUzagcIARIDQ0RHcgcIARIDTEFTGj4SCjIwMjctMTEtMDYiHgoDTEFYEgoyMDI3LTExLTA2GgNDREcqAkRMMgIyOGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CmxDalJJUkZKV2JXcEpjV2xUZG1OQlltWkNiRkZDUnkwdExTMHRMUzF2ZVdkdU1pMXVNVUZCUVVGQlIzTm5TelJCUkc5aE9FZEJFZ1JFVERJNEdnc0loNkVHRUFJYUEwVlZVamdjY0svY0JnPT0SAggAIgA%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTI0Ih4KA0NERxIKMjAyNy0xMC0yNBoDTEFYKgJETDICMjkiIAoDTEFYEgoyMDI3LTEwLTI0GgNMQVMqAkRMMgQyNjUzagcIARIDQ0RHcgcIARIDTEFTGj4SCjIwMjctMTEtMDYiHgoDTEFYEgoyMDI3LTExLTA2GgNDREcqAkRMMgIyOGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CmxDalJJYkZONVJuUjVPRnBpT0ZWQlVXVkJWV2RDUnkwdExTMHRMUzB0TFhCbWFXZ3lNVUZCUVVGQlIzTm5VR3hKUkdwcGJqQkJFZ1JFVERJNEdnc0loNkVHRUFJYUEwVlZVamdjY012Y0JnPT0SAggAIgA%3D",
+     "prix_groupe": 1025
     },
     {
      "prix": 1039,
@@ -12533,7 +12722,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1063
     },
     {
      "prix": 1087,
@@ -12579,7 +12769,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1089
     },
     {
      "prix": 1176,
@@ -12625,7 +12816,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1235
     },
     {
      "prix": 1266,
@@ -12717,7 +12909,8 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1393
     },
     {
      "prix": 2156,
@@ -12763,42 +12956,12 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 7502
     }
    ]
   }
  },
- "alertes": [
-  {
-   "id": "2027-10-23_LAX_2027-11-04",
-   "prix": 986,
-   "avant": 998,
-   "seuil": 650,
-   "raisons": [
-    "baisse de 12 € (avant : 998 €)"
-   ],
-   "texte": "Aller sam. 23 oct. · retour jeu. 4 nov. depuis Los Angeles : 986 €/pers. — baisse de 12 € (avant : 998 €)"
-  },
-  {
-   "id": "2027-10-23_LAX_2027-11-05",
-   "prix": 986,
-   "avant": 991,
-   "seuil": 650,
-   "raisons": [
-    "baisse de 5 € (avant : 991 €)"
-   ],
-   "texte": "Aller sam. 23 oct. · retour ven. 5 nov. depuis Los Angeles : 986 €/pers. — baisse de 5 € (avant : 991 €)"
-  },
-  {
-   "id": "2027-10-23_LAX_2027-11-06",
-   "prix": 986,
-   "avant": 996,
-   "seuil": 650,
-   "raisons": [
-    "baisse de 10 € (avant : 996 €)"
-   ],
-   "texte": "Aller sam. 23 oct. · retour sam. 6 nov. depuis Los Angeles : 986 €/pers. — baisse de 10 € (avant : 996 €)"
-  }
- ],
- "appels_api": 103
+ "alertes": [],
+ "appels_api": 129
 }
