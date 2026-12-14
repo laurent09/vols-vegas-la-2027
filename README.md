@@ -38,9 +38,13 @@ Dans ce cas la page garde les derniers vrais prix avec leur date, et le workflow
 
 Pour chaque combinaison de dates, le script fait :
 - une recherche pour **1 personne** (les 5 offres les moins chères) ;
-- les horaires du retour pour les 3 premières offres, gardés **seulement si Google redonne le même prix total** ;
-- une recherche pour **9 personnes** (le maximum de Google) : c'est le prix réel quand il faut 9 places
-  sur les mêmes vols. Avec 2 personnes ou plus, la page utilise ce prix pour le total.
+- les horaires du retour pour l'offre la moins chère, gardés **seulement si Google redonne le même prix total** ;
+- des pauses entre les questions : si on va trop vite, Google répond « trop de requêtes » (erreur 429).
+  Les combinaisons qui échouent gardent leurs derniers vrais prix (datés) et seront refaites à la mise à jour suivante.
+
+La recherche « 9 places » (`GROUPE_RECHERCHE=9`) existe mais est désactivée : lors des essais, Google
+ignorait souvent le nombre de passagers. Le prix affiché est donc celui d'une place ; vérifiez pour le groupe
+avec le bouton Google Flights, prérempli pour 9 personnes.
 
 ### 3. Secours facultatif : une clé API
 Si Google bloque, le script peut passer automatiquement par une API officielle. Il suffit d'ajouter **un**
@@ -49,7 +53,7 @@ de ces secrets (Settings → Secrets and variables → Actions → New repositor
   14 recherches par mise à jour : l'offre gratuite tient quelques jours de panne.
 - `DUFFEL_TOKEN` : jeton Duffel **live** (un jeton de test est refusé car ses offres sont fictives).
 
-Réglages possibles (onglet **Variables**, même page) : `GOOGLE_DETAILS_RETOUR` (3), `GROUPE_RECHERCHE` (9),
+Réglages possibles (onglet **Variables**, même page) : `GOOGLE_DETAILS_RETOUR` (1), `GROUPE_RECHERCHE` (1),
 `SERPAPI_DETAILS_RETOUR` (0), `DESACTIVER_GOOGLE` (`1` pour n'utiliser que l'API).
 
 ### 4. Activer GitHub Pages

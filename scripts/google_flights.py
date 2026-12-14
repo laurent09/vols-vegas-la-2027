@@ -22,8 +22,8 @@ from fast_flights import FlightQuery, Passengers, SearchSession, ShoppingOptions
 PARIS = os.environ.get("AEROPORT_PARIS", "CDG")
 NB_OFFRES = 5
 MAX_ESCALES = 1
-DETAILS_RETOUR = int(os.environ.get("GOOGLE_DETAILS_RETOUR", "3"))
-GROUPE = min(9, int(os.environ.get("GROUPE_RECHERCHE", "9")))  # Google : 9 passagers maximum
+DETAILS_RETOUR = int(os.environ.get("GOOGLE_DETAILS_RETOUR", "1"))
+GROUPE = min(9, int(os.environ.get("GROUPE_RECHERCHE", "1")))  # 1 = désactivé (Google ignore souvent le nombre de passagers)  # Google : 9 passagers maximum
 appels = 0
 
 
@@ -32,7 +32,7 @@ def log(*a):
 
 
 def pause():
-    time.sleep(random.uniform(2.0, 4.5))  # rester discret
+    time.sleep(random.uniform(6.0, 10.0))  # rester discret : Google répond 429 si on va trop vite
 
 
 def requete(combo, adultes):
@@ -63,7 +63,7 @@ def filtrer(res):
     return [f for f in res if f.flights and len(f.flights) - 1 <= MAX_ESCALES and isinstance(f.price, (int, float)) and f.price > 0]
 
 
-def resultats(s, essais=2):
+def resultats(s, essais=3):
     global appels
     for essai in range(essais):
         appels += 1
@@ -73,8 +73,9 @@ def resultats(s, essais=2):
         except Exception as e:  # noqa: BLE001
             if essai == essais - 1:
                 raise
-            log(f"  nouvel essai après : {e}")
-            time.sleep(10)
+            attente = 60 if "429" in str(e) else 15
+            log(f"  nouvel essai dans {attente} s après : {str(e)[:120]}")
+            time.sleep(attente)
 
 
 def iso(dt):
