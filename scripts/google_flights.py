@@ -78,7 +78,10 @@ def resultats(s, essais=2):
 
 
 def iso(dt):
-    (a, m, j), (h, mi) = dt.date, dt.time
+    # Google omet les zéros : [10] = 10h00, [None, 31] = 00h31
+    a, m, j = (list(dt.date or []) + [None, None, None])[:3]
+    h, mi = (list(dt.time or []) + [None, None])[:2]
+    a, m, j, h, mi = a or 0, m or 0, j or 0, h or 0, mi or 0
     return f"{a:04d}-{m:02d}-{j:02d}T{h:02d}:{mi:02d}"
 
 
@@ -131,8 +134,12 @@ def main():
     allers = sorted(resultats(s1), key=lambda f: f.price)
     lien_recherche = s1.current_search_url()
     if not allers:
-        print(json.dumps({"offres": [], "appels": appels, "lienRecherche": lien_recherche}))
-        return
+        # Une réponse vide de Google est souvent un échec silencieux (délai dépassé) :
+        # on ne conclut pas « pas de vol » sans un deuxième avis.
+        time.sleep(15)
+        allers = sorted(resultats(session(combo)), key=lambda f: f.price)
+    if not allers:
+        raise RuntimeError("réponse vide de Google (aucun vol ou recherche échouée)")
 
     # Dédoublonnage (même vols) puis top 5
     vus, top = set(), []

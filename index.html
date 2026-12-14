@@ -229,8 +229,8 @@ function boutonDate(classe, titre, prix, actif, onClick, label) {
   b.type = 'button';
   b.className = `date ${classe}${actif ? ' actif' : ''}`;
   b.setAttribute('aria-pressed', actif);
-  b.innerHTML = `${esc(titre)}<small>${prix == null ? 'pas de vol trouvé' : 'dès ' + euros(prix)}</small>`;
-  b.setAttribute('aria-label', label + (prix == null ? ', pas de vol trouvé' : `, dès ${prix} euros`));
+  b.innerHTML = `${esc(titre)}<small>${prix == null ? 'pas de prix' : 'dès ' + euros(prix)}</small>`;
+  b.setAttribute('aria-label', label + (prix == null ? ', pas de prix' : `, dès ${prix} euros`));
   b.onclick = onClick;
   return b;
 }
@@ -278,7 +278,7 @@ function rendreResultats() {
   if (!DATA.maj) {
     html += `<div class="vide">Les prix n'ont pas encore été récupérés. Ils apparaîtront après la première mise à jour automatique.</div>`;
   } else if (!c || c.statut === 'aucun' || c.statut === 'erreur' || !c.offres?.length) {
-    html += `<div class="vide">Pas de vol trouvé pour ces dates${c?.statut === 'erreur' ? ' (la recherche a échoué lors de la dernière mise à jour)' : ''}.
+    html += `<div class="vide">${c?.statut === 'erreur' ? 'Prix pas encore disponible : la recherche n\'a pas abouti, elle sera refaite à la prochaine mise à jour.' : 'Pas de vol trouvé pour ces dates.'}
       <div class="boutons"><a class="btn secondaire" href="${gf}" target="_blank" rel="noopener">Vérifier sur Google Flights</a></div></div>`;
   } else {
     if (c.statut === 'ancien') {
