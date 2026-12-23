@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T15:13:37.276Z",
+ "maj": "2026-12-23T15:03:23.638Z",
  "source": "google",
  "devise": "EUR",
  "combinaisons": {
@@ -8,7 +8,7 @@
    "retour_depuis": "LAS",
    "retour_date": "2027-10-25",
    "type": "vegas",
-   "statut": "ok",
+   "statut": "ancien",
    "maj": "2026-12-22T15:13:37.276Z",
    "min": 787,
    "source": "google",
@@ -523,14 +523,15 @@
      "retour": null,
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
     }
-   ]
+   ],
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)"
   },
   "2027-10-22_LAS_2027-10-26": {
    "aller": "2027-10-22",
    "retour_depuis": "LAS",
    "retour_date": "2027-10-26",
    "type": "vegas",
-   "statut": "ok",
+   "statut": "ancien",
    "maj": "2026-12-22T15:13:37.276Z",
    "min": 787,
    "source": "google",
@@ -1045,14 +1046,15 @@
      "lien": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTEwLTIyIh4KA0NERxIKMjAyNy0xMC0yMhoDTEFTKgJBRjICNTZqBwgBEgNDREdyBwgBEgNMQVMaXxIKMjAyNy0xMC0yNiIfCgNMQVMSCjIwMjctMTAtMjYaA0FUTCoCREwyAzU5MSIeCgNBVEwSCjIwMjctMTAtMjYaA0NERyoCREwyAjg0agcIARIDTEFTcgcIARIDQ0RHQAFIAXABggECCAKYAQE&hl=fr&curr=EUR&tfu=CnRDalJJTkZKUVVFcDVhR3cyTW1kQlJVdExWVUZDUnkwdExTMHRMUzB0TFhCbWFIZzBNa0ZCUVVGQlIzTnhiRTlWVHpNd1kxZEJFZ3BFVERVNU1YeEVURGcwR2dzSXd2OEZFQUlhQTBWVlVqZ2NjSU8yQmc9PRICCAAiAA%3D%3D",
      "prix_groupe": 983
     }
-   ]
+   ],
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)"
   },
   "2027-10-22_LAX_2027-11-02": {
    "aller": "2027-10-22",
    "retour_depuis": "LAX",
    "retour_date": "2027-11-02",
    "type": "la",
-   "statut": "ok",
+   "statut": "ancien",
    "maj": "2026-12-22T15:13:37.276Z",
    "min": 772,
    "source": "google",
@@ -1597,14 +1599,15 @@
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
      "prix_groupe": 1119
     }
-   ]
+   ],
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)"
   },
   "2027-10-22_LAX_2027-11-03": {
    "aller": "2027-10-22",
    "retour_depuis": "LAX",
    "retour_date": "2027-11-03",
    "type": "la",
-   "statut": "ok",
+   "statut": "ancien",
    "maj": "2026-12-22T15:13:37.276Z",
    "min": 767,
    "source": "google",
@@ -2131,7 +2134,8 @@
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
      "prix_groupe": 1115
     }
-   ]
+   ],
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)"
   },
   "2027-10-22_LAX_2027-11-04": {
    "aller": "2027-10-22",
@@ -2139,100 +2143,14 @@
    "retour_date": "2027-11-04",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-22T15:13:37.276Z",
-   "min": 987,
+   "maj": "2026-12-23T15:03:23.638Z",
+   "min": 922,
    "source": "google",
-   "groupe": {
-    "places": 9,
-    "min": 987
-   },
+   "groupe": null,
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
-     "prix": 987,
-     "devise": "EUR",
-     "compagnies": [
-      "United"
-     ],
-     "aller": {
-      "de": "CDG",
-      "vers": "LAS",
-      "depart": "2027-10-22T15:45",
-      "arrivee": "2027-10-22T20:19",
-      "duree_min": 814,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "UA 484",
-        "de": "CDG",
-        "vers": "DEN",
-        "depart": "2027-10-22T15:45",
-        "arrivee": "2027-10-22T17:50",
-        "duree_min": 605,
-        "avion": "Boeing 787"
-       },
-       {
-        "compagnie": null,
-        "numero": "UA 1935",
-        "de": "DEN",
-        "vers": "LAS",
-        "depart": "2027-10-22T19:20",
-        "arrivee": "2027-10-22T20:19",
-        "duree_min": 119,
-        "avion": "Boeing 737"
-       }
-      ],
-      "co2_kg": 618,
-      "escales": [
-       {
-        "code": "DEN",
-        "nom": "Aéroport international de Denver",
-        "duree_min": 90
-       }
-      ]
-     },
-     "retour": {
-      "de": "LAX",
-      "vers": "CDG",
-      "depart": "2027-11-04T16:15",
-      "arrivee": "2027-11-05T13:35",
-      "duree_min": 800,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "UA 2146",
-        "de": "LAX",
-        "vers": "DEN",
-        "depart": "2027-11-04T16:15",
-        "arrivee": "2027-11-04T19:43",
-        "duree_min": 148,
-        "avion": "Boeing 737MAX 9 Passenger"
-       },
-       {
-        "compagnie": null,
-        "numero": "UA 483",
-        "de": "DEN",
-        "vers": "CDG",
-        "depart": "2027-11-04T21:35",
-        "arrivee": "2027-11-05T13:35",
-        "duree_min": 540,
-        "avion": "Boeing 787"
-       }
-      ],
-      "co2_kg": 557,
-      "escales": [
-       {
-        "code": "DEN",
-        "nom": "Aéroport international de Denver",
-        "duree_min": 112
-       }
-      ]
-     },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMhoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA0IiAKA0xBWBIKMjAyNy0xMS0wNBoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDQaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJWkV4VVJGcGtNalJyY0RoQlIwWTRZbWRDUnkwdExTMHRMVzk1Y200eE55MXVNa0ZCUVVGQlIzTnhiRzFaUkhCWk1VTkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amRnZ1lRQWhvRFJWVlNPQnh3dTdrRxICCAAiAA%3D%3D",
-     "prix_groupe": 987
-    },
-    {
-     "prix": 987,
+     "prix": 922,
      "devise": "EUR",
      "compagnies": [
       "United"
@@ -2274,48 +2192,11 @@
        }
       ]
      },
-     "retour": {
-      "de": "LAX",
-      "vers": "CDG",
-      "depart": "2027-11-04T16:15",
-      "arrivee": "2027-11-05T13:35",
-      "duree_min": 800,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "UA 2146",
-        "de": "LAX",
-        "vers": "DEN",
-        "depart": "2027-11-04T16:15",
-        "arrivee": "2027-11-04T19:43",
-        "duree_min": 148,
-        "avion": "Boeing 737MAX 9 Passenger"
-       },
-       {
-        "compagnie": null,
-        "numero": "UA 483",
-        "de": "DEN",
-        "vers": "CDG",
-        "depart": "2027-11-04T21:35",
-        "arrivee": "2027-11-05T13:35",
-        "duree_min": 540,
-        "avion": "Boeing 787"
-       }
-      ],
-      "co2_kg": 557,
-      "escales": [
-       {
-        "code": "DEN",
-        "nom": "Aéroport international de Denver",
-        "duree_min": 112
-       }
-      ]
-     },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDU0ZPKgJVQTIDOTg0Ih8KA1NGTxIKMjAyNy0xMC0yMhoDTEFTKgJVQTIDNjYxagcIARIDQ0RHcgcIARIDTEFTGmESCjIwMjctMTEtMDQiIAoDTEFYEgoyMDI3LTExLTA0GgNERU4qAlVBMgQyMTQ2Ih8KA0RFThIKMjAyNy0xMS0wNBoDQ0RHKgJVQTIDNDgzagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJVTJFNFJFd3pZMkpqY1hkQlJuZENRMEZDUnkwdExTMHRMUzB0TFc5clltd3hOa0ZCUVVGQlIzTnhiRzVGVFRkT01WZEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amRnZ1lRQWhvRFJWVlNPQnh3dTdrRxICCAAiAA%3D%3D",
-     "prix_groupe": 987
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
-     "prix": 987,
+     "prix": 922,
      "devise": "EUR",
      "compagnies": [
       "United"
@@ -2358,11 +2239,56 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 987
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
-     "prix": 999,
+     "prix": 922,
+     "devise": "EUR",
+     "compagnies": [
+      "United"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-22T15:45",
+      "arrivee": "2027-10-22T20:19",
+      "duree_min": 814,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "UA 484",
+        "de": "CDG",
+        "vers": "DEN",
+        "depart": "2027-10-22T15:45",
+        "arrivee": "2027-10-22T17:50",
+        "duree_min": 605,
+        "avion": "Boeing 787"
+       },
+       {
+        "compagnie": null,
+        "numero": "UA 1935",
+        "de": "DEN",
+        "vers": "LAS",
+        "depart": "2027-10-22T19:20",
+        "arrivee": "2027-10-22T20:19",
+        "duree_min": 119,
+        "avion": "Boeing 737"
+       }
+      ],
+      "co2_kg": 618,
+      "escales": [
+       {
+        "code": "DEN",
+        "nom": "Aéroport international de Denver",
+        "duree_min": 90
+       }
+      ]
+     },
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+    },
+    {
+     "prix": 934,
      "devise": "EUR",
      "compagnies": [
       "Air Canada"
@@ -2405,8 +2331,7 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 999
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
      "prix": 1033,
@@ -2435,29 +2360,8 @@
       "co2_kg": 569,
       "escales": []
      },
-     "retour": {
-      "de": "LAX",
-      "vers": "CDG",
-      "depart": "2027-11-04T16:20",
-      "arrivee": "2027-11-05T11:15",
-      "duree_min": 655,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "AF 23",
-        "de": "LAX",
-        "vers": "CDG",
-        "depart": "2027-11-04T16:20",
-        "arrivee": "2027-11-05T11:15",
-        "duree_min": 655,
-        "avion": "Boeing 777"
-       }
-      ],
-      "co2_kg": 686,
-      "escales": []
-     },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAho-EgoyMDI3LTEwLTIyIh4KA0NERxIKMjAyNy0xMC0yMhoDTEFTKgJBRjICNTZqBwgBEgNDREdyBwgBEgNMQVMaPhIKMjAyNy0xMS0wNCIeCgNMQVgSCjIwMjctMTEtMDQaA0NERyoCQUYyAjIzagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CmxDalJJTUVOaWFVNDROVk14V0UxQlJYUjNZbWRDUnkwdExTMHRMUzB0TFhCcVltbHRORUZCUVVGQlIzTnhiSE5CUTA4dE1GZEJFZ1JCUmpJekdnc0k0S1lHRUFJYUEwVlZVamdjY0liZ0JnPT0SAggAIgA%3D",
-     "prix_groupe": 1033
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
      "prix": 1137,
@@ -2503,8 +2407,7 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 1137
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
      "prix": 1247,
@@ -2553,7 +2456,7 @@
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
-     "prix": 1571,
+     "prix": 1570,
      "devise": "EUR",
      "compagnies": [
       "American"
@@ -2651,7 +2554,7 @@
    "retour_depuis": "LAX",
    "retour_date": "2027-11-05",
    "type": "la",
-   "statut": "ok",
+   "statut": "ancien",
    "maj": "2026-12-22T15:13:37.276Z",
    "min": 987,
    "source": "google",
@@ -3174,7 +3077,8 @@
      "retour": null,
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     }
-   ]
+   ],
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)"
   },
   "2027-10-22_LAX_2027-11-06": {
    "aller": "2027-10-22",
@@ -3182,64 +3086,14 @@
    "retour_date": "2027-11-06",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-22T15:13:37.276Z",
-   "min": 987,
+   "maj": "2026-12-23T15:03:23.638Z",
+   "min": 922,
    "source": "google",
-   "groupe": {
-    "places": 9,
-    "min": 987
-   },
+   "groupe": null,
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
-     "prix": 987,
-     "devise": "EUR",
-     "compagnies": [
-      "United"
-     ],
-     "aller": {
-      "de": "CDG",
-      "vers": "LAS",
-      "depart": "2027-10-22T15:45",
-      "arrivee": "2027-10-22T20:19",
-      "duree_min": 814,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "UA 484",
-        "de": "CDG",
-        "vers": "DEN",
-        "depart": "2027-10-22T15:45",
-        "arrivee": "2027-10-22T17:50",
-        "duree_min": 605,
-        "avion": "Boeing 787"
-       },
-       {
-        "compagnie": null,
-        "numero": "UA 1935",
-        "de": "DEN",
-        "vers": "LAS",
-        "depart": "2027-10-22T19:20",
-        "arrivee": "2027-10-22T20:19",
-        "duree_min": 119,
-        "avion": "Boeing 737"
-       }
-      ],
-      "co2_kg": 618,
-      "escales": [
-       {
-        "code": "DEN",
-        "nom": "Aéroport international de Denver",
-        "duree_min": 90
-       }
-      ]
-     },
-     "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 987
-    },
-    {
-     "prix": 987,
+     "prix": 922,
      "devise": "EUR",
      "compagnies": [
       "United"
@@ -3281,48 +3135,11 @@
        }
       ]
      },
-     "retour": {
-      "de": "LAX",
-      "vers": "CDG",
-      "depart": "2027-11-06T16:15",
-      "arrivee": "2027-11-07T13:35",
-      "duree_min": 800,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "UA 2146",
-        "de": "LAX",
-        "vers": "DEN",
-        "depart": "2027-11-06T16:15",
-        "arrivee": "2027-11-06T19:43",
-        "duree_min": 148,
-        "avion": "Boeing 737MAX 9 Passenger"
-       },
-       {
-        "compagnie": null,
-        "numero": "UA 483",
-        "de": "DEN",
-        "vers": "CDG",
-        "depart": "2027-11-06T21:35",
-        "arrivee": "2027-11-07T13:35",
-        "duree_min": 540,
-        "avion": "Boeing 787"
-       }
-      ],
-      "co2_kg": 557,
-      "escales": [
-       {
-        "code": "DEN",
-        "nom": "Aéroport international de Denver",
-        "duree_min": 112
-       }
-      ]
-     },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTIyIh8KA0NERxIKMjAyNy0xMC0yMhoDU0ZPKgJVQTIDOTg0Ih8KA1NGTxIKMjAyNy0xMC0yMhoDTEFTKgJVQTIDNjYxagcIARIDQ0RHcgcIARIDTEFTGmESCjIwMjctMTEtMDYiIAoDTEFYEgoyMDI3LTExLTA2GgNERU4qAlVBMgQyMTQ2Ih8KA0RFThIKMjAyNy0xMS0wNhoDQ0RHKgJVQTIDNDgzagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJWmpKc1l6Wk5RbGM1V0ZGQlIwbE9Oa0ZDUnkwdExTMHRMUzF2YTNSdk9TMXVNa0ZCUVVGQlIzTnhiRFp2VG13NVFVbEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amRnZ1lRQWhvRFJWVlNPQnh3dTdrRxICCAAiAA%3D%3D",
-     "prix_groupe": 987
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
-     "prix": 987,
+     "prix": 922,
      "devise": "EUR",
      "compagnies": [
       "United"
@@ -3365,11 +3182,56 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 987
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
-     "prix": 997,
+     "prix": 922,
+     "devise": "EUR",
+     "compagnies": [
+      "United"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-22T15:45",
+      "arrivee": "2027-10-22T20:19",
+      "duree_min": 814,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "UA 484",
+        "de": "CDG",
+        "vers": "DEN",
+        "depart": "2027-10-22T15:45",
+        "arrivee": "2027-10-22T17:50",
+        "duree_min": 605,
+        "avion": "Boeing 787"
+       },
+       {
+        "compagnie": null,
+        "numero": "UA 1935",
+        "de": "DEN",
+        "vers": "LAS",
+        "depart": "2027-10-22T19:20",
+        "arrivee": "2027-10-22T20:19",
+        "duree_min": 119,
+        "avion": "Boeing 737"
+       }
+      ],
+      "co2_kg": 618,
+      "escales": [
+       {
+        "code": "DEN",
+        "nom": "Aéroport international de Denver",
+        "duree_min": 90
+       }
+      ]
+     },
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+    },
+    {
+     "prix": 932,
      "devise": "EUR",
      "compagnies": [
       "Air Canada"
@@ -3412,15 +3274,13 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 999
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
      "prix": 1053,
      "devise": "EUR",
      "compagnies": [
-      "Air France",
-      "Delta"
+      "Air France"
      ],
      "aller": {
       "de": "CDG",
@@ -3443,29 +3303,8 @@
       "co2_kg": 569,
       "escales": []
      },
-     "retour": {
-      "de": "LAX",
-      "vers": "CDG",
-      "depart": "2027-11-06T18:15",
-      "arrivee": "2027-11-07T13:00",
-      "duree_min": 645,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "DL 28",
-        "de": "LAX",
-        "vers": "CDG",
-        "depart": "2027-11-06T18:15",
-        "arrivee": "2027-11-07T13:00",
-        "duree_min": 645,
-        "avion": "Airbus A350"
-       }
-      ],
-      "co2_kg": 722,
-      "escales": []
-     },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAho-EgoyMDI3LTEwLTIyIh4KA0NERxIKMjAyNy0xMC0yMhoDTEFTKgJBRjICNTZqBwgBEgNDREdyBwgBEgNMQVMaPhIKMjAyNy0xMS0wNiIeCgNMQVgSCjIwMjctMTEtMDYaA0NERyoCREwyAjI4agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CmxDalJJYWswMlQzYzRWbEp5VXpCQlJrNVVjbEZDUnkwdExTMHRMUzB0YjJ0aVpta3hNMEZCUVVGQlIzTnhiRGh2UzJac1ZYTkJFZ1JFVERJNEdnc0lzTFlHRUFJYUEwVlZVamdjY09Ud0JnPT0SAggAIgA%3D",
-     "prix_groupe": 1053
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
      "prix": 1157,
@@ -3511,8 +3350,7 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 1157
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
      "prix": 1272,
@@ -3561,7 +3399,7 @@
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
-     "prix": 1571,
+     "prix": 1570,
      "devise": "EUR",
      "compagnies": [
       "American"
@@ -3650,8 +3488,7 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 7741
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjIoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     }
    ]
   },
@@ -3660,7 +3497,7 @@
    "retour_depuis": "LAS",
    "retour_date": "2027-10-25",
    "type": "vegas",
-   "statut": "ok",
+   "statut": "ancien",
    "maj": "2026-12-22T15:13:37.276Z",
    "min": 787,
    "source": "google",
@@ -4317,14 +4154,15 @@
      "retour": null,
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
     }
-   ]
+   ],
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)"
   },
   "2027-10-23_LAS_2027-10-26": {
    "aller": "2027-10-23",
    "retour_depuis": "LAS",
    "retour_date": "2027-10-26",
    "type": "vegas",
-   "statut": "ok",
+   "statut": "ancien",
    "maj": "2026-12-22T15:13:37.276Z",
    "min": 787,
    "source": "google",
@@ -4909,7 +4747,8 @@
      "retour": null,
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
     }
-   ]
+   ],
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)"
   },
   "2027-10-23_LAX_2027-11-02": {
    "aller": "2027-10-23",
@@ -4917,13 +4756,10 @@
    "retour_date": "2027-11-02",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-22T15:13:37.276Z",
+   "maj": "2026-12-23T15:03:23.638Z",
    "min": 772,
    "source": "google",
-   "groupe": {
-    "places": 9,
-    "min": 772
-   },
+   "groupe": null,
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
@@ -4970,11 +4806,10 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 772
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
-     "prix": 987,
+     "prix": 922,
      "devise": "EUR",
      "compagnies": [
       "United"
@@ -5016,48 +4851,11 @@
        }
       ]
      },
-     "retour": {
-      "de": "LAX",
-      "vers": "CDG",
-      "depart": "2027-11-02T16:15",
-      "arrivee": "2027-11-03T13:35",
-      "duree_min": 800,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "UA 2146",
-        "de": "LAX",
-        "vers": "DEN",
-        "depart": "2027-11-02T16:15",
-        "arrivee": "2027-11-02T19:43",
-        "duree_min": 148,
-        "avion": "Boeing 737MAX 9 Passenger"
-       },
-       {
-        "compagnie": null,
-        "numero": "UA 483",
-        "de": "DEN",
-        "vers": "CDG",
-        "depart": "2027-11-02T21:35",
-        "arrivee": "2027-11-03T13:35",
-        "duree_min": 540,
-        "avion": "Boeing 787"
-       }
-      ],
-      "co2_kg": 557,
-      "escales": [
-       {
-        "code": "DEN",
-        "nom": "Aéroport international de Denver",
-        "duree_min": 112
-       }
-      ]
-     },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAyIiAKA0xBWBIKMjAyNy0xMS0wMhoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDIaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJWmpKc1l6Wk5RbGM1V0ZGQlIwdzFlRkZDUnkwdExTMHRMUzF2YTNSdk9TMXVNa0ZCUVVGQlIzTnhiV0pqU1VkaU4yOUJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amRnZ1lRQWhvRFJWVlNPQnh3dTdrRxICCAAiAA%3D%3D",
-     "prix_groupe": 987
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
-     "prix": 987,
+     "prix": 922,
      "devise": "EUR",
      "compagnies": [
       "United"
@@ -5099,48 +4897,11 @@
        }
       ]
      },
-     "retour": {
-      "de": "LAX",
-      "vers": "CDG",
-      "depart": "2027-11-02T16:15",
-      "arrivee": "2027-11-03T13:35",
-      "duree_min": 800,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "UA 2146",
-        "de": "LAX",
-        "vers": "DEN",
-        "depart": "2027-11-02T16:15",
-        "arrivee": "2027-11-02T19:43",
-        "duree_min": 148,
-        "avion": "Boeing 737MAX 9 Passenger"
-       },
-       {
-        "compagnie": null,
-        "numero": "UA 483",
-        "de": "DEN",
-        "vers": "CDG",
-        "depart": "2027-11-02T21:35",
-        "arrivee": "2027-11-03T13:35",
-        "duree_min": 540,
-        "avion": "Boeing 787"
-       }
-      ],
-      "co2_kg": 557,
-      "escales": [
-       {
-        "code": "DEN",
-        "nom": "Aéroport international de Denver",
-        "duree_min": 112
-       }
-      ]
-     },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDT1JEKgJVQTIDOTg2IiAKA09SRBIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTUyMWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTAyIiAKA0xBWBIKMjAyNy0xMS0wMhoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDIaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJVW5sdWVVUmtXVFU0YzNkQlIwSm5MVkZDUnkwdExTMHRMVzlyZUdJeU55MXVNa0ZCUVVGQlIzTnhiV05WVEcxUE4yZEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amRnZ1lRQWhvRFJWVlNPQnh3dTdrRxICCAAiAA%3D%3D",
-     "prix_groupe": 987
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
-     "prix": 997,
+     "prix": 932,
      "devise": "EUR",
      "compagnies": [
       "Air Canada"
@@ -5183,8 +4944,7 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 996
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
      "prix": 1007,
@@ -5230,8 +4990,7 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 1007
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
      "prix": 1120,
@@ -5277,8 +5036,7 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 1144
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
      "prix": 1195,
@@ -5324,15 +5082,13 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 1219
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
      "prix": 1367,
      "devise": "EUR",
      "compagnies": [
-      "KLM",
-      "Air France"
+      "KLM"
      ],
      "aller": {
       "de": "CDG",
@@ -5371,29 +5127,8 @@
        }
       ]
      },
-     "retour": {
-      "de": "LAX",
-      "vers": "CDG",
-      "depart": "2027-11-02T16:20",
-      "arrivee": "2027-11-03T11:15",
-      "duree_min": 655,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "AF 23",
-        "de": "LAX",
-        "vers": "CDG",
-        "depart": "2027-11-02T16:20",
-        "arrivee": "2027-11-03T11:15",
-        "duree_min": 655,
-        "avion": "Boeing 777"
-       }
-      ],
-      "co2_kg": 686,
-      "escales": []
-     },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIiAKA0NERxIKMjAyNy0xMC0yMxoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjMaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxo-EgoyMDI3LTExLTAyIh4KA0xBWBIKMjAyNy0xMS0wMhoDQ0RHKgJBRjICMjNqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CmxDalJJYWswMlQzYzRWbEp5VXpCQlJsRndWMEZDUnkwdExTMHRMUzB0YjJ0aVpta3hNMEZCUVVGQlIzTnhiV1J6UVUwMFZqQkJFZ1JCUmpJekdnc0l5cXNJRUFJYUEwVlZVamdjY0xQM0NBPT0SAggAIgA%3D",
-     "prix_groupe": 1367
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     }
    ]
   },
@@ -5915,17 +5650,14 @@
    "retour_date": "2027-11-04",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-22T15:13:37.276Z",
-   "min": 987,
+   "maj": "2026-12-23T15:03:23.638Z",
+   "min": 922,
    "source": "google",
-   "groupe": {
-    "places": 9,
-    "min": 987
-   },
+   "groupe": null,
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
-     "prix": 987,
+     "prix": 922,
      "devise": "EUR",
      "compagnies": [
       "United"
@@ -5968,11 +5700,10 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 987
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
-     "prix": 987,
+     "prix": 922,
      "devise": "EUR",
      "compagnies": [
       "United"
@@ -6014,51 +5745,15 @@
        }
       ]
      },
-     "retour": {
-      "de": "LAX",
-      "vers": "CDG",
-      "depart": "2027-11-04T16:15",
-      "arrivee": "2027-11-05T13:35",
-      "duree_min": 800,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "UA 2146",
-        "de": "LAX",
-        "vers": "DEN",
-        "depart": "2027-11-04T16:15",
-        "arrivee": "2027-11-04T19:43",
-        "duree_min": 148,
-        "avion": "Boeing 737MAX 9 Passenger"
-       },
-       {
-        "compagnie": null,
-        "numero": "UA 483",
-        "de": "DEN",
-        "vers": "CDG",
-        "depart": "2027-11-04T21:35",
-        "arrivee": "2027-11-05T13:35",
-        "duree_min": 540,
-        "avion": "Boeing 787"
-       }
-      ],
-      "co2_kg": 557,
-      "escales": [
-       {
-        "code": "DEN",
-        "nom": "Aéroport international de Denver",
-        "duree_min": 112
-       }
-      ]
-     },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA0IiAKA0xBWBIKMjAyNy0xMS0wNBoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDQaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJTFhBM04zSnpaVlJ6UWpCQlJub3RMVUZDUnkwdExTMHRMUzB0TFc5clltdGtORUZCUVVGQlIzTnhiWEZ6UkhkckxWRkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amRnZ1lRQWhvRFJWVlNPQnh3dTdrRxICCAAiAA%3D%3D",
-     "prix_groupe": 987
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
-     "prix": 999,
+     "prix": 934,
      "devise": "EUR",
      "compagnies": [
-      "Air Canada"
+      "Air Canada",
+      "United"
      ],
      "aller": {
       "de": "CDG",
@@ -6097,9 +5792,44 @@
        }
       ]
      },
-     "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 999
+     "retour": {
+      "de": "LAX",
+      "vers": "CDG",
+      "depart": "2027-11-04T12:40",
+      "arrivee": "2027-11-05T09:55",
+      "duree_min": 795,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "UA 590",
+        "de": "LAX",
+        "vers": "ORD",
+        "depart": "2027-11-04T12:40",
+        "arrivee": "2027-11-04T18:51",
+        "duree_min": 251,
+        "avion": "Boeing 757"
+       },
+       {
+        "compagnie": null,
+        "numero": "UA 987",
+        "de": "ORD",
+        "vers": "CDG",
+        "depart": "2027-11-04T19:45",
+        "arrivee": "2027-11-05T09:55",
+        "duree_min": 490,
+        "avion": "Boeing 787-10"
+       }
+      ],
+      "co2_kg": 623,
+      "escales": [
+       {
+        "code": "ORD",
+        "nom": "Aéroport international O'Hare de Chicago",
+        "duree_min": 54
+       }
+      ]
+     },
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDWVlaKgJBQzIDODczIiAKA1lZWhIKMjAyNy0xMC0yMxoDTEFTKgJBQzIEMTcwNWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTA0Ih8KA0xBWBIKMjAyNy0xMS0wNBoDT1JEKgJVQTIDNTkwIh8KA09SRBIKMjAyNy0xMS0wNBoDQ0RHKgJVQTIDOTg3agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJY1ROTE5HTlRMVUU0YmpSQlIyWlRaMmRDUnkwdExTMHRMUzB0TFc5clpuVXlNVUZCUVVGQlIzTnlOa00wUjFobVIyZEJFZ3RWUVRVNU1IeFZRVGs0TnhvTENNUFpCUkFDR2dORlZWSTRISENtaWdZPRICCAAiAA%3D%3D"
     },
     {
      "prix": 1007,
@@ -6145,8 +5875,7 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 1007
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
      "prix": 1247,
@@ -6198,8 +5927,7 @@
      "prix": 1367,
      "devise": "EUR",
      "compagnies": [
-      "KLM",
-      "Air France"
+      "KLM"
      ],
      "aller": {
       "de": "CDG",
@@ -6238,32 +5966,11 @@
        }
       ]
      },
-     "retour": {
-      "de": "LAX",
-      "vers": "CDG",
-      "depart": "2027-11-04T16:20",
-      "arrivee": "2027-11-05T11:15",
-      "duree_min": 655,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "AF 23",
-        "de": "LAX",
-        "vers": "CDG",
-        "depart": "2027-11-04T16:20",
-        "arrivee": "2027-11-05T11:15",
-        "duree_min": 655,
-        "avion": "Boeing 777"
-       }
-      ],
-      "co2_kg": 686,
-      "escales": []
-     },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIiAKA0NERxIKMjAyNy0xMC0yMxoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjMaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxo-EgoyMDI3LTExLTA0Ih4KA0xBWBIKMjAyNy0xMS0wNBoDQ0RHKgJBRjICMjNqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CmxDalJJWkV4VVJGcGtNalJyY0RoQlIwOUdjRkZDUnkwdExTMHRMVzk1Y200eE55MXVNa0ZCUVVGQlIzTnhiWE5yUWxCSFFYZEJFZ1JCUmpJekdnc0l5cXNJRUFJYUEwVlZVamdjY0xQM0NBPT0SAggAIgA%3D",
-     "prix_groupe": 1367
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
-     "prix": 1571,
+     "prix": 1570,
      "devise": "EUR",
      "compagnies": [
       "American"
@@ -6352,8 +6059,7 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 1646
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
      "prix": 1932,
@@ -6399,8 +6105,7 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 7503
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     }
    ]
   },
@@ -6410,17 +6115,17 @@
    "retour_date": "2027-11-05",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-22T15:13:37.276Z",
-   "min": 987,
+   "maj": "2026-12-23T15:03:23.638Z",
+   "min": 922,
    "source": "google",
    "groupe": {
     "places": 9,
-    "min": 987
+    "min": 921
    },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
-     "prix": 987,
+     "prix": 922,
      "devise": "EUR",
      "compagnies": [
       "United"
@@ -6462,12 +6167,48 @@
        }
       ]
      },
-     "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 987
+     "retour": {
+      "de": "LAX",
+      "vers": "CDG",
+      "depart": "2027-11-05T16:15",
+      "arrivee": "2027-11-06T13:35",
+      "duree_min": 800,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "UA 2146",
+        "de": "LAX",
+        "vers": "DEN",
+        "depart": "2027-11-05T16:15",
+        "arrivee": "2027-11-05T19:43",
+        "duree_min": 148,
+        "avion": "Boeing 737MAX 9 Passenger"
+       },
+       {
+        "compagnie": null,
+        "numero": "UA 483",
+        "de": "DEN",
+        "vers": "CDG",
+        "depart": "2027-11-05T21:35",
+        "arrivee": "2027-11-06T13:35",
+        "duree_min": 540,
+        "avion": "Boeing 787"
+       }
+      ],
+      "co2_kg": 557,
+      "escales": [
+       {
+        "code": "DEN",
+        "nom": "Aéroport international de Denver",
+        "duree_min": 112
+       }
+      ]
+     },
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDT1JEKgJVQTIDOTg2IiAKA09SRBIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTUyMWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA1IiAKA0xBWBIKMjAyNy0xMS0wNRoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDUaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJTUVVMlJuWlBUWGcwZW1OQlJ6ZDNhMUZDUnkwdExTMHRMUzB0TFMxdmEzSjJPRUZCUVVGQlIzTnlOa3hCVG1wUldsRkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amx6d1VRQWhvRFJWVlNPQnh3OWY4RhICCAAiAA%3D%3D",
+     "prix_groupe": 921
     },
     {
-     "prix": 987,
+     "prix": 922,
      "devise": "EUR",
      "compagnies": [
       "United"
@@ -6509,12 +6250,48 @@
        }
       ]
      },
-     "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 987
+     "retour": {
+      "de": "LAX",
+      "vers": "CDG",
+      "depart": "2027-11-05T16:15",
+      "arrivee": "2027-11-06T13:35",
+      "duree_min": 800,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "UA 2146",
+        "de": "LAX",
+        "vers": "DEN",
+        "depart": "2027-11-05T16:15",
+        "arrivee": "2027-11-05T19:43",
+        "duree_min": 148,
+        "avion": "Boeing 737MAX 9 Passenger"
+       },
+       {
+        "compagnie": null,
+        "numero": "UA 483",
+        "de": "DEN",
+        "vers": "CDG",
+        "depart": "2027-11-05T21:35",
+        "arrivee": "2027-11-06T13:35",
+        "duree_min": 540,
+        "avion": "Boeing 787"
+       }
+      ],
+      "co2_kg": 557,
+      "escales": [
+       {
+        "code": "DEN",
+        "nom": "Aéroport international de Denver",
+        "duree_min": 112
+       }
+      ]
+     },
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA1IiAKA0xBWBIKMjAyNy0xMS0wNRoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDUaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJUkhWeWVYaDBNa3RDWjBGQlJEVkJXR2RDUnkwdExTMHRMUzB0TFMxd1ptUmlOMEZCUVVGQlIzTnlOa3h2U3pOdlgzZEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amx6d1VRQWhvRFJWVlNPQnh3OWY4RhICCAAiAA%3D%3D",
+     "prix_groupe": 921
     },
     {
-     "prix": 992,
+     "prix": 927,
      "devise": "EUR",
      "compagnies": [
       "Air Canada"
@@ -6593,8 +6370,8 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDWVlaKgJBQzIDODczIiAKA1lZWhIKMjAyNy0xMC0yMxoDTEFTKgJBQzIEMTcwNWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTA1Ih8KA0xBWBIKMjAyNy0xMS0wNRoDWVVMKgJBQzIDNzc0Ih8KA1lVTBIKMjAyNy0xMS0wNRoDQ0RHKgJBQzIDODc0agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJTjBobmRFUlBZakV3UVUxQlFrTnBZbmRDUnkwdExTMHRMUzB0TFc5NVpYRXhOVUZCUVVGQlIzTnhiWHBOUlY5WE5USkJFZ3RCUXpjM05IeEJRemczTkJvTENQNkdCaEFDR2dORlZWSTRISENEdmdZPRICCAAiAA%3D%3D",
-     "prix_groupe": 992
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDWVlaKgJBQzIDODczIiAKA1lZWhIKMjAyNy0xMC0yMxoDTEFTKgJBQzIEMTcwNWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTA1Ih8KA0xBWBIKMjAyNy0xMS0wNRoDWVVMKgJBQzIDNzc0Ih8KA1lVTBIKMjAyNy0xMS0wNRoDQ0RHKgJBQzIDODc0agcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJTUVVMlJuWlBUWGcwZW1OQlJ6Y3lla0ZDUnkwdExTMHRMUzB0TFMxdmEzSjJPRUZCUVVGQlIzTnlOazFqVERaa2JUUkJFZ3RCUXpjM05IeEJRemczTkJvTENJYlVCUkFDR2dORlZWSTRISEM2aEFZPRICCAAiAA%3D%3D",
+     "prix_groupe": 927
     },
     {
      "prix": 1027,
@@ -6641,7 +6418,7 @@
      },
      "retour": null,
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 1027
+     "prix_groupe": 1026
     },
     {
      "prix": 1272,
@@ -6693,7 +6470,8 @@
      "prix": 1397,
      "devise": "EUR",
      "compagnies": [
-      "KLM"
+      "KLM",
+      "Delta"
      ],
      "aller": {
       "de": "CDG",
@@ -6732,12 +6510,48 @@
        }
       ]
      },
-     "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 1397
+     "retour": {
+      "de": "LAX",
+      "vers": "CDG",
+      "depart": "2027-11-05T13:15",
+      "arrivee": "2027-11-06T10:00",
+      "duree_min": 765,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "DL 1647",
+        "de": "LAX",
+        "vers": "SLC",
+        "depart": "2027-11-05T13:15",
+        "arrivee": "2027-11-05T16:11",
+        "duree_min": 116,
+        "avion": "Airbus A321neo"
+       },
+       {
+        "compagnie": null,
+        "numero": "DL 300",
+        "de": "SLC",
+        "vers": "CDG",
+        "depart": "2027-11-05T16:55",
+        "arrivee": "2027-11-06T10:00",
+        "duree_min": 605,
+        "avion": "Airbus A330"
+       }
+      ],
+      "co2_kg": 588,
+      "escales": [
+       {
+        "code": "SLC",
+        "nom": "Aéroport international de Salt Lake City",
+        "duree_min": 44
+       }
+      ]
+     },
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIiAKA0NERxIKMjAyNy0xMC0yMxoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjMaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA1IiAKA0xBWBIKMjAyNy0xMS0wNRoDU0xDKgJETDIEMTY0NyIfCgNTTEMSCjIwMjctMTEtMDUaA0NERyoCREwyAzMwMGoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJTURCVk5IVlVlbkZyVUVsQlIwWlpaMUZDUnkwdExTMHRMVzk1Wm5VeE1DMXVNa0ZCUVVGQlIzTnlOazVWUmpsNWMxVkJFZ3hFVERFMk5EZDhSRXd6TURBYUN3anZ3Z2dRQWhvRFJWVlNPQnh3NW9zShICCAAiAA%3D%3D",
+     "prix_groupe": 1396
     },
     {
-     "prix": 1571,
+     "prix": 1570,
      "devise": "EUR",
      "compagnies": [
       "American"
@@ -6827,7 +6641,7 @@
      },
      "retour": null,
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 1666
+     "prix_groupe": 1665
     },
     {
      "prix": 1932,
@@ -6874,7 +6688,7 @@
      },
      "retour": null,
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 7503
+     "prix_groupe": 7522
     }
    ]
   },
@@ -6884,17 +6698,14 @@
    "retour_date": "2027-11-06",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-22T15:13:37.276Z",
-   "min": 987,
+   "maj": "2026-12-23T15:03:23.638Z",
+   "min": 922,
    "source": "google",
-   "groupe": {
-    "places": 9,
-    "min": 987
-   },
+   "groupe": null,
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
-     "prix": 987,
+     "prix": 922,
      "devise": "EUR",
      "compagnies": [
       "United"
@@ -6973,11 +6784,10 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDT1JEKgJVQTIDOTg2IiAKA09SRBIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTUyMWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA2IiAKA0xBWBIKMjAyNy0xMS0wNhoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDYaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJWmpKc1l6Wk5RbGM1V0ZGQlIxQnZjWGRDUnkwdExTMHRMUzF2YTNSdk9TMXVNa0ZCUVVGQlIzTnhiVGxGVDJoaFpUWkJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amRnZ1lRQWhvRFJWVlNPQnh3dTdrRxICCAAiAA%3D%3D",
-     "prix_groupe": 987
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDT1JEKgJVQTIDOTg2IiAKA09SRBIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTUyMWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA2IiAKA0xBWBIKMjAyNy0xMS0wNhoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDYaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJWWtJMWNqZDViR2xVT0d0QlJGUlZMV2RDUnkwdExTMHRMVzk1Y204eE5DMXVNVUZCUVVGQlIzTnlObE00UlhWbVZVZEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amx6d1VRQWhvRFJWVlNPQnh3OWY4RhICCAAiAA%3D%3D"
     },
     {
-     "prix": 987,
+     "prix": 922,
      "devise": "EUR",
      "compagnies": [
       "United"
@@ -7019,48 +6829,11 @@
        }
       ]
      },
-     "retour": {
-      "de": "LAX",
-      "vers": "CDG",
-      "depart": "2027-11-06T16:15",
-      "arrivee": "2027-11-07T13:35",
-      "duree_min": 800,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "UA 2146",
-        "de": "LAX",
-        "vers": "DEN",
-        "depart": "2027-11-06T16:15",
-        "arrivee": "2027-11-06T19:43",
-        "duree_min": 148,
-        "avion": "Boeing 737MAX 9 Passenger"
-       },
-       {
-        "compagnie": null,
-        "numero": "UA 483",
-        "de": "DEN",
-        "vers": "CDG",
-        "depart": "2027-11-06T21:35",
-        "arrivee": "2027-11-07T13:35",
-        "duree_min": 540,
-        "avion": "Boeing 787"
-       }
-      ],
-      "co2_kg": 557,
-      "escales": [
-       {
-        "code": "DEN",
-        "nom": "Aéroport international de Denver",
-        "duree_min": 112
-       }
-      ]
-     },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDREVOKgJVQTIDNDg0IiAKA0RFThIKMjAyNy0xMC0yMxoDTEFTKgJVQTIEMTkzNWoHCAESA0NER3IHCAESA0xBUxphEgoyMDI3LTExLTA2IiAKA0xBWBIKMjAyNy0xMS0wNhoDREVOKgJVQTIEMjE0NiIfCgNERU4SCjIwMjctMTEtMDYaA0NERyoCVUEyAzQ4M2oHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJWmpKc1l6Wk5RbGM1V0ZGQlIxQjJabWRDUnkwdExTMHRMUzF2YTNSdk9TMXVNa0ZCUVVGQlIzTnhiVGs0VFZSM1ZXbEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amRnZ1lRQWhvRFJWVlNPQnh3dTdrRxICCAAiAA%3D%3D",
-     "prix_groupe": 987
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
-     "prix": 997,
+     "prix": 932,
      "devise": "EUR",
      "compagnies": [
       "Air Canada"
@@ -7139,8 +6912,7 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDWVlaKgJBQzIDODczIiAKA1lZWhIKMjAyNy0xMC0yMxoDTEFTKgJBQzIEMTcwNWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTA2Ih8KA0xBWBIKMjAyNy0xMS0wNhoDWVlaKgJBQzIDNzg0Ih8KA1lZWhIKMjAyNy0xMS0wNhoDQ0RHKgJBQzIDODcyagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJVTJFNFJFd3pZMkpqY1hkQlJqVlFOVkZDUnkwdExTMHRMUzB0TFc5clltd3hOa0ZCUVVGQlIzTnhiVjlKUzBsb1JVOUJFZ3RCUXpjNE5IeEJRemczTWhvTENMS0tCaEFDR2dORlZWSTRISERXd1FZPRICCAAiAA%3D%3D",
-     "prix_groupe": 999
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIh8KA0NERxIKMjAyNy0xMC0yMxoDWVlaKgJBQzIDODczIiAKA1lZWhIKMjAyNy0xMC0yMxoDTEFTKgJBQzIEMTcwNWoHCAESA0NER3IHCAESA0xBUxpgEgoyMDI3LTExLTA2Ih8KA0xBWBIKMjAyNy0xMS0wNhoDWVlaKgJBQzIDNzg0Ih8KA1lZWhIKMjAyNy0xMS0wNhoDQ0RHKgJBQzIDODcyagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJZFU5NU1XMTROa2hJWW1OQlIyTnpkbEZDUnkwdExTMHRMVzlyYW5NeE1DMXVNVUZCUVVGQlIzTnlObFpCVFhWU1UwRkJFZ3RCUXpjNE5IeEJRemczTWhvTENMblhCUkFDR2dORlZWSTRISENLaUFZPRICCAAiAA%3D%3D"
     },
     {
      "prix": 1027,
@@ -7186,8 +6958,7 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 1027
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
      "prix": 1272,
@@ -7300,11 +7071,10 @@
       "co2_kg": 686,
       "escales": []
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIiAKA0NERxIKMjAyNy0xMC0yMxoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjMaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxo-EgoyMDI3LTExLTA2Ih4KA0xBWBIKMjAyNy0xMS0wNhoDQ0RHKgJBRjICMjVqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CmxDalJJTVRGd2VsTXliekZIUTNkQlIyUktVRUZDUnkwdExTMHRMUzB0TFc5NVltSnVPVUZCUVVGQlIzTnhia0ZCUjNBMVNrTkJFZ1JCUmpJMUdnc0ltcnNJRUFJYUEwVlZVamdjY0pHSUNRPT0SAggAIgA%3D",
-     "prix_groupe": 1397
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTIzIiAKA0NERxIKMjAyNy0xMC0yMxoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjMaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxo-EgoyMDI3LTExLTA2Ih4KA0xBWBIKMjAyNy0xMS0wNhoDQ0RHKgJBRjICMjVqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CmxDalJJTlhKTE1VWXRZa2R6YjI5QlIwRjBNa0ZDUnkwdExTMHRMUzB0TFc5NVptTXlNVUZCUVVGQlIzTnlObGQzUXpWSlh6aEJFZ1JCUmpJMUdnc0loN3NJRUFJYUEwVlZVamdjY0x1RENRPT0SAggAIgA%3D"
     },
     {
-     "prix": 1571,
+     "prix": 1570,
      "devise": "EUR",
      "compagnies": [
       "American"
@@ -7393,8 +7163,7 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 1666
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     },
     {
      "prix": 1932,
@@ -7440,8 +7209,7 @@
       ]
      },
      "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 7503
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjMoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     }
    ]
   },
@@ -7450,7 +7218,7 @@
    "retour_depuis": "LAS",
    "retour_date": "2027-10-25",
    "type": "vegas",
-   "statut": "ok",
+   "statut": "ancien",
    "maj": "2026-12-22T15:13:37.276Z",
    "min": 903,
    "source": "google",
@@ -8032,14 +7800,15 @@
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjUoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR",
      "prix_groupe": 1963
     }
-   ]
+   ],
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)"
   },
   "2027-10-24_LAS_2027-10-26": {
    "aller": "2027-10-24",
    "retour_depuis": "LAS",
    "retour_date": "2027-10-26",
    "type": "vegas",
-   "statut": "ok",
+   "statut": "ancien",
    "maj": "2026-12-22T15:13:37.276Z",
    "min": 903,
    "source": "google",
@@ -8542,14 +8311,15 @@
      "retour": null,
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTAtMjYoAmoFEgNMQVNyBRIDQ0RHQgEBSAGYAQE=&hl=fr&curr=EUR"
     }
-   ]
+   ],
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)"
   },
   "2027-10-24_LAX_2027-11-02": {
    "aller": "2027-10-24",
    "retour_depuis": "LAX",
    "retour_date": "2027-11-02",
    "type": "la",
-   "statut": "ok",
+   "statut": "ancien",
    "maj": "2026-12-22T15:13:37.276Z",
    "min": 772,
    "source": "google",
@@ -9028,14 +8798,15 @@
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDIoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
      "prix_groupe": 1319
     }
-   ]
+   ],
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)"
   },
   "2027-10-24_LAX_2027-11-03": {
    "aller": "2027-10-24",
    "retour_depuis": "LAX",
    "retour_date": "2027-11-03",
    "type": "la",
-   "statut": "ok",
+   "statut": "ancien",
    "maj": "2026-12-22T15:13:37.276Z",
    "min": 767,
    "source": "google",
@@ -9578,14 +9349,15 @@
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDMoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
      "prix_groupe": 1565
     }
-   ]
+   ],
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)"
   },
   "2027-10-24_LAX_2027-11-04": {
    "aller": "2027-10-24",
    "retour_depuis": "LAX",
    "retour_date": "2027-11-04",
    "type": "la",
-   "statut": "ok",
+   "statut": "ancien",
    "maj": "2026-12-22T15:13:37.276Z",
    "min": 994,
    "source": "google",
@@ -10172,14 +9944,15 @@
      "retour": null,
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDQoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     }
-   ]
+   ],
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)"
   },
   "2027-10-24_LAX_2027-11-05": {
    "aller": "2027-10-24",
    "retour_depuis": "LAX",
    "retour_date": "2027-11-05",
    "type": "la",
-   "statut": "ok",
+   "statut": "ancien",
    "maj": "2026-12-22T15:13:37.276Z",
    "min": 1014,
    "source": "google",
@@ -10828,7 +10601,8 @@
      "retour": null,
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDUoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
     }
-   ]
+   ],
+   "erreur": "Google Flights : RuntimeError: réponse vide de Google (aucun vol ou recherche échouée)"
   },
   "2027-10-24_LAX_2027-11-06": {
    "aller": "2027-10-24",
@@ -10836,168 +10610,17 @@
    "retour_date": "2027-11-06",
    "type": "la",
    "statut": "ok",
-   "maj": "2026-12-22T15:13:37.276Z",
-   "min": 1014,
+   "maj": "2026-12-23T15:03:23.638Z",
+   "min": 935,
    "source": "google",
    "groupe": {
     "places": 9,
-    "min": 1014
+    "min": 977
    },
    "lien_recherche": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
    "offres": [
     {
-     "prix": 1014,
-     "devise": "EUR",
-     "compagnies": [
-      "KLM",
-      "Delta"
-     ],
-     "aller": {
-      "de": "CDG",
-      "vers": "LAS",
-      "depart": "2027-10-24T14:30",
-      "arrivee": "2027-10-24T18:30",
-      "duree_min": 780,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "KL 1408",
-        "de": "CDG",
-        "vers": "AMS",
-        "depart": "2027-10-24T14:30",
-        "arrivee": "2027-10-24T15:45",
-        "duree_min": 75,
-        "avion": "Boeing 737"
-       },
-       {
-        "compagnie": null,
-        "numero": "KL 635",
-        "de": "AMS",
-        "vers": "LAS",
-        "depart": "2027-10-24T16:55",
-        "arrivee": "2027-10-24T18:30",
-        "duree_min": 635,
-        "avion": "Boeing 777"
-       }
-      ],
-      "co2_kg": 753,
-      "escales": [
-       {
-        "code": "AMS",
-        "nom": "Amsterdam Airport Schiphol",
-        "duree_min": 70
-       }
-      ]
-     },
-     "retour": {
-      "de": "LAX",
-      "vers": "CDG",
-      "depart": "2027-11-06T18:15",
-      "arrivee": "2027-11-07T13:00",
-      "duree_min": 645,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "DL 28",
-        "de": "LAX",
-        "vers": "CDG",
-        "depart": "2027-11-06T18:15",
-        "arrivee": "2027-11-07T13:00",
-        "duree_min": 645,
-        "avion": "Airbus A350"
-       }
-      ],
-      "co2_kg": 722,
-      "escales": []
-     },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhphEgoyMDI3LTEwLTI0IiAKA0NERxIKMjAyNy0xMC0yNBoDQU1TKgJLTDIEMTQwOCIfCgNBTVMSCjIwMjctMTAtMjQaA0xBUyoCS0wyAzYzNWoHCAESA0NER3IHCAESA0xBUxo-EgoyMDI3LTExLTA2Ih4KA0xBWBIKMjAyNy0xMS0wNhoDQ0RHKgJETDICMjhqBwgBEgNMQVhyBwgBEgNDREdAAUgBcAGCAQIIApgBAw&hl=fr&curr=EUR&tfu=CmxDalJJVWpoSmNtbDVVbnBoVERoQlJrWkZkVUZDUnkwdExTMHRMUzB0Y0dwaWNHZ3hNVUZCUVVGQlIzTnhiMFZGU2tkR2JXVkJFZ1JFVERJNEdnc0k1cGNHRUFJYUEwVlZVamdjY0lUUUJnPT0SAggAIgA%3D",
-     "prix_groupe": 1014
-    },
-    {
-     "prix": 1019,
-     "devise": "EUR",
-     "compagnies": [
-      "United"
-     ],
-     "aller": {
-      "de": "CDG",
-      "vers": "LAS",
-      "depart": "2027-10-24T15:45",
-      "arrivee": "2027-10-24T21:59",
-      "duree_min": 914,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "UA 484",
-        "de": "CDG",
-        "vers": "DEN",
-        "depart": "2027-10-24T15:45",
-        "arrivee": "2027-10-24T17:50",
-        "duree_min": 605,
-        "avion": "Boeing 787"
-       },
-       {
-        "compagnie": null,
-        "numero": "UA 624",
-        "de": "DEN",
-        "vers": "LAS",
-        "depart": "2027-10-24T20:59",
-        "arrivee": "2027-10-24T21:59",
-        "duree_min": 120,
-        "avion": "Boeing 737"
-       }
-      ],
-      "co2_kg": 618,
-      "escales": [
-       {
-        "code": "DEN",
-        "nom": "Aéroport international de Denver",
-        "duree_min": 189
-       }
-      ]
-     },
-     "retour": {
-      "de": "LAX",
-      "vers": "CDG",
-      "depart": "2027-11-06T16:15",
-      "arrivee": "2027-11-07T13:35",
-      "duree_min": 800,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "UA 2146",
-        "de": "LAX",
-        "vers": "DEN",
-        "depart": "2027-11-06T16:15",
-        "arrivee": "2027-11-06T19:43",
-        "duree_min": 148,
-        "avion": "Boeing 737MAX 9 Passenger"
-       },
-       {
-        "compagnie": null,
-        "numero": "UA 483",
-        "de": "DEN",
-        "vers": "CDG",
-        "depart": "2027-11-06T21:35",
-        "arrivee": "2027-11-07T13:35",
-        "duree_min": 540,
-        "avion": "Boeing 787"
-       }
-      ],
-      "co2_kg": 557,
-      "escales": [
-       {
-        "code": "DEN",
-        "nom": "Aéroport international de Denver",
-        "duree_min": 112
-       }
-      ]
-     },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhpgEgoyMDI3LTEwLTI0Ih8KA0NERxIKMjAyNy0xMC0yNBoDREVOKgJVQTIDNDg0Ih8KA0RFThIKMjAyNy0xMC0yNBoDTEFTKgJVQTIDNjI0agcIARIDQ0RHcgcIARIDTEFTGmESCjIwMjctMTEtMDYiIAoDTEFYEgoyMDI3LTExLTA2GgNERU4qAlVBMgQyMTQ2Ih8KA0RFThIKMjAyNy0xMS0wNhoDQ0RHKgJVQTIDNDgzagcIARIDTEFYcgcIARIDQ0RHQAFIAXABggECCAKYAQM&hl=fr&curr=EUR&tfu=CnRDalJJTFhBM04zSnpaVlJ6UWpCQlJqbHdjRkZDUnkwdExTMHRMUzB0TFc5clltdGtORUZCUVVGQlIzTnhiMFpGVEVWU1IyZEJFZ3hWUVRJeE5EWjhWVUUwT0RNYUN3amRtd1lRQWhvRFJWVlNPQnh3bjlRRxICCAAiAA%3D%3D",
-     "prix_groupe": 1049
-    },
-    {
-     "prix": 1040,
+     "prix": 935,
      "devise": "EUR",
      "compagnies": [
       "Air Canada"
@@ -11091,10 +10714,58 @@
        }
       ]
      },
-     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhqCARIKMjAyNy0xMC0yNCIfCgNDREcSCjIwMjctMTAtMjQaA1lVTCoCQUMyAzg3MSIfCgNZVUwSCjIwMjctMTAtMjQaA1lZWioCQUMyAzQ4OSIgCgNZWVoSCjIwMjctMTAtMjQaA0xBUyoCQUMyBDE3MDVqBwgBEgNDREdyBwgBEgNMQVMaYBIKMjAyNy0xMS0wNiIfCgNMQVgSCjIwMjctMTEtMDYaA1lZWioCQUMyAzc4NCIfCgNZWVoSCjIwMjctMTEtMDYaA0NERyoCQUMyAzg3MmoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJTlZKcU9YbGhhMnRLZVRSQlNIY3dPWGRDUnkwdExTMHRMUzB0YjNsamFuUXhOVUZCUVVGQlIzTnhiMFp2VGxONWRuRkJFZ3RCUXpjNE5IeEJRemczTWhvTENQMnJCaEFDR2dORlZWSTRISERTNVFZPRICCAAiAA%3D%3D"
+     "lien": "https://www.google.com/travel/flights/booking?tfs=CAIQAhqCARIKMjAyNy0xMC0yNCIfCgNDREcSCjIwMjctMTAtMjQaA1lVTCoCQUMyAzg3MSIfCgNZVUwSCjIwMjctMTAtMjQaA1lZWioCQUMyAzQ4OSIgCgNZWVoSCjIwMjctMTAtMjQaA0xBUyoCQUMyBDE3MDVqBwgBEgNDREdyBwgBEgNMQVMaYBIKMjAyNy0xMS0wNiIfCgNMQVgSCjIwMjctMTEtMDYaA1lZWioCQUMyAzc4NCIfCgNZWVoSCjIwMjctMTEtMDYaA0NERyoCQUMyAzg3MmoHCAESA0xBWHIHCAESA0NER0ABSAFwAYIBAggCmAED&hl=fr&curr=EUR&tfu=CnRDalJJV1U0eVlWRTRTblJLUTJ0QlJrUTJlbmRDUnkwdExTMHRiMnRqZFhJeE5pMXVNa0ZCUVVGQlIzTnlOaTA0U0Y5TlVESkJFZ3RCUXpjNE5IeEJRemczTWhvTENPVFpCUkFDR2dORlZWSTRISERKaWdZPRICCAAiAA%3D%3D",
+     "prix_groupe": 977
     },
     {
-     "prix": 1040,
+     "prix": 954,
+     "devise": "EUR",
+     "compagnies": [
+      "United"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-24T15:45",
+      "arrivee": "2027-10-24T21:59",
+      "duree_min": 914,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "UA 484",
+        "de": "CDG",
+        "vers": "DEN",
+        "depart": "2027-10-24T15:45",
+        "arrivee": "2027-10-24T17:50",
+        "duree_min": 605,
+        "avion": "Boeing 787"
+       },
+       {
+        "compagnie": null,
+        "numero": "UA 624",
+        "de": "DEN",
+        "vers": "LAS",
+        "depart": "2027-10-24T20:59",
+        "arrivee": "2027-10-24T21:59",
+        "duree_min": 120,
+        "avion": "Boeing 737"
+       }
+      ],
+      "co2_kg": 618,
+      "escales": [
+       {
+        "code": "DEN",
+        "nom": "Aéroport international de Denver",
+        "duree_min": 189
+       }
+      ]
+     },
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 977
+    },
+    {
+     "prix": 975,
      "devise": "EUR",
      "compagnies": [
       "United"
@@ -11138,10 +10809,57 @@
      },
      "retour": null,
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 1072
+     "prix_groupe": 1000
     },
     {
-     "prix": 1088,
+     "prix": 1014,
+     "devise": "EUR",
+     "compagnies": [
+      "KLM"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-24T14:30",
+      "arrivee": "2027-10-24T18:30",
+      "duree_min": 780,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "KL 1408",
+        "de": "CDG",
+        "vers": "AMS",
+        "depart": "2027-10-24T14:30",
+        "arrivee": "2027-10-24T15:45",
+        "duree_min": 75,
+        "avion": "Boeing 737"
+       },
+       {
+        "compagnie": null,
+        "numero": "KL 635",
+        "de": "AMS",
+        "vers": "LAS",
+        "depart": "2027-10-24T16:55",
+        "arrivee": "2027-10-24T18:30",
+        "duree_min": 635,
+        "avion": "Boeing 777"
+       }
+      ],
+      "co2_kg": 753,
+      "escales": [
+       {
+        "code": "AMS",
+        "nom": "Amsterdam Airport Schiphol",
+        "duree_min": 70
+       }
+      ]
+     },
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1013
+    },
+    {
+     "prix": 1023,
      "devise": "EUR",
      "compagnies": [
       "Air Canada"
@@ -11185,7 +10903,54 @@
      },
      "retour": null,
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 1090
+     "prix_groupe": 1025
+    },
+    {
+     "prix": 1068,
+     "devise": "EUR",
+     "compagnies": [
+      "United"
+     ],
+     "aller": {
+      "de": "CDG",
+      "vers": "LAS",
+      "depart": "2027-10-24T11:15",
+      "arrivee": "2027-10-24T18:17",
+      "duree_min": 962,
+      "vols": [
+       {
+        "compagnie": null,
+        "numero": "UA 986",
+        "de": "CDG",
+        "vers": "ORD",
+        "depart": "2027-10-24T11:15",
+        "arrivee": "2027-10-24T13:15",
+        "duree_min": 540,
+        "avion": "Boeing 787-10"
+       },
+       {
+        "compagnie": null,
+        "numero": "UA 1521",
+        "de": "ORD",
+        "vers": "LAS",
+        "depart": "2027-10-24T16:20",
+        "arrivee": "2027-10-24T18:17",
+        "duree_min": 237,
+        "avion": "Boeing 737"
+       }
+      ],
+      "co2_kg": 597,
+      "escales": [
+       {
+        "code": "ORD",
+        "nom": "Aéroport international O'Hare de Chicago",
+        "duree_min": 185
+       }
+      ]
+     },
+     "retour": null,
+     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
+     "prix_groupe": 1067
     },
     {
      "prix": 1124,
@@ -11232,100 +10997,7 @@
      },
      "retour": null,
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 1124
-    },
-    {
-     "prix": 1133,
-     "devise": "EUR",
-     "compagnies": [
-      "United"
-     ],
-     "aller": {
-      "de": "CDG",
-      "vers": "LAS",
-      "depart": "2027-10-24T11:15",
-      "arrivee": "2027-10-24T18:17",
-      "duree_min": 962,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "UA 986",
-        "de": "CDG",
-        "vers": "ORD",
-        "depart": "2027-10-24T11:15",
-        "arrivee": "2027-10-24T13:15",
-        "duree_min": 540,
-        "avion": "Boeing 787-10"
-       },
-       {
-        "compagnie": null,
-        "numero": "UA 1521",
-        "de": "ORD",
-        "vers": "LAS",
-        "depart": "2027-10-24T16:20",
-        "arrivee": "2027-10-24T18:17",
-        "duree_min": 237,
-        "avion": "Boeing 737"
-       }
-      ],
-      "co2_kg": 597,
-      "escales": [
-       {
-        "code": "ORD",
-        "nom": "Aéroport international O'Hare de Chicago",
-        "duree_min": 185
-       }
-      ]
-     },
-     "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 1133
-    },
-    {
-     "prix": 1287,
-     "devise": "EUR",
-     "compagnies": [
-      "WestJet"
-     ],
-     "aller": {
-      "de": "CDG",
-      "vers": "LAS",
-      "depart": "2027-10-24T14:00",
-      "arrivee": "2027-10-24T21:40",
-      "duree_min": 1000,
-      "vols": [
-       {
-        "compagnie": null,
-        "numero": "WS 9",
-        "de": "CDG",
-        "vers": "YYC",
-        "depart": "2027-10-24T14:00",
-        "arrivee": "2027-10-24T15:10",
-        "duree_min": 550,
-        "avion": "Boeing 787"
-       },
-       {
-        "compagnie": null,
-        "numero": "WS 1092",
-        "de": "YYC",
-        "vers": "LAS",
-        "depart": "2027-10-24T19:45",
-        "arrivee": "2027-10-24T21:40",
-        "duree_min": 175,
-        "avion": "Boeing 737"
-       }
-      ],
-      "co2_kg": 666,
-      "escales": [
-       {
-        "code": "YYC",
-        "nom": "Aéroport international de Calgary",
-        "duree_min": 275
-       }
-      ]
-     },
-     "retour": null,
-     "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR"
+     "prix_groupe": 1176
     },
     {
      "prix": 1308,
@@ -11372,7 +11044,7 @@
      },
      "retour": null,
      "lien": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMTAtMjQoAmoFEgNDREdyBRIDTEFTGhwSCjIwMjctMTEtMDYoAmoFEgNMQVhyBRIDQ0RHQgEBSAGYAQM=&hl=fr&curr=EUR",
-     "prix_groupe": 1308
+     "prix_groupe": 1307
     },
     {
      "prix": 1932,
@@ -11425,15 +11097,65 @@
  },
  "alertes": [
   {
-   "id": "2027-10-23_LAX_2027-11-02",
-   "prix": 772,
+   "id": "2027-10-22_LAX_2027-11-04",
+   "prix": 922,
    "avant": 987,
    "seuil": 650,
    "raisons": [
-    "baisse de 215 € (avant : 987 €)"
+    "baisse de 65 € (avant : 987 €)"
    ],
-   "texte": "Aller sam. 23 oct. · retour mar. 2 nov. depuis Los Angeles : 772 €/pers. — baisse de 215 € (avant : 987 €)"
+   "texte": "Aller ven. 22 oct. · retour jeu. 4 nov. depuis Los Angeles : 922 €/pers. — baisse de 65 € (avant : 987 €)"
+  },
+  {
+   "id": "2027-10-22_LAX_2027-11-06",
+   "prix": 922,
+   "avant": 987,
+   "seuil": 650,
+   "raisons": [
+    "baisse de 65 € (avant : 987 €)"
+   ],
+   "texte": "Aller ven. 22 oct. · retour sam. 6 nov. depuis Los Angeles : 922 €/pers. — baisse de 65 € (avant : 987 €)"
+  },
+  {
+   "id": "2027-10-23_LAX_2027-11-04",
+   "prix": 922,
+   "avant": 987,
+   "seuil": 650,
+   "raisons": [
+    "baisse de 65 € (avant : 987 €)"
+   ],
+   "texte": "Aller sam. 23 oct. · retour jeu. 4 nov. depuis Los Angeles : 922 €/pers. — baisse de 65 € (avant : 987 €)"
+  },
+  {
+   "id": "2027-10-23_LAX_2027-11-05",
+   "prix": 922,
+   "avant": 987,
+   "seuil": 650,
+   "raisons": [
+    "baisse de 65 € (avant : 987 €)"
+   ],
+   "texte": "Aller sam. 23 oct. · retour ven. 5 nov. depuis Los Angeles : 922 €/pers. — baisse de 65 € (avant : 987 €)"
+  },
+  {
+   "id": "2027-10-23_LAX_2027-11-06",
+   "prix": 922,
+   "avant": 987,
+   "seuil": 650,
+   "raisons": [
+    "baisse de 65 € (avant : 987 €)"
+   ],
+   "texte": "Aller sam. 23 oct. · retour sam. 6 nov. depuis Los Angeles : 922 €/pers. — baisse de 65 € (avant : 987 €)"
+  },
+  {
+   "id": "2027-10-24_LAX_2027-11-06",
+   "prix": 935,
+   "avant": 1014,
+   "seuil": 650,
+   "raisons": [
+    "baisse de 79 € (avant : 1014 €)"
+   ],
+   "texte": "Aller dim. 24 oct. · retour sam. 6 nov. depuis Los Angeles : 935 €/pers. — baisse de 79 € (avant : 1014 €)"
   }
  ],
- "appels_api": 144
+ "appels_api": 61
 }
